@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iTerminal 使用条款</title>
+<meta name="description" content="iTerminal 和 iTerminal Pro 的使用条款与许可条款。">
+<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/terms/">
+<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/terms/">
+<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/terms/">
+<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/terms/">
+<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/terms/">
+<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/terms/">
+<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/terms/">
+<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/terms/">
+<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/terms/">
+<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/terms/">
+<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/terms/">
+<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/terms/">
+<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/terms/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/terms/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/terms/">
+<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/terms/">
+<script>
+(function(){try{
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="zh-hans",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+ var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
+var pick=saved;
+if(!pick){var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
+ if(l.indexOf('zh')===0)pick=/hant|-tw|-hk|-mo/.test(l)?'zh-hant':'zh-hans';
+ else if(l.indexOf('pt')===0)pick='pt-br';
+ else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
+ if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+}catch(e){}})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7;--line:#8884}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+main{overflow-wrap:break-word}h1{hyphens:auto}
+.muted{color:var(--muted)}a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 18px;margin-bottom:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
+details.lang{position:relative;margin-left:auto}
+details.lang summary{cursor:pointer;list-style:none;color:var(--accent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+details.lang ul{position:absolute;right:0;z-index:2;list-style:none;margin:8px 0 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0003;min-width:180px;max-height:70vh;overflow:auto}
+details.lang li{margin:0}details.lang li a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--fg)}
+details.lang li a:hover{background:var(--card)}details.lang li a[aria-current]{font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
+</style></head>
+<body><main>
+<header><nav><a href="/iterminal-site/zh-hans/">iTerminal</a><a href="/iterminal-site/zh-hans/pricing/">价格</a><a href="/iterminal-site/zh-hans/terms/" class="here">条款</a><a href="/iterminal-site/zh-hans/refund/">退款</a><a href="/iterminal-site/zh-hans/privacy/">隐私</a><a href="/iterminal-site/zh-hans/support/">支持</a></nav>
+<details class="lang"><summary aria-label="语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>简体中文</span></summary><ul><li><a href="/iterminal-site/terms/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/terms/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/terms/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/terms/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/terms/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/terms/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/terms/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/terms/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/terms/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/terms/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/terms/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/terms/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/terms/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans" aria-current="true">简体中文</a></li><li><a href="/iterminal-site/zh-hant/terms/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<h1>使用条款</h1>
+<p class="muted">适用于 Mac、iPhone 和 iPad 的 iTerminal · 最后更新：2026 年 12 月 1 日</p>
+<p class="note">此译文仅供参考，具有法律效力的是<a href="/iterminal-site/terms/">英文版本</a>。</p>
+
+<p>本条款适用于由哈萨克斯坦个人开发者 Dmitriy Ussov 以 iTerminal 名义开发的 iTerminal 和 iTerminal Pro（"本应用"）（"我们"）。下载、安装或使用本应用即表示你同意本条款。如果你不同意，请不要使用本应用。</p>
+
+<h2>1. App Store 版本</h2>
+<p>如果你从 App Store 或 Mac App Store 获取本应用，则适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议</a>，本条款在不与其冲突的范围内同时适用。购买、续订、取消和退款由 Apple 处理。</p>
+
+<h2>2. 网站版本与许可</h2>
+<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人在其自有的最多 5 台 Mac 上解锁 Pro 功能。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
+
+<h2>3. 在本网站购买</h2>
+<p>我们的订单流程由我们的在线经销商 Paddle.com 负责。Paddle.com 是本网站所有订单的记录商家（Merchant of Record）。Paddle 负责处理所有客户咨询和退货。在本网站的购买还须遵守 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 买家条款</a>。价格在结账时显示，含适用税费。</p>
+<ul>
+<li><b>订阅</b>（月度或年度）在每个周期结束时自动续订，直至取消。你可以随时通过收据邮件中的链接或联系我们取消；Pro 在已付费期间结束前保持有效。</li>
+<li><b>永久</b>是一次性付款，可在我们提供本应用期间，于当前主要版本及我们为其发布的所有更新中使用 Pro。</li>
+<li>退款说明见<a href="/iterminal-site/zh-hans/refund/">退款政策</a>。</li>
+</ul>
+
+<h2>4. 你的使用</h2>
+<p>iTerminal 会连接服务器并执行你选择的命令。你需要确保自己有权访问所连接的服务器，并对你执行的命令以及密码和密钥的安全负责。请勿使用本应用违反法律或未经授权访问系统。</p>
+
+<h2>5. 第三方服务</h2>
+<p>可选功能使用由你控制的服务：用于同步的 iCloud（Apple），以及在你为 AI 助手添加自己的 Claude API 密钥时使用的 Anthropic。这些服务适用其各自的条款。请参阅<a href="/iterminal-site/zh-hans/privacy/">隐私政策</a>。</p>
+
+<h2>6. 更新与变更</h2>
+<p>我们可能会更新本应用，并更改或添加功能。我们可能会修改本条款；最新版本始终附日期发布在本页面。如果你在变更后继续使用本应用，即适用新条款。</p>
+
+<h2>7. 免责声明</h2>
+<p>在法律允许的范围内，本应用按"原样"和"现有"状态提供，不附带任何形式的保证。我们不保证本应用无错误或不中断。请务必备份重要数据。</p>
+
+<h2>8. 责任限制</h2>
+<p>在法律允许的范围内，我们不对因使用本应用而产生的间接或后果性损害、数据丢失或利润损失承担责任，且我们的全部责任以你在提出索赔前 12 个月内为本应用支付的金额为限。本条款中的任何内容均不限制你作为消费者依法不可限制的权利。</p>
+
+<h2>9. 终止</h2>
+<p>如果你违反本条款，你的许可即告终止。你可以随时删除本应用以停止使用。</p>
+
+<h2>10. 适用法律与联系方式</h2>
+<p>本条款受哈萨克斯坦共和国法律管辖，但不影响你所在国家的强制性消费者保护规定。问题：<a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></p>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/zh-hans/terms/">使用条款</a> · <a href="/iterminal-site/zh-hans/refund/">退款政策</a> · <a href="/iterminal-site/zh-hans/privacy/">隐私政策</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

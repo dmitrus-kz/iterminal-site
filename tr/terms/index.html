@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iTerminal Kullanım Koşulları</title>
+<meta name="description" content="iTerminal ve iTerminal Pro kullanım ve lisans koşulları.">
+<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/tr/terms/">
+<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/terms/">
+<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/terms/">
+<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/terms/">
+<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/terms/">
+<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/terms/">
+<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/terms/">
+<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/terms/">
+<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/terms/">
+<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/terms/">
+<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/terms/">
+<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/terms/">
+<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/terms/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/terms/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/terms/">
+<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/terms/">
+<script>
+(function(){try{
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="tr",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+ var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
+var pick=saved;
+if(!pick){var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
+ if(l.indexOf('zh')===0)pick=/hant|-tw|-hk|-mo/.test(l)?'zh-hant':'zh-hans';
+ else if(l.indexOf('pt')===0)pick='pt-br';
+ else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
+ if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+}catch(e){}})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7;--line:#8884}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+main{overflow-wrap:break-word}h1{hyphens:auto}
+.muted{color:var(--muted)}a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 18px;margin-bottom:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
+details.lang{position:relative;margin-left:auto}
+details.lang summary{cursor:pointer;list-style:none;color:var(--accent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+details.lang ul{position:absolute;right:0;z-index:2;list-style:none;margin:8px 0 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0003;min-width:180px;max-height:70vh;overflow:auto}
+details.lang li{margin:0}details.lang li a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--fg)}
+details.lang li a:hover{background:var(--card)}details.lang li a[aria-current]{font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
+</style></head>
+<body><main>
+<header><nav><a href="/iterminal-site/tr/">iTerminal</a><a href="/iterminal-site/tr/pricing/">Fiyatlar</a><a href="/iterminal-site/tr/terms/" class="here">Koşullar</a><a href="/iterminal-site/tr/refund/">İadeler</a><a href="/iterminal-site/tr/privacy/">Gizlilik</a><a href="/iterminal-site/tr/support/">Destek</a></nav>
+<details class="lang"><summary aria-label="Dil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Türkçe</span></summary><ul><li><a href="/iterminal-site/terms/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/terms/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/terms/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/terms/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/terms/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/terms/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/terms/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/terms/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/terms/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/terms/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/terms/" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">Türkçe</a></li><li><a href="/iterminal-site/uk/terms/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/terms/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/iterminal-site/zh-hant/terms/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<h1>Kullanım Koşulları</h1>
+<p class="muted">Mac, iPhone ve iPad için iTerminal · Son güncelleme: 1 Aralık 2026</p>
+<p class="note">Bu çeviri yalnızca bilgi amaçlıdır. Hukuken bağlayıcı olan <a href="/iterminal-site/terms/">İngilizce sürümdür</a>.</p>
+
+<p>Bu koşullar, Kazakistan’da bireysel bir geliştirici olan Dmitriy Ussov tarafından iTerminal adıyla geliştirilen iTerminal ve iTerminal Pro (“uygulama”) için geçerlidir (“biz”). Uygulamayı indirerek, yükleyerek veya kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız uygulamayı kullanmayın.</p>
+
+<h2>1. App Store sürümleri</h2>
+<p>Uygulamayı App Store’dan veya Mac App Store’dan edindiyseniz Apple’ın <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi</a> geçerlidir; bu koşullar da onunla çelişmediği ölçüde uygulanır. Satın alımlar, yenilemeler, iptaller ve iadeler Apple tarafından yürütülür.</p>
+
+<h2>2. Web sitesi sürümü ve lisans</h2>
+<p>Bu web sitesinden indirilen Mac sürümü için size, sahip olduğunuz veya kontrol ettiğiniz Mac’lerde uygulamayı yükleyip kullanmanız için kişisel, münhasır olmayan, devredilemez bir lisans veririz. Ücretsiz sürüm lisans anahtarı olmadan kullanılabilir. Pro lisans anahtarı, onu satın alan kişi için kendisine ait en fazla 5 Mac’te Pro özelliklerinin kilidini açar. Lisans anahtarlarını yeniden satamaz, herkese açık paylaşamaz, kiralayamaz veya alt lisanslayamazsınız; lisans denetimlerini kaldıramaz veya atlatamazsınız. Uygulama satılmaz, lisanslanır; açıkça verilmeyen tüm haklar bize aittir.</p>
+
+<h2>3. Bu web sitesindeki satın alımlar</h2>
+<p>Sipariş sürecimiz çevrimiçi satıcımız Paddle.com tarafından yürütülür. Paddle.com, sitemizdeki tüm siparişlerin Merchant of Record’udur. Tüm müşteri hizmetleri taleplerini Paddle karşılar ve iadeleri yönetir. Web sitesindeki satın alımlar ayrıca <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle Alıcı Koşulları</a>’na tabidir. Fiyatlar ödeme sırasında geçerli vergilerle birlikte gösterilir.</p>
+<ul>
+<li><b>Abonelikler</b> (aylık veya yıllık) iptal edilene kadar her dönemin sonunda otomatik olarak yenilenir. Makbuz e-postanızdaki bağlantıdan veya bize yazarak istediğiniz zaman iptal edebilirsiniz; Pro, ödenen dönemin sonuna kadar etkin kalır.</li>
+<li><b>Ömür boyu</b>, uygulamayı sunduğumuz sürece, mevcut ana sürümde ve onun için yayımladığımız tüm güncellemelerde Pro için tek seferlik bir ödemedir.</li>
+<li>İadeler <a href="/iterminal-site/tr/refund/">İade Politikası</a>’nda açıklanmıştır.</li>
+</ul>
+
+<h2>4. Kullanımınız</h2>
+<p>iTerminal sunuculara bağlanır ve sizin seçtiğiniz komutları çalıştırır. Bağlandığınız sunuculara erişim izninizin olmasından, çalıştırdığınız komutlardan ve parolalarınızla anahtarlarınızı güvende tutmaktan siz sorumlusunuz. Uygulamayı yasaları çiğnemek veya sistemlere yetkisiz erişmek için kullanmayın.</p>
+
+<h2>5. Üçüncü taraf hizmetler</h2>
+<p>İsteğe bağlı özellikler sizin kontrol ettiğiniz hizmetleri kullanır: eşzamanlama için iCloud (Apple) ve yapay zekâ asistanı için kendi Claude API anahtarınızı eklerseniz Anthropic. Bunlara kendi koşulları uygulanır. <a href="/iterminal-site/tr/privacy/">Gizlilik Politikası</a>’na bakın.</p>
+
+<h2>6. Güncellemeler ve değişiklikler</h2>
+<p>Uygulamayı güncelleyebilir, özellikleri değiştirebilir veya yenilerini ekleyebiliriz. Bu koşulları değiştirebiliriz; güncel sürüm her zaman tarihiyle birlikte bu sayfadadır. Bir değişiklikten sonra uygulamayı kullanmaya devam ederseniz yeni koşullar geçerli olur.</p>
+
+<h2>7. Garanti yoktur</h2>
+<p>Uygulama, yasaların izin verdiği ölçüde, hiçbir garanti olmaksızın “olduğu gibi” ve “mevcut olduğu şekliyle” sunulur. Hatasız veya kesintisiz çalışacağını garanti etmeyiz. Önemli verilerinizi her zaman yedekleyin.</p>
+
+<h2>8. Sorumluluğun sınırlandırılması</h2>
+<p>Yasaların izin verdiği ölçüde, uygulamanın kullanımından doğan dolaylı veya sonuç olarak ortaya çıkan zararlardan, veri kaybından veya kâr kaybından sorumlu değiliz ve toplam sorumluluğumuz, talepten önceki 12 ayda uygulama için ödediğiniz tutarla sınırlıdır. Bu koşullardaki hiçbir şey, yasa gereği sınırlanamayan tüketici haklarınızı sınırlamaz.</p>
+
+<h2>9. Fesih</h2>
+<p>Bu koşulları ihlal ederseniz lisansınız sona erer. Uygulamayı silerek istediğiniz zaman kullanmayı bırakabilirsiniz.</p>
+
+<h2>10. Uygulanacak hukuk ve iletişim</h2>
+<p>Bu koşullar, ülkenizin zorunlu tüketici koruma kurallarına halel getirmeksizin Kazakistan Cumhuriyeti yasalarına tabidir. Sorular: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/tr/terms/">Koşullar</a> · <a href="/iterminal-site/tr/refund/">İade Politikası</a> · <a href="/iterminal-site/tr/privacy/">Gizlilik Politikası</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

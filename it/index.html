@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iTerminal: SSH, SFTP e un terminale locale per Mac, iPhone e iPad</title>
+<meta name="description" content="iTerminal è un client SSH e SFTP con terminale locale su Mac: pannelli, schermo diviso, chiavi SSH nel portachiavi, tmux, inoltro delle porte e sincronizzazione iCloud.">
+<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/it/">
+<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/">
+<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/">
+<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/">
+<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/">
+<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/">
+<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/">
+<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/">
+<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/">
+<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/">
+<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/">
+<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/">
+<script>
+(function(){try{
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="it",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+ var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
+var pick=saved;
+if(!pick){var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
+ if(l.indexOf('zh')===0)pick=/hant|-tw|-hk|-mo/.test(l)?'zh-hant':'zh-hans';
+ else if(l.indexOf('pt')===0)pick='pt-br';
+ else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
+ if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+}catch(e){}})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7;--line:#8884}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+main{overflow-wrap:break-word}h1{hyphens:auto}
+.muted{color:var(--muted)}a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 18px;margin-bottom:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
+details.lang{position:relative;margin-left:auto}
+details.lang summary{cursor:pointer;list-style:none;color:var(--accent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+details.lang ul{position:absolute;right:0;z-index:2;list-style:none;margin:8px 0 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0003;min-width:180px;max-height:70vh;overflow:auto}
+details.lang li{margin:0}details.lang li a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--fg)}
+details.lang li a:hover{background:var(--card)}details.lang li a[aria-current]{font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
+</style></head>
+<body><main>
+<header><nav><a href="/iterminal-site/it/" class="here">iTerminal</a><a href="/iterminal-site/it/pricing/">Prezzi</a><a href="/iterminal-site/it/terms/">Termini</a><a href="/iterminal-site/it/refund/">Rimborsi</a><a href="/iterminal-site/it/privacy/">Privacy</a><a href="/iterminal-site/it/support/">Assistenza</a></nav>
+<details class="lang"><summary aria-label="Lingua"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Italiano</span></summary><ul><li><a href="/iterminal-site/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li><li><a href="/iterminal-site/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/iterminal-site/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<h1>iTerminal</h1>
+<p class="muted">SSH, SFTP e un terminale locale per Mac, iPhone e iPad</p>
+<p>iTerminal è un terminale per sviluppatori e amministratori di sistema. Collegati ai tuoi server via SSH, gestisci i loro file via SFTP e, su Mac, lavora anche in una shell locale nella stessa finestra, con pannelli e schermo diviso.</p>
+
+<h2>Funzioni</h2>
+<ul>
+<li><b>Sessioni SSH in pannelli</b>, schermo diviso, invio dell’input a più server contemporaneamente.</li>
+<li><b>Terminale locale su Mac</b>: la tua shell di login (zsh, bash, fish) in un pannello, accanto alle sessioni SSH.</li>
+<li><b>File manager SFTP</b> a due pannelli, trascinamento e un editor di codice con evidenziazione della sintassi.</li>
+<li><b>Chiavi SSH</b> (ed25519, RSA, ECDSA) nel portachiavi, protezione con Face ID / Touch ID, verifica degli host noti.</li>
+<li><b>Sessioni che resistono</b>: integrazione con tmux e riconnessione automatica.</li>
+<li><b>Inoltro delle porte, jump host</b> (ProxyJump) e importazione di <code>~/.ssh/config</code>.</li>
+<li><b>Snippet, cronologia dei comandi</b>, ricerca nell’output, trigger, log delle sessioni e riproduzione istantanea.</li>
+<li><b>Assistente IA</b>: spiega l’output e suggerisce comandi, con Apple Intelligence sul dispositivo o con la tua chiave API di Claude.</li>
+<li><b>Sincronizzazione iCloud</b> di host, snippet e chiavi tra i tuoi dispositivi.</li>
+<li>Temi, font (JetBrains Mono, Fira Code), input vocale, 14 lingue.</li>
+</ul>
+
+<h2>Scarica iTerminal</h2>
+<div class="cards">
+<div class="card"><h3>iPhone e iPad</h3><p>Dall’App Store. Gratis per iniziare, Pro in abbonamento o con acquisto singolo.</p><p class="muted">Presto sull’App Store.</p></div>
+<div class="card"><h3>Mac App Store</h3><p>Versione in sandbox, acquisti con il tuo Apple Account, condivisi con iPhone e iPad.</p><p class="muted">Presto sul Mac App Store.</p></div>
+<div class="card"><h3>Mac, da questo sito</h3><p>Firmata e autenticata da Apple, con accesso completo al Mac nel terminale locale. Pro con chiave di licenza.</p><p class="muted">Download in arrivo.</p></div>
+</div>
+<p>Gratis fino a due sessioni contemporanee. <a href="/iterminal-site/it/pricing/">Scopri cosa aggiunge Pro e quanto costa →</a></p>
+
+<h2>Privacy</h2>
+<p>Nessun account, nessuna analisi, nessun tracciamento. Server, password e chiavi restano sui tuoi dispositivi e nel tuo iCloud. <a href="/iterminal-site/it/privacy/">Informativa sulla privacy</a></p>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/it/terms/">Termini</a> · <a href="/iterminal-site/it/refund/">Politica di rimborso</a> · <a href="/iterminal-site/it/privacy/">Informativa sulla privacy</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

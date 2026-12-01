@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iTerminal 지원</title>
+<meta name="description" content="Mac, iPhone, iPad용 iTerminal 도움말 및 문의.">
+<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/ko/support/">
+<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/support/">
+<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/support/">
+<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/support/">
+<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/support/">
+<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/support/">
+<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/support/">
+<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/support/">
+<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/support/">
+<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/support/">
+<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/support/">
+<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/support/">
+<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/support/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/support/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/support/">
+<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/support/">
+<script>
+(function(){try{
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="ko",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+ var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
+var pick=saved;
+if(!pick){var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
+ if(l.indexOf('zh')===0)pick=/-hans(-|$)/.test(l)?'zh-hans':/-(hant|tw|hk|mo)(-|$)/.test(l)?'zh-hant':'zh-hans';
+ else if(l.indexOf('pt')===0)pick='pt-br';
+ else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
+ if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+}catch(e){}})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7;--line:#8884}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+main{overflow-wrap:break-word}h1{hyphens:auto}
+.muted{color:var(--muted)}a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 18px;margin-bottom:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
+details.lang{position:relative;margin-left:auto}
+details.lang summary{cursor:pointer;list-style:none;color:var(--accent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+details.lang ul{position:absolute;right:0;z-index:2;list-style:none;margin:8px 0 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0003;min-width:180px;max-height:70vh;overflow:auto}
+details.lang li{margin:0}details.lang li a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--fg)}
+details.lang li a:hover{background:var(--card)}details.lang li a[aria-current]{font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
+</style></head>
+<body><main>
+<header><nav><a href="/iterminal-site/ko/">iTerminal</a><a href="/iterminal-site/ko/pricing/">가격</a><a href="/iterminal-site/ko/terms/">이용 약관</a><a href="/iterminal-site/ko/refund/">환불</a><a href="/iterminal-site/ko/privacy/">개인정보</a><a href="/iterminal-site/ko/support/" class="here">지원</a></nav>
+<details class="lang"><summary aria-label="언어"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>한국어</span></summary><ul><li><a href="/iterminal-site/support/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/support/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/support/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/support/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/support/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/support/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/support/" hreflang="ko" lang="ko" data-lang="ko" aria-current="true">한국어</a></li><li><a href="/iterminal-site/pt-br/support/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/support/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/support/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/support/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/support/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/iterminal-site/zh-hant/support/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<h1>지원</h1>
+<p class="muted">iPhone, iPad, Mac용 iTerminal</p>
+<p><a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>로 연락하세요. 기기, 시스템 버전, iTerminal 버전(설정 → 정보)과 시도해 본 내용을 알려 주세요. 암호나 개인 키는 절대 보내지 마세요.</p>
+<p>앱에는 지원하는 모든 언어로 된 도움말이 내장되어 있습니다. iPhone과 iPad에서는 설정 → 도움말, Mac에서는 도움말 메뉴(⌘?)에서 볼 수 있습니다.</p>
+<h2>자주 묻는 질문</h2>
+<p><b>iPhone에서 다른 앱으로 전환하면 세션이 끊깁니다.</b> iOS는 백그라운드 앱을 곧 일시 정지하고, 서버는 연결을 닫습니다. 돌아오면 iTerminal이 다시 연결합니다. 프로그램이 계속 실행되게 하려면 호스트 설정에서 'tmux에서 시작'을 켜세요.</p>
+<p><b>서버가 RSA 키를 거부합니다.</b> 새 OpenSSH 버전은 오래된 ssh-rsa 서명을 사용하지 않습니다. 키에서 ed25519 키를 만들어 서버에 추가하세요.</p>
+<p><b>구독은 어떻게 취소하나요?</b> App Store: iPhone 또는 iPad의 설정 → 사용자 이름 → 구독, 또는 Mac의 App Store 앱에서. 웹사이트(Mac 버전): Paddle에서 받은 영수증 이메일의 링크를 사용하거나 당사에 연락하세요.</p>
+<p><b>환불은 어떻게 받나요?</b> <a href="/iterminal-site/ko/refund/">환불 정책</a>을 참고하세요.</p>
+<p><b>구입 항목은 어떻게 복원하나요?</b> 설정에서 iTerminal Pro를 열고 같은 Apple 계정으로 '구입 항목 복원'을 탭하세요.</p>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/ko/terms/">이용 약관</a> · <a href="/iterminal-site/ko/refund/">환불 정책</a> · <a href="/iterminal-site/ko/privacy/">개인정보 처리방침</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

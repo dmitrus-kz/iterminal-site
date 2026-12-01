@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iTerminal プライバシーポリシー</title>
+<meta name="description" content="iTerminal はデータを収集しません。アカウントなし、解析なし、トラッキングなし。">
+<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/ja/privacy/">
+<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/privacy/">
+<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/privacy/">
+<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/privacy/">
+<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/privacy/">
+<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/privacy/">
+<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/privacy/">
+<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/privacy/">
+<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/privacy/">
+<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/privacy/">
+<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/privacy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/privacy/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/privacy/">
+<script>
+(function(){try{
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="ja",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+ var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
+var pick=saved;
+if(!pick){var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
+ if(l.indexOf('zh')===0)pick=/-hans(-|$)/.test(l)?'zh-hans':/-(hant|tw|hk|mo)(-|$)/.test(l)?'zh-hant':'zh-hans';
+ else if(l.indexOf('pt')===0)pick='pt-br';
+ else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
+ if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+}catch(e){}})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7;--line:#8884}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+main{overflow-wrap:break-word}h1{hyphens:auto}
+.muted{color:var(--muted)}a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 18px;margin-bottom:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
+details.lang{position:relative;margin-left:auto}
+details.lang summary{cursor:pointer;list-style:none;color:var(--accent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+details.lang ul{position:absolute;right:0;z-index:2;list-style:none;margin:8px 0 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0003;min-width:180px;max-height:70vh;overflow:auto}
+details.lang li{margin:0}details.lang li a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--fg)}
+details.lang li a:hover{background:var(--card)}details.lang li a[aria-current]{font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
+</style></head>
+<body><main>
+<header><nav><a href="/iterminal-site/ja/">iTerminal</a><a href="/iterminal-site/ja/pricing/">価格</a><a href="/iterminal-site/ja/terms/">利用規約</a><a href="/iterminal-site/ja/refund/">返金</a><a href="/iterminal-site/ja/privacy/" class="here">プライバシー</a><a href="/iterminal-site/ja/support/">サポート</a></nav>
+<details class="lang"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>日本語</span></summary><ul><li><a href="/iterminal-site/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="/iterminal-site/kk/privacy/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/privacy/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/iterminal-site/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<h1>プライバシーポリシー</h1>
+<p class="muted">iPhone、iPad、Mac 用 iTerminal · 最終更新日：2026 年 12 月 1 日</p>
+<p class="note">この翻訳は参考用です。法的に有効なのは<a href="/iterminal-site/privacy/">英語版</a>です。</p>
+<p>iTerminal は SSH / SFTP クライアントです。あなたのデータがあなたのデバイスにとどまるように作られています。</p>
+<p><b>収集する情報：</b>ありません。iTerminal には解析、広告、トラッキング、アカウントがありません。開発者はアプリが通信するサーバを運用していません。</p>
+<p><b>デバイスに保存されるもの：</b>追加したサーバ、信頼済みサーバのフィンガープリント、設定はアプリのデータベースに保存されます。パスワードと秘密鍵はキーチェーンに保存されます。コマンド履歴、サーバのメモ、セッションログ、Claude API キー（追加した場合）はデバイスに残り、キーはキーチェーンに保管されます。</p>
+<p><b>オプションの iCloud 同期（iTerminal Pro）：</b>オンにすると、サーバ、スニペット、鍵の名前、信頼済みフィンガープリントがあなたのプライベート iCloud データベース（Apple CloudKit）に保存されます。パスワードと鍵は、それもオンにした場合に限り、エンドツーエンドで暗号化された iCloud キーチェーンに保存されます。開発者はあなたの iCloud データにアクセスできません。</p>
+<p><b>ネットワーク接続：</b>アプリはあなたが入力したサーバにのみ、デバイスから直接接続します。Anthropic には、自分の Claude API キーで AI アシスタントを使う場合にのみ接続します。</p>
+<p><b>AI アシスタント（オプション、iTerminal Pro）：</b>Apple Intelligence の場合、リクエストはデバイス上で処理されます。自分の Claude API キーを追加した場合、ターミナルの出力や質問したタスクは、アシスタントを使うときにのみ、あなたの Anthropic アカウントでデバイスから Anthropic に直接送信されます。Anthropic はそのデータを自社の<a href="https://www.anthropic.com/legal/privacy">プライバシーポリシー</a>に従って取り扱います。開発者は何も受け取りません。</p>
+<p><b>App Store での購入：</b>サブスクリプションと購入は Apple が処理します。開発者は支払い情報や個人情報を受け取りません。</p>
+<p><b>このサイトでの購入（Mac 版）：</b>注文は Merchant of Record（販売者）である販売代理店 Paddle.com が、<a href="https://www.paddle.com/legal/privacy">Paddle のプライバシーポリシー</a>に従って処理します。支払い情報は Paddle が収集し、当方が目にすることはありません。Paddle は、ライセンスの提供とサポートに必要な情報（氏名、メールアドレス、国、購入内容、ライセンスキー）を当方と共有します。当方はこれをその目的とサポートへの回答にのみ使用します。アプリはライセンスキーを Paddle で確認し、それ以外のデータは送信しません。</p>
+<p><b>Mac のローカルターミナル：</b>コマンドと出力は Mac に残り、アプリがどこかに送信することはありません。</p>
+<p><b>お子様について：</b>本アプリは、お子様を含め、誰からも意図的に情報を収集しません。</p>
+<p><b>データの削除：</b>アプリでホストと鍵を削除するか、アプリを削除するとデバイスからすべて消去されます。iCloud のデータは、アプリの同期設定または iCloud の設定から削除できます。</p>
+<p><b>変更とお問い合わせ：</b>本ポリシーが変更された場合、新しい版をこのページに掲載します。お問い合わせ：<a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></p>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/ja/terms/">利用規約</a> · <a href="/iterminal-site/ja/refund/">返金ポリシー</a> · <a href="/iterminal-site/ja/privacy/">プライバシーポリシー</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

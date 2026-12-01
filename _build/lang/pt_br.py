@@ -1,0 +1,162 @@
+HTML_LANG = 'pt-BR'
+NAME = 'Português (Brasil)'
+LANGUAGE = 'Idioma'
+NAV = ['iTerminal', 'Preços', 'Termos', 'Reembolsos', 'Privacidade', 'Suporte']
+FOOT = ['Termos', 'Política de reembolso', 'Política de privacidade']
+NOTE = 'Esta tradução é apenas informativa. A versão juridicamente vinculante é a <a href="@EN@">versão em inglês</a>.'
+PAGES = {}
+
+PAGES[''] = ('iTerminal: SSH, SFTP e um terminal local para Mac, iPhone e iPad', 'O iTerminal é um cliente SSH e SFTP com terminal local no Mac: abas, tela dividida, chaves SSH nas Chaves, tmux, encaminhamento de portas e sincronização com o iCloud.', '''
+<h1>iTerminal</h1>
+<p class="muted">SSH, SFTP e um terminal local para Mac, iPhone e iPad</p>
+<p>O iTerminal é um app de terminal para desenvolvedores e administradores de sistemas. Conecte-se aos seus servidores por SSH, gerencie os arquivos deles por SFTP e, no Mac, trabalhe também em um shell local na mesma janela, com abas e tela dividida.</p>
+
+<h2>Recursos</h2>
+<ul>
+<li><b>Sessões SSH em abas</b>, tela dividida e envio da digitação para vários servidores ao mesmo tempo.</li>
+<li><b>Terminal local no Mac</b>: seu próprio shell de login (zsh, bash, fish) em uma aba, ao lado das sessões SSH.</li>
+<li><b>Gerenciador de arquivos SFTP</b> com dois painéis, arrastar e soltar e editor de código com realce de sintaxe.</li>
+<li><b>Chaves SSH</b> (ed25519, RSA, ECDSA) guardadas nas Chaves, proteção com Face ID / Touch ID e verificação de hosts conhecidos.</li>
+<li><b>Sessões que não caem</b>: integração com tmux e reconexão automática.</li>
+<li><b>Encaminhamento de portas, jump hosts</b> (ProxyJump) e importação do <code>~/.ssh/config</code>.</li>
+<li><b>Snippets, histórico de comandos</b>, busca na saída, gatilhos, registros de sessão e repetição instantânea.</li>
+<li><b>Assistente de IA</b>: explica a saída e sugere comandos, com o Apple Intelligence no dispositivo ou com a sua própria chave da API do Claude.</li>
+<li><b>Sincronização com o iCloud</b> de hosts, snippets e chaves entre seus dispositivos.</li>
+<li>Temas, fontes (JetBrains Mono, Fira Code), entrada por voz, 14 idiomas.</li>
+</ul>
+
+<h2>Baixe o iTerminal</h2>
+<div class="cards">
+<div class="card"><h3>iPhone e iPad</h3><p>Na App Store. Grátis para começar, Pro por assinatura ou compra única.</p><p class="muted">Em breve na App Store.</p></div>
+<div class="card"><h3>Mac App Store</h3><p>Versão em sandbox, compras pela sua Apple Account, compartilhadas com iPhone e iPad.</p><p class="muted">Em breve na Mac App Store.</p></div>
+<div class="card"><h3>Mac, por este site</h3><p>Assinada e autenticada pela Apple, com acesso total ao seu Mac no terminal local. Pro com chave de licença.</p><p class="muted">Download em breve.</p></div>
+</div>
+<p>Grátis com até duas sessões ao mesmo tempo. <a href="@B@pricing/">Veja o que o Pro oferece e quanto custa →</a></p>
+
+<h2>Privacidade</h2>
+<p>Sem contas, sem análises, sem rastreamento. Seus servidores, senhas e chaves ficam nos seus dispositivos e no seu próprio iCloud. <a href="@B@privacy/">Política de privacidade</a></p>
+''')
+
+PAGES['pricing/'] = ('Preços do iTerminal', 'O iTerminal é grátis para começar. iTerminal Pro: US$ 2,99 por mês, US$ 19,99 por ano ou US$ 39,99 uma vez.', '''
+<h1>Preços</h1>
+<p class="muted">O iTerminal é grátis para começar. O Pro libera tudo.</p>
+
+<div class="cards">
+<div class="card"><h3>Grátis</h3><div class="price">$0</div><p class="muted">para sempre</p>
+<ul><li>Até 2 sessões ao mesmo tempo</li><li>SSH, SFTP, chaves, hosts conhecidos</li><li>Terminal local no Mac</li><li>Até 5 snippets, temas integrados</li></ul></div>
+<div class="card"><h3>Pro mensal</h3><div class="price">$2.99</div><p class="muted">por mês, renovação automática</p></div>
+<div class="card"><h3>Pro anual</h3><div class="price">$19.99</div><p class="muted">por ano, renovação automática</p></div>
+<div class="card"><h3>Pro vitalício</h3><div class="price">$39.99</div><p class="muted">compra única, sem assinatura</p></div>
+</div>
+<p class="muted">Preços em dólares americanos. Preços locais e impostos (IVA, imposto sobre vendas) aparecem no pagamento e podem variar conforme o país.</p>
+
+<h2>O que o Pro inclui</h2>
+<ul>
+<li>Sessões simultâneas ilimitadas</li>
+<li>Tela dividida: dois terminais ao mesmo tempo</li>
+<li>Gerenciador de arquivos com dois painéis e salvamento de arquivos no editor de código</li>
+<li>Encaminhamento de portas e jump hosts</li>
+<li>Sincronização com o iCloud de hosts, snippets e chaves</li>
+<li>Todos os temas, fontes e seus próprios temas de cores</li>
+<li>Snippets ilimitados</li>
+<li>Envio da digitação para vários servidores</li>
+<li>Gatilhos: destacar e notificar com base na saída</li>
+<li>Assistente de IA: explica a saída, sugere comandos</li>
+<li>Layouts salvos de abas e divisões</li>
+<li>Registros de sessão e repetição instantânea</li>
+<li>Gerenciador de senhas</li>
+<li>Cada novo recurso Pro assim que for lançado</li>
+</ul>
+
+<h2>Onde comprar</h2>
+<p><b>App Store (iPhone, iPad, Mac App Store):</b> compre dentro do app. A Apple cuida do pagamento, das renovações e do cancelamento; uma compra vale em todos os seus dispositivos Apple com a mesma Apple Account.</p>
+<p><b>Versão para Mac deste site:</b> compre neste site e receba uma chave de licença para digitar no app. Nosso processo de pedidos é conduzido pelo nosso revendedor on-line Paddle.com. A Paddle.com é a Merchant of Record de todos os pedidos do nosso site. A Paddle atende todas as dúvidas dos clientes e cuida das devoluções. Você pode cancelar a assinatura a qualquer momento pelo link no e-mail do recibo; o Pro continua ativo até o fim do período pago.</p>
+<p>Veja os <a href="@B@terms/">Termos</a> e a <a href="@B@refund/">Política de reembolso</a>. Dúvidas: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+''')
+
+PAGES['terms/'] = ('Termos de uso do iTerminal', 'Termos de uso e de licença do iTerminal e do iTerminal Pro.', '''
+<h1>Termos de uso</h1>
+<p class="muted">iTerminal para Mac, iPhone e iPad · Última atualização: 1º de dezembro de 2026</p>
+
+<p>Estes termos se aplicam ao iTerminal e ao iTerminal Pro (“o app”), criados por Dmitriy Ussov, desenvolvedor individual no Cazaquistão, sob o nome iTerminal (“nós”). Ao baixar, instalar ou usar o app, você concorda com eles. Se não concordar, não use o app.</p>
+
+<h2>1. Versões da App Store</h2>
+<p>Se você obteve o app na App Store ou na Mac App Store, aplica-se o <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrato de Licença do Usuário Final de Aplicativos Licenciados</a> da Apple, junto com estes termos no que não o contrariarem. Compras, renovações, cancelamentos e reembolsos são feitos pela Apple.</p>
+
+<h2>2. Versão do site e licença</h2>
+<p>Para a versão para Mac baixada deste site, concedemos a você uma licença pessoal, não exclusiva e intransferível para instalar e usar o app nos Macs que você possui ou controla. A versão gratuita pode ser usada sem chave de licença. Uma chave de licença Pro libera os recursos Pro para a pessoa que a comprou, em até 5 dos seus próprios Macs. Você não pode revender, compartilhar publicamente, alugar ou sublicenciar chaves de licença, nem remover ou burlar as verificações de licença. O app é licenciado, não vendido; reservamos todos os direitos não concedidos expressamente.</p>
+
+<h2>3. Compras neste site</h2>
+<p>Nosso processo de pedidos é conduzido pelo nosso revendedor on-line Paddle.com. A Paddle.com é a Merchant of Record de todos os pedidos do nosso site. A Paddle atende todas as dúvidas dos clientes e cuida das devoluções. As compras no site também estão sujeitas aos <a href="https://www.paddle.com/legal/checkout-buyer-terms">Termos do Comprador da Paddle</a>. Os preços aparecem no pagamento, com os impostos aplicáveis.</p>
+<ul>
+<li><b>As assinaturas</b> (mensais ou anuais) são renovadas automaticamente ao fim de cada período até serem canceladas. Você pode cancelar a qualquer momento pelo link no e-mail do recibo ou escrevendo para nós; o Pro continua ativo até o fim do período pago.</li>
+<li><b>Vitalício</b> é um pagamento único pelo Pro na versão principal atual e em todas as atualizações que lançarmos para ela, enquanto oferecermos o app.</li>
+<li>Os reembolsos estão descritos na <a href="@B@refund/">Política de reembolso</a>.</li>
+</ul>
+
+<h2>4. Seu uso</h2>
+<p>O iTerminal se conecta a servidores e executa os comandos que você escolhe. Você é responsável por ter permissão para acessar os servidores aos quais se conecta, pelos comandos que executa e por manter suas senhas e chaves seguras. Não use o app para violar a lei ou acessar sistemas sem autorização.</p>
+
+<h2>5. Serviços de terceiros</h2>
+<p>Recursos opcionais usam serviços que você controla: o iCloud (Apple) para sincronização e a Anthropic, se você adicionar sua própria chave da API do Claude para o assistente de IA. Aplicam-se os termos deles. Veja a <a href="@B@privacy/">Política de privacidade</a>.</p>
+
+<h2>6. Atualizações e alterações</h2>
+<p>Podemos atualizar o app e alterar ou adicionar recursos. Podemos alterar estes termos; a versão em vigor está sempre nesta página, com a data. Se você continuar usando o app depois de uma alteração, valem os novos termos.</p>
+
+<h2>7. Sem garantia</h2>
+<p>O app é fornecido “no estado em que se encontra” e “conforme disponível”, sem garantias de qualquer tipo, na medida permitida por lei. Não garantimos que ele funcione sem erros ou interrupções. Sempre faça backup dos seus dados importantes.</p>
+
+<h2>8. Limitação de responsabilidade</h2>
+<p>Na medida permitida por lei, não somos responsáveis por danos indiretos ou consequenciais, perda de dados ou lucros cessantes decorrentes do uso do app, e nossa responsabilidade total se limita ao valor que você pagou pelo app nos 12 meses anteriores à reclamação. Nada nestes termos limita direitos do consumidor que a lei não permite limitar.</p>
+
+<h2>9. Rescisão</h2>
+<p>Sua licença termina se você violar estes termos. Você pode parar de usar o app a qualquer momento, apagando-o.</p>
+
+<h2>10. Lei aplicável e contato</h2>
+<p>Estes termos são regidos pelas leis da República do Cazaquistão, sem prejuízo das normas obrigatórias de proteção ao consumidor do seu país. Dúvidas: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+''')
+
+PAGES['refund/'] = ('Política de reembolso do iTerminal', 'Reembolsos do iTerminal Pro: 14 dias para pedidos no site; compras na App Store pela Apple.', '''
+<h1>Política de reembolso</h1>
+<p class="muted">iTerminal Pro · Última atualização: 1º de dezembro de 2026</p>
+
+<h2>Compras neste site (versão para Mac)</h2>
+<p>Se o iTerminal Pro não servir para você, é possível obter um <b>reembolso total em até 14 dias</b> após a compra, sem precisar explicar o motivo. Isso vale para o primeiro pagamento de uma assinatura mensal ou anual e para a compra vitalícia. Pagamentos de renovação podem ser reembolsados em até 14 dias após a renovação, se você não tiver usado o Pro desde então.</p>
+<p>Para pedir o reembolso, responda ao e-mail do recibo da Paddle, use o link que está nele ou escreva para <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a> a partir do e-mail usado na compra. Nosso processo de pedidos é conduzido pelo nosso revendedor on-line Paddle.com, Merchant of Record de todos os pedidos do nosso site, que devolve o valor na forma de pagamento original. Depois do reembolso, a chave de licença deixa de funcionar.</p>
+<p>Cancelar uma assinatura interrompe as renovações futuras; o Pro continua ativo até o fim do período já pago.</p>
+
+<h2>Compras na App Store</h2>
+<p>A Apple cuida dos pagamentos e reembolsos das compras feitas no app no iPhone, iPad ou na Mac App Store. Peça o reembolso à Apple em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Nós mesmos não podemos reembolsar compras da App Store.</p>
+
+<p>Dúvidas: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+''')
+
+PAGES['privacy/'] = ('Política de privacidade do iTerminal', 'O iTerminal não coleta dados: sem contas, sem análises, sem rastreamento.', '''
+<h1>Política de privacidade</h1>
+<p class="muted">iTerminal para iPhone, iPad e Mac · Última atualização: 1º de dezembro de 2026</p>
+<p>O iTerminal é um cliente SSH e SFTP. Ele foi feito para que seus dados fiquem nos seus dispositivos.</p>
+<p><b>O que coletamos:</b> nada. O iTerminal não tem análises, publicidade, rastreamento nem contas. O desenvolvedor não mantém nenhum servidor com o qual o app se comunique.</p>
+<p><b>O que fica no seu dispositivo:</b> os servidores que você adiciona, as impressões digitais de servidores confiáveis e os ajustes são guardados no banco de dados do app. Senhas e chaves privadas ficam nas Chaves. Histórico de comandos, notas de servidores, registros de sessão e a chave da API do Claude (se você adicionar uma) ficam no dispositivo; a chave é guardada nas Chaves.</p>
+<p><b>Sincronização opcional com o iCloud (iTerminal Pro):</b> se você ativá-la, seus servidores, snippets, nomes de chaves e impressões digitais confiáveis são guardados no seu banco de dados privado do iCloud (Apple CloudKit). Senhas e chaves vão para as Chaves do iCloud, com criptografia de ponta a ponta, só se você ativar isso também. O desenvolvedor não tem acesso aos seus dados do iCloud.</p>
+<p><b>Conexões de rede:</b> o app se conecta apenas aos servidores que você informa, diretamente do seu dispositivo, e à Anthropic somente se você usar o assistente de IA com a sua própria chave da API do Claude.</p>
+<p><b>Assistente de IA (opcional, iTerminal Pro):</b> com o Apple Intelligence, as solicitações são processadas no seu dispositivo. Se você adicionar sua própria chave da API do Claude, a saída do terminal ou a tarefa sobre a qual você pergunta é enviada do seu dispositivo diretamente para a Anthropic, na sua conta da Anthropic, somente quando você usa o assistente. A Anthropic trata esses dados de acordo com a própria <a href="https://www.anthropic.com/legal/privacy">política de privacidade</a>. O desenvolvedor não recebe nada.</p>
+<p><b>Compras na App Store:</b> a Apple processa assinaturas e compras. O desenvolvedor não recebe dados de pagamento nem informações pessoais.</p>
+<p><b>Compras neste site (versão para Mac):</b> os pedidos são processados pelo nosso revendedor Paddle.com, a Merchant of Record, de acordo com a <a href="https://www.paddle.com/legal/privacy">política de privacidade da Paddle</a>. A Paddle coleta seus dados de pagamento; nós nunca os vemos. A Paddle compartilha conosco o necessário para entregar e dar suporte à sua licença: seu nome, endereço de e-mail, país, o que você comprou e a chave de licença. Usamos isso apenas para esse fim e para responder aos seus pedidos de suporte. O app verifica a chave de licença com a Paddle; nenhum outro dado é enviado.</p>
+<p><b>Terminal local no Mac:</b> comandos e saída ficam no seu Mac e nunca são enviados a lugar algum pelo app.</p>
+<p><b>Crianças:</b> o app não coleta intencionalmente informações de ninguém, incluindo crianças.</p>
+<p><b>Apagar dados:</b> apague hosts e chaves no app, ou apague o app para remover tudo do dispositivo. Os dados no seu iCloud podem ser removidos nos ajustes de sincronização do app ou nos ajustes do iCloud.</p>
+<p><b>Alterações e contato:</b> se esta política mudar, a nova versão será publicada nesta página. Dúvidas: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+''')
+
+PAGES['support/'] = ('Suporte do iTerminal', 'Ajuda e contato do iTerminal para Mac, iPhone e iPad.', '''
+<h1>Suporte</h1>
+<p class="muted">iTerminal para iPhone, iPad e Mac</p>
+<p>Escreva para <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>. Informe seu dispositivo, a versão do sistema e a versão do iTerminal (Ajustes → Sobre) e o que você já tentou. Nunca envie senhas ou chaves privadas.</p>
+<p>O app tem ajuda integrada em todos os idiomas compatíveis: no iPhone e iPad em Ajustes → Ajuda, e no Mac no menu Ajuda (⌘?).</p>
+<h2>Perguntas frequentes</h2>
+<p><b>A sessão cai quando troco de app no iPhone.</b> O iOS pausa os apps em segundo plano depois de pouco tempo, e o servidor fecha a conexão. Quando você volta, o iTerminal se reconecta. Ative “Iniciar no tmux” nos ajustes do host para que seus programas continuem rodando.</p>
+<p><b>O servidor recusa minha chave RSA.</b> As versões novas do OpenSSH desativam as assinaturas ssh-rsa antigas. Crie uma chave ed25519 em Chaves e adicione-a ao servidor.</p>
+<p><b>Como cancelo uma assinatura?</b> App Store: em Ajustes → seu nome → Assinaturas no iPhone ou iPad, ou no app App Store no Mac. Site (versão para Mac): pelo link no e-mail do recibo da Paddle, ou escreva para nós.</p>
+<p><b>Como peço reembolso?</b> Veja a <a href="@B@refund/">Política de reembolso</a>.</p>
+<p><b>Como restauro uma compra?</b> Abra o iTerminal Pro nos ajustes e toque em “Restaurar compras”, com a mesma Apple Account.</p>
+''')

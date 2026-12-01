@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preços do iTerminal</title>
+<meta name="description" content="O iTerminal é grátis para começar. iTerminal Pro: US$ 2,99 por mês, US$ 19,99 por ano ou US$ 39,99 uma vez.">
+<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/pricing/">
+<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/pricing/">
+<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/pricing/">
+<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/pricing/">
+<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/pricing/">
+<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/pricing/">
+<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/pricing/">
+<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/pricing/">
+<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/pricing/">
+<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/pricing/">
+<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/pricing/">
+<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/pricing/">
+<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/pricing/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/pricing/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/pricing/">
+<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/pricing/">
+<script>
+(function(){try{
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="pt-br",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+ var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
+var pick=saved;
+if(!pick){var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
+ if(l.indexOf('zh')===0)pick=/-hans(-|$)/.test(l)?'zh-hans':/-(hant|tw|hk|mo)(-|$)/.test(l)?'zh-hant':'zh-hans';
+ else if(l.indexOf('pt')===0)pick='pt-br';
+ else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
+ if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+}catch(e){}})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7;--line:#8884}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+main{overflow-wrap:break-word}h1{hyphens:auto}
+.muted{color:var(--muted)}a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 18px;margin-bottom:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
+details.lang{position:relative;margin-left:auto}
+details.lang summary{cursor:pointer;list-style:none;color:var(--accent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+details.lang ul{position:absolute;right:0;z-index:2;list-style:none;margin:8px 0 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0003;min-width:180px;max-height:70vh;overflow:auto}
+details.lang li{margin:0}details.lang li a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--fg)}
+details.lang li a:hover{background:var(--card)}details.lang li a[aria-current]{font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
+</style></head>
+<body><main>
+<header><nav><a href="/iterminal-site/pt-br/">iTerminal</a><a href="/iterminal-site/pt-br/pricing/" class="here">Preços</a><a href="/iterminal-site/pt-br/terms/">Termos</a><a href="/iterminal-site/pt-br/refund/">Reembolsos</a><a href="/iterminal-site/pt-br/privacy/">Privacidade</a><a href="/iterminal-site/pt-br/support/">Suporte</a></nav>
+<details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Português (Brasil)</span></summary><ul><li><a href="/iterminal-site/pricing/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/pricing/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/pricing/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/pricing/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/pricing/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/pricing/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/pricing/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/pricing/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/pricing/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br" aria-current="true">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/pricing/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/pricing/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/pricing/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/pricing/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/iterminal-site/zh-hant/pricing/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<h1>Preços</h1>
+<p class="muted">O iTerminal é grátis para começar. O Pro libera tudo.</p>
+
+<div class="cards">
+<div class="card"><h3>Grátis</h3><div class="price">$0</div><p class="muted">para sempre</p>
+<ul><li>Até 2 sessões ao mesmo tempo</li><li>SSH, SFTP, chaves, hosts conhecidos</li><li>Terminal local no Mac</li><li>Até 5 snippets, temas integrados</li></ul></div>
+<div class="card"><h3>Pro mensal</h3><div class="price">$2.99</div><p class="muted">por mês, renovação automática</p></div>
+<div class="card"><h3>Pro anual</h3><div class="price">$19.99</div><p class="muted">por ano, renovação automática</p></div>
+<div class="card"><h3>Pro vitalício</h3><div class="price">$39.99</div><p class="muted">compra única, sem assinatura</p></div>
+</div>
+<p class="muted">Preços em dólares americanos. Preços locais e impostos (IVA, imposto sobre vendas) aparecem no pagamento e podem variar conforme o país.</p>
+
+<h2>O que o Pro inclui</h2>
+<ul>
+<li>Sessões simultâneas ilimitadas</li>
+<li>Tela dividida: dois terminais ao mesmo tempo</li>
+<li>Gerenciador de arquivos com dois painéis e salvamento de arquivos no editor de código</li>
+<li>Encaminhamento de portas e jump hosts</li>
+<li>Sincronização com o iCloud de hosts, snippets e chaves</li>
+<li>Todos os temas, fontes e seus próprios temas de cores</li>
+<li>Snippets ilimitados</li>
+<li>Envio da digitação para vários servidores</li>
+<li>Gatilhos: destacar e notificar com base na saída</li>
+<li>Assistente de IA: explica a saída, sugere comandos</li>
+<li>Layouts salvos de abas e divisões</li>
+<li>Registros de sessão e repetição instantânea</li>
+<li>Gerenciador de senhas</li>
+<li>Cada novo recurso Pro assim que for lançado</li>
+</ul>
+
+<h2>Onde comprar</h2>
+<p><b>App Store (iPhone, iPad, Mac App Store):</b> compre dentro do app. A Apple cuida do pagamento, das renovações e do cancelamento; uma compra vale em todos os seus dispositivos Apple com a mesma Apple Account.</p>
+<p><b>Versão para Mac deste site:</b> compre neste site e receba uma chave de licença para digitar no app. Nosso processo de pedidos é conduzido pelo nosso revendedor on-line Paddle.com. A Paddle.com é a Merchant of Record de todos os pedidos do nosso site. A Paddle atende todas as dúvidas dos clientes e cuida das devoluções. Você pode cancelar a assinatura a qualquer momento pelo link no e-mail do recibo; o Pro continua ativo até o fim do período pago.</p>
+<p>Veja os <a href="/iterminal-site/pt-br/terms/">Termos</a> e a <a href="/iterminal-site/pt-br/refund/">Política de reembolso</a>. Dúvidas: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/pt-br/terms/">Termos</a> · <a href="/iterminal-site/pt-br/refund/">Política de reembolso</a> · <a href="/iterminal-site/pt-br/privacy/">Política de privacidade</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

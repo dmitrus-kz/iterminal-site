@@ -64,7 +64,7 @@ if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
 var pick=saved;
 if(!pick){var ls=navigator.languages||[navigator.language||''];
 for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
- if(l.indexOf('zh')===0)pick=/hant|-tw|-hk|-mo/.test(l)?'zh-hant':'zh-hans';
+ if(l.indexOf('zh')===0)pick=/-hans(-|$)/.test(l)?'zh-hans':/-(hant|tw|hk|mo)(-|$)/.test(l)?'zh-hant':'zh-hans';
  else if(l.indexOf('pt')===0)pick='pt-br';
  else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
  if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}

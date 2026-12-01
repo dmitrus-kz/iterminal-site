@@ -1,26 +1,35 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>iTerminal Privacy Policy</title><style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff}
-@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6}}
+<title>iTerminal Privacy Policy</title>
+<meta name="description" content="iTerminal collects no data: no accounts, no analytics, no tracking.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:720px;margin:0 auto;padding:40px 16px 64px}
-h1{font-size:34px;margin:0 0 4px}h2{margin-top:40px}
-.muted{color:var(--muted)}a{color:var(--accent)}nav a{margin-right:16px}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+.muted{color:var(--muted)}a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:32px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
 hr{border:none;border-top:1px solid #8884;margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
 <body><main>
-<nav><a href="/iterminal-site/">iTerminal</a><a href="/iterminal-site/privacy/">Privacy</a><a href="/iterminal-site/support/">Support</a></nav>
-
+<nav><a href="/iterminal-site/">iTerminal</a><a href="/iterminal-site/pricing/">Pricing</a><a href="/iterminal-site/terms/">Terms</a><a href="/iterminal-site/refund/">Refunds</a><a href="/iterminal-site/privacy/" class="here">Privacy</a><a href="/iterminal-site/support/">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">iTerminal for iPhone, iPad and Mac · Last updated: 30 November 2026</p>
+<p class="muted">iTerminal for iPhone, iPad and Mac · Last updated: 1 December 2026</p>
 <p>iTerminal is an SSH and SFTP client. It is built so that your data stays on your devices.</p>
 <p><b>What we collect:</b> nothing. iTerminal has no analytics, no advertising, no tracking and no accounts. The developer runs no server that the app talks to.</p>
 <p><b>What stays on your device:</b> the servers you add, trusted server fingerprints and settings are stored in the app's database. Passwords and private keys are stored in the Keychain. Command history, server notes, session logs and the Claude API key (if you add one) stay on the device; the key is kept in the Keychain.</p>
 <p><b>Optional iCloud sync (iTerminal Pro):</b> if you turn it on, your servers, snippets, key names and trusted fingerprints are stored in your private iCloud database (Apple CloudKit). Passwords and keys go to iCloud Keychain, end-to-end encrypted, only if you turn that on as well. The developer has no access to your iCloud data.</p>
 <p><b>Network connections:</b> the app connects only to the servers you enter, directly from your device, and to Anthropic only if you use the AI assistant with your own Claude API key.</p>
 <p><b>AI assistant (optional, iTerminal Pro):</b> with Apple Intelligence, requests are processed on your device. If you add your own Claude API key, the terminal output or the task you ask about is sent from your device directly to Anthropic, under your Anthropic account, only when you use the assistant. Anthropic handles that data under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. The developer receives nothing.</p>
-<p><b>Purchases:</b> Apple processes subscriptions and purchases. The developer receives no payment details or personal information.</p>
+<p><b>Purchases in the App Store:</b> Apple processes subscriptions and purchases. The developer receives no payment details or personal information.</p>
+<p><b>Purchases on this website (Mac version):</b> orders are processed by our reseller Paddle.com, the Merchant of Record, under <a href="https://www.paddle.com/legal/privacy">Paddle's privacy policy</a>. Paddle collects your payment details; we never see them. Paddle shares with us what we need to deliver and support your license: your name, email address, country, what you bought and the license key. We use it only for that and to answer your support requests. The app checks the license key against Paddle; no other data is sent.</p>
+<p><b>Local terminal on the Mac:</b> commands and output stay on your Mac and are never sent anywhere by the app.</p>
 <p><b>Children:</b> the app does not knowingly collect any information from anyone, including children.</p>
 <p><b>Deleting data:</b> delete hosts and keys in the app, or delete the app to remove everything from the device. Data in your iCloud can be removed in the app's sync settings or in your iCloud settings.</p>
 <p><b>Changes and contact:</b> if this policy changes, the new version will be published on this page. Questions: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
@@ -33,9 +42,13 @@ hr{border:none;border-top:1px solid #8884;margin:40px 0}
 <p><b>Синхронизация через iCloud (iTerminal Pro), по желанию:</b> если её включить, серверы, сниппеты, названия ключей и доверенные отпечатки хранятся в вашей личной базе iCloud (Apple CloudKit). Пароли и ключи попадают в Связку ключей iCloud со сквозным шифрованием, только если включить и это. У разработчика нет доступа к вашим данным в iCloud.</p>
 <p><b>Сетевые подключения:</b> приложение подключается только к серверам, которые вы указали, напрямую с вашего устройства, и к Anthropic, только если вы пользуетесь ИИ-помощником со своим ключом Claude API.</p>
 <p><b>ИИ-помощник (по желанию, iTerminal Pro):</b> с Apple Intelligence запросы обрабатываются на вашем устройстве. Если вы добавите свой ключ Claude API, вывод терминала или задача, о которой вы спрашиваете, отправляются с вашего устройства напрямую в Anthropic, от имени вашего аккаунта Anthropic, и только когда вы пользуетесь помощником. Эти данные Anthropic обрабатывает по своей <a href="https://www.anthropic.com/legal/privacy">политике конфиденциальности</a>. Разработчик ничего не получает.</p>
-<p><b>Покупки:</b> подписки и покупки обрабатывает Apple. Разработчик не получает платёжных данных и личной информации.</p>
+<p><b>Покупки в App Store:</b> подписки и покупки обрабатывает Apple. Разработчик не получает платёжных данных и личной информации.</p>
+<p><b>Покупки на этом сайте (версия для Mac):</b> заказы обрабатывает реселлер Paddle.com (Merchant of Record) по своей политике конфиденциальности. Платёжные данные видит только Paddle. Нам Paddle передаёт имя, email, страну, состав заказа и лицензионный ключ — только чтобы выдать и поддерживать лицензию и отвечать в поддержке.</p>
+<p><b>Локальный терминал на Mac:</b> команды и вывод остаются на вашем Mac, приложение никуда их не отправляет.</p>
 <p><b>Удаление данных:</b> удалите хосты и ключи в приложении или удалите приложение, чтобы стереть всё с устройства.</p>
 <p><b>Контакт:</b> <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
 </div>
 
-</main></body></html>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/terms/">Terms</a> · <a href="/iterminal-site/refund/">Refund Policy</a> · <a href="/iterminal-site/privacy/">Privacy Policy</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

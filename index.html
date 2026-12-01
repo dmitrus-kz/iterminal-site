@@ -1,20 +1,59 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>iTerminal</title><style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff}
-@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6}}
+<title>iTerminal — SSH, SFTP and a local terminal for Mac, iPhone and iPad</title>
+<meta name="description" content="iTerminal is an SSH and SFTP client with a local terminal on the Mac: tabs, split screen, SSH keys in the Keychain, tmux, port forwarding and iCloud sync.">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:720px;margin:0 auto;padding:40px 16px 64px}
-h1{font-size:34px;margin:0 0 4px}h2{margin-top:40px}
-.muted{color:var(--muted)}a{color:var(--accent)}nav a{margin-right:16px}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+.muted{color:var(--muted)}a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:32px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
 hr{border:none;border-top:1px solid #8884;margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
 <body><main>
-<nav><a href="/iterminal-site/">iTerminal</a><a href="/iterminal-site/privacy/">Privacy</a><a href="/iterminal-site/support/">Support</a></nav>
-
+<nav><a href="/iterminal-site/" class="here">iTerminal</a><a href="/iterminal-site/pricing/">Pricing</a><a href="/iterminal-site/terms/">Terms</a><a href="/iterminal-site/refund/">Refunds</a><a href="/iterminal-site/privacy/">Privacy</a><a href="/iterminal-site/support/">Support</a></nav>
 <h1>iTerminal</h1>
-<p class="muted">SSH and SFTP for iPhone, iPad and Mac</p>
-<p>A terminal for your servers: SSH sessions in tabs, SFTP with a code editor, SSH keys in the Keychain, tmux and auto-reconnect, port forwarding, jump hosts and iCloud sync.</p>
-<p><a href="/iterminal-site/privacy/">Privacy Policy</a> · <a href="/iterminal-site/support/">Support</a></p>
+<p class="muted">SSH, SFTP and a local terminal for Mac, iPhone and iPad</p>
+<p>iTerminal is a terminal app for developers and system administrators. Connect to your servers over SSH, manage their files over SFTP, and on the Mac work in a local shell in the same window, with tabs and split screen.</p>
 
-</main></body></html>
+<h2>Features</h2>
+<ul>
+<li><b>SSH sessions in tabs</b>, split screen, broadcast input to several servers.</li>
+<li><b>Local terminal on the Mac</b>: your own login shell (zsh, bash, fish) in a tab, next to your SSH sessions.</li>
+<li><b>SFTP file manager</b> with two panels, drag and drop, and a code editor with syntax highlighting.</li>
+<li><b>SSH keys</b> (ed25519, RSA, ECDSA) stored in the Keychain, Face ID / Touch ID protection, known-hosts checks.</li>
+<li><b>Sessions that survive</b>: tmux integration and automatic reconnection.</li>
+<li><b>Port forwarding, jump hosts</b> (ProxyJump) and import of <code>~/.ssh/config</code>.</li>
+<li><b>Snippets, command history</b>, search in the output, triggers, session logs and instant replay.</li>
+<li><b>AI assistant</b>: explain output and suggest commands, with Apple Intelligence on the device or your own Claude API key.</li>
+<li><b>iCloud sync</b> of hosts, snippets and keys between your devices.</li>
+<li>Themes, fonts (JetBrains Mono, Fira Code), voice input, 14 languages.</li>
+</ul>
+
+<h2>Get iTerminal</h2>
+<div class="cards">
+<div class="card"><h3>iPhone and iPad</h3><p>From the App Store. Free to start, Pro by subscription or a one-time purchase.</p><p class="muted">Coming soon to the App Store.</p></div>
+<div class="card"><h3>Mac App Store</h3><p>Sandboxed version, purchases through your Apple Account, shared with iPhone and iPad.</p><p class="muted">Coming soon to the Mac App Store.</p></div>
+<div class="card"><h3>Mac, from this website</h3><p>Signed and notarized by Apple, with full access to your Mac in the local terminal. Pro with a license key.</p><p class="muted">Download coming soon.</p></div>
+</div>
+<p>Free to use with up to two sessions at a time. <a href="/iterminal-site/pricing/">See what Pro adds and how much it costs →</a></p>
+
+<h2>Privacy</h2>
+<p>No accounts, no analytics, no tracking. Your servers, passwords and keys stay on your devices and in your own iCloud. <a href="/iterminal-site/privacy/">Privacy Policy</a></p>
+
+<hr>
+<h2 lang="ru">По-русски</h2>
+<div lang="ru">
+<p>iTerminal — терминал для разработчиков и администраторов: SSH-сессии во вкладках, SFTP с редактором кода, ключи SSH в Связке ключей, tmux и автопереподключение, проброс портов, jump host, синхронизация через iCloud. На Mac — ещё и локальный терминал в том же окне. Бесплатно до двух сессий одновременно, Pro — по подписке или разовой покупкой: <a href="/iterminal-site/pricing/">цены</a>.</p>
+</div>
+
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/terms/">Terms</a> · <a href="/iterminal-site/refund/">Refund Policy</a> · <a href="/iterminal-site/privacy/">Privacy Policy</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

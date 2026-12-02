@@ -76,7 +76,7 @@ PAGES['pricing/'] = ('iTerminal 价格', 'iTerminal 可免费开始使用。iTer
 
 PAGES['terms/'] = ('iTerminal 使用条款', 'iTerminal 和 iTerminal Pro 的使用条款与许可条款。', '''
 <h1>使用条款</h1>
-<p class="muted">适用于 Mac、iPhone 和 iPad 的 iTerminal · 最后更新：2026 年 12 月 1 日</p>
+<p class="muted">适用于 Mac、iPhone 和 iPad 的 iTerminal · 最后更新：2026 年 12 月 2 日</p>
 
 <p>本条款适用于由哈萨克斯坦个人开发者 Dmitriy Ussov 以 iTerminal 名义开发的 iTerminal 和 iTerminal Pro（"本应用"）（"我们"）。下载、安装或使用本应用即表示你同意本条款。如果你不同意，请不要使用本应用。</p>
 
@@ -84,7 +84,7 @@ PAGES['terms/'] = ('iTerminal 使用条款', 'iTerminal 和 iTerminal Pro 的使
 <p>如果你从 App Store 或 Mac App Store 获取本应用，则适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议</a>，本条款在不与其冲突的范围内同时适用。购买、续订、取消和退款由 Apple 处理。</p>
 
 <h2>2. 网站版本与许可</h2>
-<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人在其自有的最多 5 台 Mac 上解锁 Pro 功能。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
+<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人解锁 Pro 功能：适用于登录其本人 iCloud 账户的所有设备，以及其自有的、未登录 iCloud 的最多 5 台 Mac。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
 
 <h2>3. 在本网站购买</h2>
 <p>我们的订单流程由我们的在线经销商 Paddle.com 负责。Paddle.com 是本网站所有订单的记录商家（Merchant of Record）。Paddle 负责处理所有客户咨询和退货。在本网站的购买还须遵守 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 买家条款</a>。价格在结账时显示，含适用税费。</p>
@@ -133,7 +133,7 @@ PAGES['refund/'] = ('iTerminal 退款政策', 'iTerminal Pro 退款：网站订�
 
 PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据：无账户、无分析、无跟踪。', '''
 <h1>隐私政策</h1>
-<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 1 日</p>
+<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 2 日</p>
 <p>iTerminal 是一款 SSH 和 SFTP 客户端，其设计让你的数据始终留在你的设备上。</p>
 <p><b>我们收集什么：</b>什么都不收集。iTerminal 没有分析、广告、跟踪和账户。开发者不运营任何与本应用通信的服务器。</p>
 <p><b>保存在你设备上的内容：</b>你添加的服务器、受信任的服务器指纹和设置保存在应用的数据库中。密码和私钥保存在钥匙串中。命令历史、服务器备注、会话日志以及 Claude API 密钥（如果你添加了）保留在设备上；该密钥保存在钥匙串中。</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据�
 <p><b>网络连接：</b>本应用只会从你的设备直接连接你输入的服务器；只有当你使用自己的 Claude API 密钥使用 AI 助手时，才会连接 Anthropic。</p>
 <p><b>AI 助手（可选，iTerminal Pro）：</b>使用 Apple 智能时，请求在你的设备上处理。如果你添加了自己的 Claude API 密钥，只有在你使用助手时，终端输出或你询问的任务才会以你的 Anthropic 账户从设备直接发送给 Anthropic。Anthropic 按照其自身的<a href="https://www.anthropic.com/legal/privacy">隐私政策</a>处理这些数据。开发者不会收到任何内容。</p>
 <p><b>在 App Store 购买：</b>订阅和购买由 Apple 处理。开发者不会收到付款信息或个人信息。</p>
-<p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用通过 Paddle 验证许可证密钥，不会发送其他任何数据。</p>
+<p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用会将许可证密钥和一个匿名代码（你的 iCloud 用户标识符的单向哈希；在未登录 iCloud 的 Mac 上则为硬件标识符的单向哈希）发送到我们位于 Cloudflare 的许可证服务器。服务器通过 Paddle 验证密钥，并将这些代码与订单号一起保存，用于了解该购买用于哪个 iCloud 账户和哪些 Mac；不会发送其他任何数据。密钥还会保存在你的 iCloud 中，以便你的其他设备获得 Pro。</p>
 <p><b>Mac 上的本地终端：</b>命令和输出保留在你的 Mac 上，本应用不会将其发送到任何地方。</p>
 <p><b>儿童：</b>本应用不会有意收集任何人的信息，包括儿童。</p>
 <p><b>删除数据：</b>在应用中删除主机和密钥，或删除应用以清除设备上的全部内容。iCloud 中的数据可在应用的同步设置或你的 iCloud 设置中删除。</p>
@@ -158,5 +158,29 @@ PAGES['support/'] = ('iTerminal 支持', '适用于 Mac、iPhone 和 iPad 的 iT
 <p><b>服务器拒绝我的 RSA 密钥。</b>新版 OpenSSH 停用了旧的 ssh-rsa 签名。请在"密钥"中创建 ed25519 密钥并将其添加到服务器。</p>
 <p><b>如何取消订阅？</b>App Store：在 iPhone 或 iPad 的 设置 → 你的姓名 → 订阅 中，或在 Mac 的 App Store 应用中。网站（Mac 版）：使用 Paddle 收据邮件中的链接，或写信给我们。</p>
 <p><b>如何申请退款？</b>请参阅<a href="@B@refund/">退款政策</a>。</p>
-<p><b>如何恢复购买？</b>在设置中打开 iTerminal Pro，使用同一 Apple 账户轻点"恢复购买"。</p>
+<p><b>如何恢复购买？</b>在设置中打开 iTerminal Pro，使用同一 Apple 账户轻点"恢复购买"。本网站版本（Mac）：在设置 → iTerminal Pro 中粘贴许可证密钥或订单号。</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = '购买'
+BUYNOTE = '这些按钮适用于本网站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，请在 App 内购买。在此购买的 Pro 也适用于这些版本，只要设备登录的是同一个 iCloud 账户。'
+PLANS = ['按月', '按年', '终身']
+THANKS = {
+    'loading': '正在获取许可证密钥…',
+    'pending': '付款仍在确认中。几秒后将重试…',
+    'key': '你的许可证密钥',
+    'copy': '复制密钥',
+    'copied': '已复制',
+    'open': '在 iTerminal 中打开',
+    'plan': '方案',
+    'how': '点击“在 iTerminal 中打开”，或将密钥粘贴到 iTerminal → 设置 → iTerminal Pro。请保存密钥和订单号 {txn}：任意一个都可以再次激活 Pro。',
+    'sub': '订阅会自动续期。你可以随时通过 Paddle 收据邮件中的链接取消；Pro 会保留到已付费周期结束。',
+    'noorder': '此链接中没有订单号。如果你已付款，请附上收据邮件联系我们。',
+    'error': '暂时无法获取你的密钥。你的付款是安全的：请写信至 iterminal@usov.kz 并附上订单号 {txn}，我们会把密钥发给你。',
+}
+
+PAGES['thanks/'] = ('感谢购买 iTerminal Pro', '你的 iTerminal Pro 许可证密钥。', '''
+<h1>谢谢！</h1>
+<p class="muted">你购买的 iTerminal Pro</p>
+<div id="license" class="note"><noscript>请启用 JavaScript 查看许可证密钥，或写信至 iterminal@usov.kz。</noscript></div>
 ''')

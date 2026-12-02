@@ -76,7 +76,7 @@ PAGES['pricing/'] = ('Prezzi di iTerminal', 'iTerminal è gratis per iniziare. i
 
 PAGES['terms/'] = ('Termini di utilizzo di iTerminal', 'Termini di utilizzo e di licenza di iTerminal e iTerminal Pro.', '''
 <h1>Termini di utilizzo</h1>
-<p class="muted">iTerminal per Mac, iPhone e iPad · Ultimo aggiornamento: 1 dicembre 2026</p>
+<p class="muted">iTerminal per Mac, iPhone e iPad · Ultimo aggiornamento: 2 dicembre 2026</p>
 
 <p>Questi termini si applicano a iTerminal e iTerminal Pro («l’app»), realizzati da Dmitriy Ussov, sviluppatore individuale in Kazakistan, con il nome iTerminal («noi»). Scaricando, installando o usando l’app li accetti. Se non li accetti, non usare l’app.</p>
 
@@ -84,7 +84,7 @@ PAGES['terms/'] = ('Termini di utilizzo di iTerminal', 'Termini di utilizzo e di
 <p>Se hai ottenuto l’app dall’App Store o dal Mac App Store, si applica il <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contratto di licenza per l’utente finale delle applicazioni concesse in licenza</a> di Apple, insieme a questi termini dove non sono in contrasto con esso. Acquisti, rinnovi, annullamenti e rimborsi sono gestiti da Apple.</p>
 
 <h2>2. Versione del sito e licenza</h2>
-<p>Per la versione Mac scaricata da questo sito ti concediamo una licenza personale, non esclusiva e non trasferibile per installare e usare l’app sui Mac di tua proprietà o sotto il tuo controllo. La versione gratuita può essere usata senza chiave di licenza. Una chiave di licenza Pro sblocca le funzioni Pro per la persona che l’ha acquistata, su un massimo di 5 suoi Mac. Non puoi rivendere, condividere pubblicamente, noleggiare o concedere in sublicenza le chiavi, né rimuovere o aggirare i controlli di licenza. L’app è concessa in licenza, non venduta; ci riserviamo tutti i diritti non espressamente concessi.</p>
+<p>Per la versione Mac scaricata da questo sito ti concediamo una licenza personale, non esclusiva e non trasferibile per installare e usare l’app sui Mac di tua proprietà o sotto il tuo controllo. La versione gratuita può essere usata senza chiave di licenza. Una chiave di licenza Pro sblocca le funzioni Pro per la persona che l’ha acquistata: su tutti i suoi dispositivi che hanno effettuato l’accesso al suo account iCloud e su un massimo di 5 suoi Mac che non hanno effettuato l’accesso a iCloud. Non puoi rivendere, condividere pubblicamente, noleggiare o concedere in sublicenza le chiavi, né rimuovere o aggirare i controlli di licenza. L’app è concessa in licenza, non venduta; ci riserviamo tutti i diritti non espressamente concessi.</p>
 
 <h2>3. Acquisti su questo sito</h2>
 <p>Il nostro processo di ordine è gestito dal nostro rivenditore online Paddle.com. Paddle.com è il Merchant of Record per tutti gli ordini sul nostro sito. Paddle gestisce tutte le richieste dei clienti e i resi. Gli acquisti sul sito sono soggetti anche ai <a href="https://www.paddle.com/legal/checkout-buyer-terms">Termini per gli acquirenti di Paddle</a>. I prezzi sono mostrati al pagamento, comprese le imposte applicabili.</p>
@@ -133,7 +133,7 @@ PAGES['refund/'] = ('Politica di rimborso di iTerminal', 'Rimborsi di iTerminal 
 
 PAGES['privacy/'] = ('Informativa sulla privacy di iTerminal', 'iTerminal non raccoglie dati: nessun account, nessuna analisi, nessun tracciamento.', '''
 <h1>Informativa sulla privacy</h1>
-<p class="muted">iTerminal per iPhone, iPad e Mac · Ultimo aggiornamento: 1 dicembre 2026</p>
+<p class="muted">iTerminal per iPhone, iPad e Mac · Ultimo aggiornamento: 2 dicembre 2026</p>
 <p>iTerminal è un client SSH e SFTP. È progettato perché i tuoi dati restino sui tuoi dispositivi.</p>
 <p><b>Cosa raccogliamo:</b> nulla. iTerminal non ha analisi, pubblicità, tracciamento né account. Lo sviluppatore non gestisce alcun server con cui l’app comunichi.</p>
 <p><b>Cosa resta sul dispositivo:</b> i server che aggiungi, le impronte dei server attendibili e le impostazioni sono salvati nel database dell’app. Password e chiavi private sono salvate nel portachiavi. Cronologia dei comandi, note sui server, log delle sessioni e la chiave API di Claude (se ne aggiungi una) restano sul dispositivo; la chiave è conservata nel portachiavi.</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('Informativa sulla privacy di iTerminal', 'iTerminal non ra
 <p><b>Connessioni di rete:</b> l’app si collega solo ai server che inserisci, direttamente dal tuo dispositivo, e ad Anthropic solo se usi l’assistente IA con la tua chiave API di Claude.</p>
 <p><b>Assistente IA (facoltativo, iTerminal Pro):</b> con Apple Intelligence le richieste sono elaborate sul dispositivo. Se aggiungi la tua chiave API di Claude, l’output del terminale o l’attività su cui chiedi aiuto viene inviato dal tuo dispositivo direttamente ad Anthropic, con il tuo account Anthropic, solo quando usi l’assistente. Anthropic tratta questi dati secondo la propria <a href="https://www.anthropic.com/legal/privacy">informativa sulla privacy</a>. Lo sviluppatore non riceve nulla.</p>
 <p><b>Acquisti sull’App Store:</b> Apple elabora abbonamenti e acquisti. Lo sviluppatore non riceve dati di pagamento né informazioni personali.</p>
-<p><b>Acquisti su questo sito (versione Mac):</b> gli ordini sono elaborati dal nostro rivenditore Paddle.com, il Merchant of Record, secondo l’<a href="https://www.paddle.com/legal/privacy">informativa sulla privacy di Paddle</a>. Paddle raccoglie i tuoi dati di pagamento; noi non li vediamo mai. Paddle ci comunica ciò che serve per fornire e assistere la tua licenza: nome, indirizzo email, paese, cosa hai acquistato e la chiave di licenza. Li usiamo solo per questo e per rispondere alle tue richieste di assistenza. L’app verifica la chiave di licenza con Paddle; non vengono inviati altri dati.</p>
+<p><b>Acquisti su questo sito (versione Mac):</b> gli ordini sono elaborati dal nostro rivenditore Paddle.com, il Merchant of Record, secondo l’<a href="https://www.paddle.com/legal/privacy">informativa sulla privacy di Paddle</a>. Paddle raccoglie i tuoi dati di pagamento; noi non li vediamo mai. Paddle ci comunica ciò che serve per fornire e assistere la tua licenza: nome, indirizzo email, paese, cosa hai acquistato e la chiave di licenza. Li usiamo solo per questo e per rispondere alle tue richieste di assistenza. L’app invia la chiave di licenza e un codice anonimo (un hash unidirezionale del tuo identificatore utente iCloud o, su un Mac che non ha effettuato l’accesso a iCloud, di un identificatore hardware) al nostro server delle licenze su Cloudflare. Il server verifica la chiave con Paddle e conserva questi codici insieme al numero d’ordine, per sapere con quale account iCloud e su quali Mac l’acquisto è in uso; non vengono inviati altri dati. La chiave viene inoltre conservata nel tuo iCloud, così gli altri tuoi dispositivi ottengono Pro.</p>
 <p><b>Terminale locale su Mac:</b> comandi e output restano sul tuo Mac e l’app non li invia mai da nessuna parte.</p>
 <p><b>Minori:</b> l’app non raccoglie consapevolmente informazioni da nessuno, minori compresi.</p>
 <p><b>Eliminazione dei dati:</b> elimina host e chiavi nell’app, oppure elimina l’app per rimuovere tutto dal dispositivo. I dati nel tuo iCloud possono essere rimossi nelle impostazioni di sincronizzazione dell’app o nelle impostazioni di iCloud.</p>
@@ -158,5 +158,29 @@ PAGES['support/'] = ('Assistenza iTerminal', 'Aiuto e contatti per iTerminal su 
 <p><b>Il server rifiuta la mia chiave RSA.</b> Le nuove versioni di OpenSSH disattivano le vecchie firme ssh-rsa. Crea una chiave ed25519 in Chiavi e aggiungila al server.</p>
 <p><b>Come annullo un abbonamento?</b> App Store: in Impostazioni → il tuo nome → Abbonamenti su iPhone o iPad, oppure nell’app App Store su Mac. Sito (versione Mac): dal link nell’email della ricevuta di Paddle, oppure scrivici.</p>
 <p><b>Come ottengo un rimborso?</b> Consulta la <a href="@B@refund/">Politica di rimborso</a>.</p>
-<p><b>Come ripristino un acquisto?</b> Apri iTerminal Pro nelle impostazioni e tocca «Ripristina acquisti», con lo stesso Apple Account.</p>
+<p><b>Come ripristino un acquisto?</b> Apri iTerminal Pro nelle impostazioni e tocca «Ripristina acquisti», con lo stesso Apple Account. Versione da questo sito (Mac): incolla la chiave di licenza o il numero d’ordine in Impostazioni → iTerminal Pro.</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = 'Acquista'
+BUYNOTE = 'Questi pulsanti sono per la versione Mac di questo sito. Su iPhone, iPad e nel Mac App Store acquista dall’app. Il Pro acquistato qui funziona anche in quelle versioni, sui dispositivi che hanno effettuato l’accesso allo stesso account iCloud.'
+PLANS = ['Mensile', 'Annuale', 'A vita']
+THANKS = {
+    'loading': 'Recupero della chiave di licenza…',
+    'pending': 'Il pagamento è ancora in fase di conferma. Nuovo tentativo tra pochi secondi…',
+    'key': 'La tua chiave di licenza',
+    'copy': 'Copia chiave',
+    'copied': 'Copiata',
+    'open': 'Apri in iTerminal',
+    'plan': 'Piano',
+    'how': 'Fai clic su «Apri in iTerminal» oppure incolla la chiave in iTerminal → Impostazioni → iTerminal Pro. Conserva la chiave e il numero d’ordine {txn}: con uno dei due puoi riattivare Pro.',
+    'sub': 'L’abbonamento si rinnova automaticamente. Puoi annullarlo in qualsiasi momento dal link nell’email di ricevuta di Paddle; Pro resta attivo fino alla fine del periodo pagato.',
+    'noorder': 'Questo link non contiene il numero d’ordine. Se hai già pagato, scrivici allegando l’email di ricevuta.',
+    'error': 'Non è stato possibile ottenere la chiave in questo momento. Il pagamento è al sicuro: scrivi a iterminal@usov.kz con il numero d’ordine {txn} e ti invieremo la chiave.',
+}
+
+PAGES['thanks/'] = ('Grazie per aver acquistato iTerminal Pro', 'La tua chiave di licenza di iTerminal Pro.', '''
+<h1>Grazie!</h1>
+<p class="muted">Il tuo acquisto di iTerminal Pro</p>
+<div id="license" class="note"><noscript>Attiva JavaScript per vedere la chiave di licenza, oppure scrivi a iterminal@usov.kz.</noscript></div>
 ''')

@@ -76,7 +76,7 @@ PAGES['pricing/'] = ('iTerminal 가격', 'iTerminal은 무료로 시작할 수 �
 
 PAGES['terms/'] = ('iTerminal 이용 약관', 'iTerminal 및 iTerminal Pro의 이용 약관과 라이선스 조건.', '''
 <h1>이용 약관</h1>
-<p class="muted">Mac, iPhone, iPad용 iTerminal · 최종 업데이트: 2026년 12월 1일</p>
+<p class="muted">Mac, iPhone, iPad용 iTerminal · 최종 업데이트: 2026년 12월 2일</p>
 
 <p>본 약관은 카자흐스탄의 개인 개발자 Dmitriy Ussov가 iTerminal이라는 이름으로 제공하는 iTerminal 및 iTerminal Pro(이하 "앱")에 적용됩니다(이하 "당사"). 앱을 다운로드, 설치 또는 사용하면 본 약관에 동의하는 것입니다. 동의하지 않으면 앱을 사용하지 마세요.</p>
 
@@ -84,7 +84,7 @@ PAGES['terms/'] = ('iTerminal 이용 약관', 'iTerminal 및 iTerminal Pro의 �
 <p>App Store 또는 Mac App Store에서 앱을 받은 경우 Apple의 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">라이선스 응용 프로그램 최종 사용자 사용권 계약</a>이 적용되며, 본 약관은 그와 상충하지 않는 범위에서 함께 적용됩니다. 구입, 갱신, 취소, 환불은 Apple이 처리합니다.</p>
 
 <h2>2. 웹사이트 버전과 라이선스</h2>
-<p>이 웹사이트에서 다운로드한 Mac 버전에 대해, 당사는 귀하가 소유하거나 관리하는 Mac에 앱을 설치하고 사용할 수 있는 개인적, 비독점적, 양도 불가능한 라이선스를 부여합니다. 무료 버전은 라이선스 키 없이 사용할 수 있습니다. Pro 라이선스 키는 이를 구입한 본인에게 본인 소유 Mac 최대 5대에서 Pro 기능을 활성화합니다. 라이선스 키를 재판매, 공개 공유, 대여 또는 재라이선스하거나, 라이선스 확인을 제거하거나 우회해서는 안 됩니다. 앱은 판매가 아니라 사용 허가되며, 명시적으로 부여되지 않은 모든 권리는 당사에 있습니다.</p>
+<p>이 웹사이트에서 다운로드한 Mac 버전에 대해, 당사는 귀하가 소유하거나 관리하는 Mac에 앱을 설치하고 사용할 수 있는 개인적, 비독점적, 양도 불가능한 라이선스를 부여합니다. 무료 버전은 라이선스 키 없이 사용할 수 있습니다. Pro 라이선스 키는 이를 구입한 본인에게, 본인의 iCloud 계정으로 로그인한 모든 기기와 iCloud에 로그인하지 않은 본인 소유 Mac 최대 5대에서 Pro 기능을 활성화합니다. 라이선스 키를 재판매, 공개 공유, 대여 또는 재라이선스하거나, 라이선스 확인을 제거하거나 우회해서는 안 됩니다. 앱은 판매가 아니라 사용 허가되며, 명시적으로 부여되지 않은 모든 권리는 당사에 있습니다.</p>
 
 <h2>3. 이 웹사이트에서의 구입</h2>
 <p>주문 절차는 온라인 리셀러인 Paddle.com이 진행합니다. Paddle.com은 당사 웹사이트의 모든 주문에 대한 Merchant of Record(판매자)입니다. 모든 고객 문의와 반품은 Paddle이 처리합니다. 웹사이트에서의 구입에는 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 구매자 약관</a>도 적용됩니다. 가격은 결제 시 해당 세금을 포함해 표시됩니다.</p>
@@ -133,7 +133,7 @@ PAGES['refund/'] = ('iTerminal 환불 정책', 'iTerminal Pro 환불: 웹사이�
 
 PAGES['privacy/'] = ('iTerminal 개인정보 처리방침', 'iTerminal은 데이터를 수집하지 않습니다. 계정 없음, 분석 없음, 추적 없음.', '''
 <h1>개인정보 처리방침</h1>
-<p class="muted">iPhone, iPad, Mac용 iTerminal · 최종 업데이트: 2026년 12월 1일</p>
+<p class="muted">iPhone, iPad, Mac용 iTerminal · 최종 업데이트: 2026년 12월 2일</p>
 <p>iTerminal은 SSH 및 SFTP 클라이언트입니다. 데이터가 내 기기에 남도록 설계되었습니다.</p>
 <p><b>수집하는 정보:</b> 없습니다. iTerminal에는 분석, 광고, 추적, 계정이 없습니다. 개발자는 앱이 통신하는 서버를 운영하지 않습니다.</p>
 <p><b>기기에 남는 정보:</b> 추가한 서버, 신뢰하는 서버 지문, 설정은 앱의 데이터베이스에 저장됩니다. 암호와 개인 키는 키체인에 저장됩니다. 명령 기록, 서버 메모, 세션 로그, Claude API 키(추가한 경우)는 기기에 남으며, 키는 키체인에 보관됩니다.</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal 개인정보 처리방침', 'iTerminal은 데이
 <p><b>네트워크 연결:</b> 앱은 내가 입력한 서버에만 기기에서 직접 연결하며, Anthropic에는 내 Claude API 키로 AI 어시스턴트를 사용할 때만 연결합니다.</p>
 <p><b>AI 어시스턴트(선택 사항, iTerminal Pro):</b> Apple Intelligence를 사용하면 요청이 기기에서 처리됩니다. 내 Claude API 키를 추가하면, 어시스턴트를 사용할 때에만 터미널 출력이나 질문한 작업이 내 Anthropic 계정으로 기기에서 Anthropic에 직접 전송됩니다. Anthropic은 해당 데이터를 자체 <a href="https://www.anthropic.com/legal/privacy">개인정보 처리방침</a>에 따라 처리합니다. 개발자는 아무것도 받지 않습니다.</p>
 <p><b>App Store에서의 구입:</b> 구독과 구입은 Apple이 처리합니다. 개발자는 결제 정보나 개인 정보를 받지 않습니다.</p>
-<p><b>이 웹사이트에서의 구입(Mac 버전):</b> 주문은 Merchant of Record(판매자)인 리셀러 Paddle.com이 <a href="https://www.paddle.com/legal/privacy">Paddle 개인정보 처리방침</a>에 따라 처리합니다. 결제 정보는 Paddle이 수집하며 당사는 볼 수 없습니다. Paddle은 라이선스 제공과 지원에 필요한 정보(이름, 이메일 주소, 국가, 구입 내역, 라이선스 키)를 당사와 공유합니다. 당사는 이 정보를 그 목적과 지원 문의 응답에만 사용합니다. 앱은 Paddle을 통해 라이선스 키를 확인하며, 그 밖의 데이터는 전송하지 않습니다.</p>
+<p><b>이 웹사이트에서의 구입(Mac 버전):</b> 주문은 Merchant of Record(판매자)인 리셀러 Paddle.com이 <a href="https://www.paddle.com/legal/privacy">Paddle 개인정보 처리방침</a>에 따라 처리합니다. 결제 정보는 Paddle이 수집하며 당사는 볼 수 없습니다. Paddle은 라이선스 제공과 지원에 필요한 정보(이름, 이메일 주소, 국가, 구입 내역, 라이선스 키)를 당사와 공유합니다. 당사는 이 정보를 그 목적과 지원 문의 응답에만 사용합니다. 앱은 라이선스 키와 익명 코드(iCloud 사용자 식별자의 단방향 해시, iCloud에 로그인하지 않은 Mac에서는 하드웨어 식별자의 단방향 해시)를 Cloudflare에 있는 당사 라이선스 서버로 보냅니다. 서버는 Paddle을 통해 키를 확인하고, 구입이 어떤 iCloud 계정과 어떤 Mac에서 사용되는지 알기 위해 이 코드를 주문 번호와 함께 보관합니다. 그 밖의 데이터는 전송하지 않습니다. 다른 기기에서도 Pro를 사용할 수 있도록 키는 사용자의 iCloud에도 저장됩니다.</p>
 <p><b>Mac의 로컬 터미널:</b> 명령과 출력은 Mac에 남으며 앱이 어디로도 전송하지 않습니다.</p>
 <p><b>아동:</b> 앱은 아동을 포함해 누구로부터도 고의로 정보를 수집하지 않습니다.</p>
 <p><b>데이터 삭제:</b> 앱에서 호스트와 키를 삭제하거나, 앱을 삭제하면 기기에서 모든 데이터가 지워집니다. iCloud의 데이터는 앱의 동기화 설정이나 iCloud 설정에서 삭제할 수 있습니다.</p>
@@ -158,5 +158,29 @@ PAGES['support/'] = ('iTerminal 지원', 'Mac, iPhone, iPad용 iTerminal 도움�
 <p><b>서버가 RSA 키를 거부합니다.</b> 새 OpenSSH 버전은 오래된 ssh-rsa 서명을 사용하지 않습니다. 키에서 ed25519 키를 만들어 서버에 추가하세요.</p>
 <p><b>구독은 어떻게 취소하나요?</b> App Store: iPhone 또는 iPad의 설정 → 사용자 이름 → 구독, 또는 Mac의 App Store 앱에서. 웹사이트(Mac 버전): Paddle에서 받은 영수증 이메일의 링크를 사용하거나 당사에 연락하세요.</p>
 <p><b>환불은 어떻게 받나요?</b> <a href="@B@refund/">환불 정책</a>을 참고하세요.</p>
-<p><b>구입 항목은 어떻게 복원하나요?</b> 설정에서 iTerminal Pro를 열고 같은 Apple 계정으로 '구입 항목 복원'을 탭하세요.</p>
+<p><b>구입 항목은 어떻게 복원하나요?</b> 설정에서 iTerminal Pro를 열고 같은 Apple 계정으로 '구입 항목 복원'을 탭하세요. 이 웹사이트 버전(Mac): 설정 → iTerminal Pro에 라이선스 키나 주문 번호를 붙여 넣으세요.</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = '구매'
+BUYNOTE = '이 버튼은 이 웹사이트의 Mac 버전용입니다. iPhone, iPad, Mac App Store 버전은 앱 안에서 구매하세요. 여기서 구입한 Pro는 같은 iCloud 계정으로 로그인한 기기라면 그 버전들에서도 작동합니다.'
+PLANS = ['월간', '연간', '평생']
+THANKS = {
+    'loading': '라이선스 키를 가져오는 중…',
+    'pending': '결제를 아직 확인하고 있습니다. 몇 초 후 다시 시도합니다…',
+    'key': '라이선스 키',
+    'copy': '키 복사',
+    'copied': '복사됨',
+    'open': 'iTerminal에서 열기',
+    'plan': '요금제',
+    'how': '"iTerminal에서 열기"를 클릭하거나 iTerminal → 설정 → iTerminal Pro에 키를 붙여 넣으세요. 키와 주문 번호 {txn}을(를) 보관하세요. 둘 중 하나로 Pro를 다시 활성화할 수 있습니다.',
+    'sub': '구독은 자동으로 갱신됩니다. Paddle에서 받은 영수증 이메일의 링크로 언제든지 해지할 수 있으며, Pro는 결제한 기간이 끝날 때까지 유지됩니다.',
+    'noorder': '이 링크에 주문 번호가 없습니다. 이미 결제했다면 영수증 이메일과 함께 문의해 주세요.',
+    'error': '지금은 키를 가져올 수 없습니다. 결제는 안전합니다. 주문 번호 {txn}과(와) 함께 iterminal@usov.kz로 연락 주시면 키를 보내 드립니다.',
+}
+
+PAGES['thanks/'] = ('iTerminal Pro를 구매해 주셔서 감사합니다', 'iTerminal Pro 라이선스 키.', '''
+<h1>감사합니다!</h1>
+<p class="muted">iTerminal Pro 구매</p>
+<div id="license" class="note"><noscript>라이선스 키를 보려면 JavaScript를 켜거나 iterminal@usov.kz로 연락하세요.</noscript></div>
 ''')

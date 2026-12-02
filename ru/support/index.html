@@ -2,26 +2,29 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Поддержка iTerminal</title>
 <meta name="description" content="Помощь и контакты iTerminal для Mac, iPhone и iPad.">
-<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/ru/support/">
-<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/support/">
-<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/support/">
-<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/support/">
-<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/support/">
-<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/support/">
-<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/support/">
-<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/support/">
-<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/support/">
-<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/support/">
-<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/support/">
-<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/support/">
-<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/support/">
-<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/support/">
-<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/support/">
-<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/support/">
+<link rel="canonical" href="https://iterminal.usov.kz/ru/support/">
+<link rel="alternate" hreflang="en" href="https://iterminal.usov.kz/support/">
+<link rel="alternate" hreflang="de" href="https://iterminal.usov.kz/de/support/">
+<link rel="alternate" hreflang="es" href="https://iterminal.usov.kz/es/support/">
+<link rel="alternate" hreflang="fr" href="https://iterminal.usov.kz/fr/support/">
+<link rel="alternate" hreflang="it" href="https://iterminal.usov.kz/it/support/">
+<link rel="alternate" hreflang="ja" href="https://iterminal.usov.kz/ja/support/">
+<link rel="alternate" hreflang="kk" href="https://iterminal.usov.kz/kk/support/">
+<link rel="alternate" hreflang="ko" href="https://iterminal.usov.kz/ko/support/">
+<link rel="alternate" hreflang="pt-BR" href="https://iterminal.usov.kz/pt-br/support/">
+<link rel="alternate" hreflang="ru" href="https://iterminal.usov.kz/ru/support/">
+<link rel="alternate" hreflang="tr" href="https://iterminal.usov.kz/tr/support/">
+<link rel="alternate" hreflang="uk" href="https://iterminal.usov.kz/uk/support/">
+<link rel="alternate" hreflang="zh-Hans" href="https://iterminal.usov.kz/zh-hans/support/">
+<link rel="alternate" hreflang="zh-Hant" href="https://iterminal.usov.kz/zh-hant/support/">
+<link rel="alternate" hreflang="x-default" href="https://iterminal.usov.kz/support/">
 <script>
 (function(){try{
-var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="ru",saved=localStorage.getItem('lang');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/",here="ru",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');
+ // Keep ?txn= of the page after purchase when switching language.
+ if(a&&location.search)a.href=a.href.split(/[?#]/)[0]+location.search+location.hash;
+ if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
  var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
 if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
 var pick=saved;
@@ -31,7 +34,7 @@ for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
  else if(l.indexOf('pt')===0)pick='pt-br';
  else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
  if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
-if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.search+location.hash);
 }catch(e){}})();
 </script>
 <style>
@@ -56,12 +59,16 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .card{background:var(--card);border-radius:14px;padding:16px 18px}
 .card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+.buy{display:inline-block;margin-top:6px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.buy.alt{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.key{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;resize:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 ul{padding-left:22px}li{margin:4px 0}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
 <body><main>
-<header><nav><a href="/iterminal-site/ru/">iTerminal</a><a href="/iterminal-site/ru/pricing/">Цены</a><a href="/iterminal-site/ru/terms/">Условия</a><a href="/iterminal-site/ru/refund/">Возврат</a><a href="/iterminal-site/ru/privacy/">Конфиденциальность</a><a href="/iterminal-site/ru/support/" class="here">Поддержка</a></nav>
-<details class="lang"><summary aria-label="Язык"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Русский</span></summary><ul><li><a href="/iterminal-site/support/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/support/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/support/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/support/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/support/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/support/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/support/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/support/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/support/" hreflang="ru" lang="ru" data-lang="ru" aria-current="true">Русский</a></li><li><a href="/iterminal-site/tr/support/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/support/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/support/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/iterminal-site/zh-hant/support/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<header><nav><a href="/ru/">iTerminal</a><a href="/ru/pricing/">Цены</a><a href="/ru/terms/">Условия</a><a href="/ru/refund/">Возврат</a><a href="/ru/privacy/">Конфиденциальность</a><a href="/ru/support/" class="here">Поддержка</a></nav>
+<details class="lang"><summary aria-label="Язык"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Русский</span></summary><ul><li><a href="/support/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/support/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/es/support/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/it/support/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ja/support/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/kk/support/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/ko/support/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/pt-br/support/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/support/" hreflang="ru" lang="ru" data-lang="ru" aria-current="true">Русский</a></li><li><a href="/tr/support/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/uk/support/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/zh-hans/support/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/support/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
 <h1>Поддержка</h1>
 <p class="muted">iTerminal для iPhone, iPad и Mac</p>
 <p>Пишите на <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>. Укажите устройство, версию системы и версию iTerminal (Настройки → О приложении) и что вы пробовали сделать. Никогда не присылайте пароли и закрытые ключи.</p>
@@ -70,8 +77,8 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>На iPhone сессия обрывается, когда я переключаюсь на другое приложение.</b> iOS вскоре приостанавливает фоновые приложения, и сервер закрывает соединение. Когда вы вернётесь, iTerminal переподключится. Включите «Запускать в tmux» в настройках хоста, чтобы ваши программы продолжали работать.</p>
 <p><b>Сервер не принимает мой ключ RSA.</b> Новые версии OpenSSH отключают старые подписи ssh-rsa. Создайте ключ ed25519 в разделе «Ключи» и добавьте его на сервер.</p>
 <p><b>Как отменить подписку?</b> App Store: в Настройки → ваше имя → Подписки на iPhone или iPad, или в приложении App Store на Mac. Сайт (версия для Mac): по ссылке из письма с чеком от Paddle или напишите нам.</p>
-<p><b>Как вернуть деньги?</b> См. <a href="/iterminal-site/ru/refund/">Политику возврата</a>.</p>
-<p><b>Как восстановить покупку?</b> Откройте iTerminal Pro в настройках и нажмите «Восстановить покупки» с тем же Apple Account.</p>
+<p><b>Как вернуть деньги?</b> См. <a href="/ru/refund/">Политику возврата</a>.</p>
+<p><b>Как восстановить покупку?</b> Откройте iTerminal Pro в настройках и нажмите «Восстановить покупки» с тем же Apple Account. Версия с этого сайта (Mac): вставьте лицензионный ключ или номер заказа в Настройки → iTerminal Pro.</p>
 </main>
-<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/ru/terms/">Условия</a> · <a href="/iterminal-site/ru/refund/">Политика возврата</a> · <a href="/iterminal-site/ru/privacy/">Политика конфиденциальности</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/ru/terms/">Условия</a> · <a href="/ru/refund/">Политика возврата</a> · <a href="/ru/privacy/">Политика конфиденциальности</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

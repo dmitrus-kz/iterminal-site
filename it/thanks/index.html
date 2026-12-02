@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grazie per aver acquistato iTerminal Pro</title>
+<meta name="description" content="La tua chiave di licenza di iTerminal Pro.">
+<link rel="canonical" href="https://iterminal.usov.kz/it/thanks/">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://iterminal.usov.kz/thanks/">
+<link rel="alternate" hreflang="de" href="https://iterminal.usov.kz/de/thanks/">
+<link rel="alternate" hreflang="es" href="https://iterminal.usov.kz/es/thanks/">
+<link rel="alternate" hreflang="fr" href="https://iterminal.usov.kz/fr/thanks/">
+<link rel="alternate" hreflang="it" href="https://iterminal.usov.kz/it/thanks/">
+<link rel="alternate" hreflang="ja" href="https://iterminal.usov.kz/ja/thanks/">
+<link rel="alternate" hreflang="kk" href="https://iterminal.usov.kz/kk/thanks/">
+<link rel="alternate" hreflang="ko" href="https://iterminal.usov.kz/ko/thanks/">
+<link rel="alternate" hreflang="pt-BR" href="https://iterminal.usov.kz/pt-br/thanks/">
+<link rel="alternate" hreflang="ru" href="https://iterminal.usov.kz/ru/thanks/">
+<link rel="alternate" hreflang="tr" href="https://iterminal.usov.kz/tr/thanks/">
+<link rel="alternate" hreflang="uk" href="https://iterminal.usov.kz/uk/thanks/">
+<link rel="alternate" hreflang="zh-Hans" href="https://iterminal.usov.kz/zh-hans/thanks/">
+<link rel="alternate" hreflang="zh-Hant" href="https://iterminal.usov.kz/zh-hant/thanks/">
+<link rel="alternate" hreflang="x-default" href="https://iterminal.usov.kz/thanks/">
+<script>
+(function(){try{
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/",here="it",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');
+ // Keep ?txn= of the page after purchase when switching language.
+ if(a&&location.search)a.href=a.href.split(/[?#]/)[0]+location.search+location.hash;
+ if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+ var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
+if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
+var pick=saved;
+if(!pick){var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
+ if(l.indexOf('zh')===0)pick=/-hans(-|$)/.test(l)?'zh-hans':/-(hant|tw|hk|mo)(-|$)/.test(l)?'zh-hant':'zh-hans';
+ else if(l.indexOf('pt')===0)pick='pt-br';
+ else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
+ if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.search+location.hash);
+}catch(e){}})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--muted:#6e6e73;--accent:#0a84ff;--card:#f5f5f7;--line:#8884}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f5f5f7;--muted:#a1a1a6;--card:#1c1c1e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 48px}
+h1{font-size:34px;line-height:1.2;margin:0 0 4px}h2{margin-top:40px}
+main{overflow-wrap:break-word}h1{hyphens:auto}
+.muted{color:var(--muted)}a{color:var(--accent)}
+header{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 18px;margin-bottom:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}nav a{text-decoration:none}nav a.here{color:var(--fg);font-weight:600}
+details.lang{position:relative;margin-left:auto}
+details.lang summary{cursor:pointer;list-style:none;color:var(--accent);display:flex;align-items:center;gap:6px;white-space:nowrap}
+details.lang summary::-webkit-details-marker{display:none}
+details.lang svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6}
+details.lang ul{position:absolute;right:0;z-index:2;list-style:none;margin:8px 0 0;padding:6px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0003;min-width:180px;max-height:70vh;overflow:auto}
+details.lang li{margin:0}details.lang li a{display:block;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--fg)}
+details.lang li a:hover{background:var(--card)}details.lang li a[aria-current]{font-weight:600}
+.note{background:var(--card);border-radius:12px;padding:10px 14px;font-size:15px}
+hr{border:none;border-top:1px solid var(--line);margin:40px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+.buy{display:inline-block;margin-top:6px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.buy.alt{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.key{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;resize:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+ul{padding-left:22px}li{margin:4px 0}
+footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
+</style></head>
+<body><main>
+<header><nav><a href="/it/">iTerminal</a><a href="/it/pricing/">Prezzi</a><a href="/it/terms/">Termini</a><a href="/it/refund/">Rimborsi</a><a href="/it/privacy/">Privacy</a><a href="/it/support/">Assistenza</a></nav>
+<details class="lang"><summary aria-label="Lingua"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Italiano</span></summary><ul><li><a href="/thanks/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/thanks/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/es/thanks/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/thanks/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/it/thanks/" hreflang="it" lang="it" data-lang="it" aria-current="true">Italiano</a></li><li><a href="/ja/thanks/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/kk/thanks/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/ko/thanks/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/pt-br/thanks/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/thanks/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/tr/thanks/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/uk/thanks/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/zh-hans/thanks/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/thanks/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<h1>Grazie!</h1>
+<p class="muted">Il tuo acquisto di iTerminal Pro</p>
+<div id="license" class="note"><noscript>Attiva JavaScript per vedere la chiave di licenza, oppure scrivi a iterminal@usov.kz.</noscript></div>
+<script>
+(function(){
+var T={"loading": "Recupero della chiave di licenza…", "pending": "Il pagamento è ancora in fase di conferma. Nuovo tentativo tra pochi secondi…", "key": "La tua chiave di licenza", "copy": "Copia chiave", "copied": "Copiata", "open": "Apri in iTerminal", "plan": "Piano", "how": "Fai clic su «Apri in iTerminal» oppure incolla la chiave in iTerminal → Impostazioni → iTerminal Pro. Conserva la chiave e il numero d’ordine {txn}: con uno dei due puoi riattivare Pro.", "sub": "L’abbonamento si rinnova automaticamente. Puoi annullarlo in qualsiasi momento dal link nell’email di ricevuta di Paddle; Pro resta attivo fino alla fine del periodo pagato.", "noorder": "Questo link non contiene il numero d’ordine. Se hai già pagato, scrivici allegando l’email di ricevuta.", "error": "Non è stato possibile ottenere la chiave in questo momento. Il pagamento è al sicuro: scrivi a iterminal@usov.kz con il numero d’ordine {txn} e ti invieremo la chiave."},plans={"monthly": "Mensile", "yearly": "Annuale", "lifetime": "A vita"},api="https://iterminal-license.iterminal-license.workers.dev",box=document.getElementById('license'),tries=0;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function say(t){box.innerHTML='<p>'+esc(t)+'</p>'}
+var txn=new URLSearchParams(location.search).get('txn')||'';
+if(!/^txn_[a-z0-9]{10,40}$/.test(txn)){say(T.noorder);return}
+function fail(){say(T.error.replace('{txn}',txn))}
+function retry(){if(tries++<20){say(T.pending);setTimeout(load,3000)}else fail()}
+function show(d){
+ var link='iterminal://license?key='+encodeURIComponent(d.key);
+ box.innerHTML='<p><b>'+esc(T.key)+'</b> · '+esc(T.plan)+': '+esc(plans[d.plan]||d.plan)+(d.email?' · '+esc(d.email):'')+'</p>'
+  +'<textarea class="key" rows="4" readonly>'+esc(d.key)+'</textarea>'
+  +'<div class="actions"><a class="buy" href="'+esc(link)+'">'+esc(T.open)+'</a><button class="buy alt" type="button">'+esc(T.copy)+'</button></div>'
+  +'<p>'+esc(T.how).replace('{txn}','<code>'+esc(txn)+'</code>')+'</p>'
+  +(d.plan==='lifetime'?'':'<p class="muted">'+esc(T.sub)+'</p>');
+ var area=box.querySelector('textarea'),btn=box.querySelector('button');
+ btn.addEventListener('click',function(){
+  function done(){btn.textContent=T.copied}
+  if(navigator.clipboard)navigator.clipboard.writeText(d.key).then(done,function(){area.select();document.execCommand('copy');done()});
+  else{area.select();document.execCommand('copy');done()}});
+}
+function load(){
+ if(!api)return fail();
+ fetch(api+'/license?txn='+encodeURIComponent(txn)).then(function(r){return r.json()}).then(function(d){
+  if(d.key)show(d);
+  // Paddle can take a few seconds to finish the payment and create the subscription.
+  else if(d.error==='not_paid'||d.error==='paddle_unreachable')retry();
+  else fail();
+ },retry);
+}
+say(T.loading);load();
+})();
+</script>
+</main>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/it/terms/">Termini</a> · <a href="/it/refund/">Politica di rimborso</a> · <a href="/it/privacy/">Informativa sulla privacy</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+</body></html>

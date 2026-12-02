@@ -2,26 +2,29 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Política de privacidad de iTerminal</title>
 <meta name="description" content="iTerminal no recopila datos: sin cuentas, sin analíticas, sin rastreo.">
-<link rel="canonical" href="https://dmitrus-kz.github.io/iterminal-site/es/privacy/">
-<link rel="alternate" hreflang="en" href="https://dmitrus-kz.github.io/iterminal-site/privacy/">
-<link rel="alternate" hreflang="de" href="https://dmitrus-kz.github.io/iterminal-site/de/privacy/">
-<link rel="alternate" hreflang="es" href="https://dmitrus-kz.github.io/iterminal-site/es/privacy/">
-<link rel="alternate" hreflang="fr" href="https://dmitrus-kz.github.io/iterminal-site/fr/privacy/">
-<link rel="alternate" hreflang="it" href="https://dmitrus-kz.github.io/iterminal-site/it/privacy/">
-<link rel="alternate" hreflang="ja" href="https://dmitrus-kz.github.io/iterminal-site/ja/privacy/">
-<link rel="alternate" hreflang="kk" href="https://dmitrus-kz.github.io/iterminal-site/kk/privacy/">
-<link rel="alternate" hreflang="ko" href="https://dmitrus-kz.github.io/iterminal-site/ko/privacy/">
-<link rel="alternate" hreflang="pt-BR" href="https://dmitrus-kz.github.io/iterminal-site/pt-br/privacy/">
-<link rel="alternate" hreflang="ru" href="https://dmitrus-kz.github.io/iterminal-site/ru/privacy/">
-<link rel="alternate" hreflang="tr" href="https://dmitrus-kz.github.io/iterminal-site/tr/privacy/">
-<link rel="alternate" hreflang="uk" href="https://dmitrus-kz.github.io/iterminal-site/uk/privacy/">
-<link rel="alternate" hreflang="zh-Hans" href="https://dmitrus-kz.github.io/iterminal-site/zh-hans/privacy/">
-<link rel="alternate" hreflang="zh-Hant" href="https://dmitrus-kz.github.io/iterminal-site/zh-hant/privacy/">
-<link rel="alternate" hreflang="x-default" href="https://dmitrus-kz.github.io/iterminal-site/privacy/">
+<link rel="canonical" href="https://iterminal.usov.kz/es/privacy/">
+<link rel="alternate" hreflang="en" href="https://iterminal.usov.kz/privacy/">
+<link rel="alternate" hreflang="de" href="https://iterminal.usov.kz/de/privacy/">
+<link rel="alternate" hreflang="es" href="https://iterminal.usov.kz/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://iterminal.usov.kz/fr/privacy/">
+<link rel="alternate" hreflang="it" href="https://iterminal.usov.kz/it/privacy/">
+<link rel="alternate" hreflang="ja" href="https://iterminal.usov.kz/ja/privacy/">
+<link rel="alternate" hreflang="kk" href="https://iterminal.usov.kz/kk/privacy/">
+<link rel="alternate" hreflang="ko" href="https://iterminal.usov.kz/ko/privacy/">
+<link rel="alternate" hreflang="pt-BR" href="https://iterminal.usov.kz/pt-br/privacy/">
+<link rel="alternate" hreflang="ru" href="https://iterminal.usov.kz/ru/privacy/">
+<link rel="alternate" hreflang="tr" href="https://iterminal.usov.kz/tr/privacy/">
+<link rel="alternate" hreflang="uk" href="https://iterminal.usov.kz/uk/privacy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://iterminal.usov.kz/zh-hans/privacy/">
+<link rel="alternate" hreflang="zh-Hant" href="https://iterminal.usov.kz/zh-hant/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://iterminal.usov.kz/privacy/">
 <script>
 (function(){try{
-var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/iterminal-site/",here="es",saved=localStorage.getItem('lang');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+var codes=["en", "de", "es", "fr", "it", "ja", "kk", "ko", "pt-br", "ru", "tr", "uk", "zh-hans", "zh-hant"],site="/",here="es",saved=localStorage.getItem('lang');
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');
+ // Keep ?txn= of the page after purchase when switching language.
+ if(a&&location.search)a.href=a.href.split(/[?#]/)[0]+location.search+location.hash;
+ if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
  var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
 if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
 var pick=saved;
@@ -31,7 +34,7 @@ for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
  else if(l.indexOf('pt')===0)pick='pt-br';
  else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
  if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
-if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.search+location.hash);
 }catch(e){}})();
 </script>
 <style>
@@ -56,15 +59,19 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .card{background:var(--card);border-radius:14px;padding:16px 18px}
 .card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+.buy{display:inline-block;margin-top:6px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.buy.alt{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.key{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;resize:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 ul{padding-left:22px}li{margin:4px 0}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
 <body><main>
-<header><nav><a href="/iterminal-site/es/">iTerminal</a><a href="/iterminal-site/es/pricing/">Precios</a><a href="/iterminal-site/es/terms/">Términos</a><a href="/iterminal-site/es/refund/">Reembolsos</a><a href="/iterminal-site/es/privacy/" class="here">Privacidad</a><a href="/iterminal-site/es/support/">Soporte</a></nav>
-<details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Español</span></summary><ul><li><a href="/iterminal-site/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/privacy/" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li><li><a href="/iterminal-site/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/privacy/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/privacy/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/iterminal-site/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
+<header><nav><a href="/es/">iTerminal</a><a href="/es/pricing/">Precios</a><a href="/es/terms/">Términos</a><a href="/es/refund/">Reembolsos</a><a href="/es/privacy/" class="here">Privacidad</a><a href="/es/support/">Soporte</a></nav>
+<details class="lang"><summary aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>Español</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es" aria-current="true">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/kk/privacy/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/pt-br/privacy/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/zh-hans/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
 <h1>Política de privacidad</h1>
-<p class="muted">iTerminal para iPhone, iPad y Mac · Última actualización: 1 de diciembre de 2026</p>
-<p class="note">Esta traducción es solo informativa. La versión jurídicamente vinculante es la <a href="/iterminal-site/privacy/">versión en inglés</a>.</p>
+<p class="muted">iTerminal para iPhone, iPad y Mac · Última actualización: 2 de diciembre de 2026</p>
+<p class="note">Esta traducción es solo informativa. La versión jurídicamente vinculante es la <a href="/privacy/">versión en inglés</a>.</p>
 <p>iTerminal es un cliente SSH y SFTP. Está diseñado para que tus datos se queden en tus dispositivos.</p>
 <p><b>Qué recopilamos:</b> nada. iTerminal no tiene analíticas, publicidad, rastreo ni cuentas. El desarrollador no tiene ningún servidor con el que se comunique la app.</p>
 <p><b>Qué se queda en tu dispositivo:</b> los servidores que añades, las huellas de servidor de confianza y los ajustes se guardan en la base de datos de la app. Las contraseñas y claves privadas se guardan en el llavero. El historial de comandos, las notas de servidores, los registros de sesión y la clave de la API de Claude (si añades una) se quedan en el dispositivo; la clave se guarda en el llavero.</p>
@@ -72,11 +79,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>Conexiones de red:</b> la app se conecta solo a los servidores que introduces, directamente desde tu dispositivo, y a Anthropic solo si usas el asistente de IA con tu propia clave de la API de Claude.</p>
 <p><b>Asistente de IA (opcional, iTerminal Pro):</b> con Apple Intelligence, las solicitudes se procesan en tu dispositivo. Si añades tu propia clave de la API de Claude, la salida del terminal o la tarea sobre la que preguntas se envía desde tu dispositivo directamente a Anthropic, con tu cuenta de Anthropic, solo cuando usas el asistente. Anthropic trata esos datos según su propia <a href="https://www.anthropic.com/legal/privacy">política de privacidad</a>. El desarrollador no recibe nada.</p>
 <p><b>Compras en el App Store:</b> Apple procesa las suscripciones y compras. El desarrollador no recibe datos de pago ni información personal.</p>
-<p><b>Compras en esta web (versión para Mac):</b> los pedidos los procesa nuestro revendedor Paddle.com, el Merchant of Record, según la <a href="https://www.paddle.com/legal/privacy">política de privacidad de Paddle</a>. Paddle recopila tus datos de pago; nosotros nunca los vemos. Paddle comparte con nosotros lo necesario para entregar y dar soporte a tu licencia: tu nombre, dirección de correo, país, lo que compraste y la clave de licencia. Solo lo usamos para eso y para responder a tus solicitudes de soporte. La app comprueba la clave de licencia con Paddle; no se envía ningún otro dato.</p>
+<p><b>Compras en esta web (versión para Mac):</b> los pedidos los procesa nuestro revendedor Paddle.com, el Merchant of Record, según la <a href="https://www.paddle.com/legal/privacy">política de privacidad de Paddle</a>. Paddle recopila tus datos de pago; nosotros nunca los vemos. Paddle comparte con nosotros lo necesario para entregar y dar soporte a tu licencia: tu nombre, dirección de correo, país, lo que compraste y la clave de licencia. Solo lo usamos para eso y para responder a tus solicitudes de soporte. La app envía la clave de licencia y un código anónimo (un hash unidireccional de tu identificador de usuario de iCloud o, en un Mac sin sesión iniciada en iCloud, de un identificador de hardware) a nuestro servidor de licencias en Cloudflare. El servidor comprueba la clave con Paddle y guarda estos códigos junto al número de pedido para saber con qué cuenta de iCloud y en qué Mac se usa la compra; no se envía ningún otro dato. La clave también se guarda en tu iCloud para que tus otros dispositivos tengan Pro.</p>
 <p><b>Terminal local en el Mac:</b> los comandos y la salida se quedan en tu Mac y la app nunca los envía a ningún sitio.</p>
 <p><b>Menores:</b> la app no recopila a sabiendas información de nadie, incluidos los menores.</p>
 <p><b>Eliminar datos:</b> elimina hosts y claves en la app, o elimina la app para borrarlo todo del dispositivo. Los datos de tu iCloud pueden eliminarse en los ajustes de sincronización de la app o en los ajustes de iCloud.</p>
 <p><b>Cambios y contacto:</b> si esta política cambia, la nueva versión se publicará en esta página. Preguntas: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
 </main>
-<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/es/terms/">Términos</a> · <a href="/iterminal-site/es/refund/">Política de reembolso</a> · <a href="/iterminal-site/es/privacy/">Política de privacidad</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
+<footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/es/terms/">Términos</a> · <a href="/es/refund/">Política de reembolso</a> · <a href="/es/privacy/">Política de privacidad</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

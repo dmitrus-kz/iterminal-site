@@ -73,7 +73,10 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 AUTO = '''<script>
 (function(){try{
 var codes=%s,site=%s,here=%s,saved=localStorage.getItem('lang');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lang]');
+ // Keep ?txn= of the page after purchase when switching language.
+ if(a&&location.search)a.href=a.href.split(/[?#]/)[0]+location.search+location.hash;
+ if(a)try{localStorage.setItem('lang',a.dataset.lang)}catch(_){}
  var d=document.querySelector('details.lang');if(d&&d.open&&!d.contains(e.target))d.open=false;});
 if(here!=='en'||document.referrer.indexOf(location.host)>=0)return;
 var pick=saved;

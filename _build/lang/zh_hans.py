@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据�
 <p><b>网络连接：</b>本应用只会从你的设备直接连接你输入的服务器；只有当你使用自己的 Claude API 密钥使用 AI 助手时，才会连接 Anthropic。</p>
 <p><b>AI 助手（可选，iTerminal Pro）：</b>使用 Apple 智能时，请求在你的设备上处理。如果你添加了自己的 Claude API 密钥，只有在你使用助手时，终端输出或你询问的任务才会以你的 Anthropic 账户从设备直接发送给 Anthropic。Anthropic 按照其自身的<a href="https://www.anthropic.com/legal/privacy">隐私政策</a>处理这些数据。开发者不会收到任何内容。</p>
 <p><b>在 App Store 购买：</b>订阅和购买由 Apple 处理。开发者不会收到付款信息或个人信息。</p>
-<p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用会将许可证密钥发送到我们位于 Cloudflare 的许可证服务器，由其通过 Paddle 验证，不会发送其他任何数据。</p>
+<p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用会将许可证密钥和你的 Mac 的匿名代码（硬件标识符的单向哈希）发送到我们位于 Cloudflare 的许可证服务器。服务器通过 Paddle 验证密钥，并将这些代码与订单号一起保存，用于统计使用该购买的 Mac 数量；不会发送其他任何数据。</p>
 <p><b>Mac 上的本地终端：</b>命令和输出保留在你的 Mac 上，本应用不会将其发送到任何地方。</p>
 <p><b>儿童：</b>本应用不会有意收集任何人的信息，包括儿童。</p>
 <p><b>删除数据：</b>在应用中删除主机和密钥，或删除应用以清除设备上的全部内容。iCloud 中的数据可在应用的同步设置或你的 iCloud 设置中删除。</p>

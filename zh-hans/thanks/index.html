@@ -75,7 +75,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div id="license" class="note"><noscript>请启用 JavaScript 查看许可证密钥，或写信至 iterminal@usov.kz。</noscript></div>
 <script>
 (function(){
-var T={"loading": "正在获取许可证密钥…", "pending": "付款仍在确认中。几秒后将重试…", "key": "你的许可证密钥", "copy": "复制密钥", "copied": "已复制", "open": "在 iTerminal 中打开", "plan": "方案", "how": "点击“在 iTerminal 中打开”，或将密钥粘贴到 iTerminal → 设置 → iTerminal Pro。请保存密钥和订单号 {txn}：任意一个都可以再次激活 Pro。", "sub": "订阅会自动续期。你可以随时通过 Paddle 收据邮件中的链接取消；Pro 会保留到已付费周期结束。", "noorder": "此链接中没有订单号。如果你已付款，请附上收据邮件联系我们。", "error": "暂时无法获取你的密钥。你的付款是安全的：请写信至 iterminal@usov.kz 并附上订单号 {txn}，我们会把密钥发给你。"},plans={"monthly": "按月", "yearly": "按年", "lifetime": "终身"},api="",box=document.getElementById('license'),tries=0;
+var T={"loading": "正在获取许可证密钥…", "pending": "付款仍在确认中。几秒后将重试…", "key": "你的许可证密钥", "copy": "复制密钥", "copied": "已复制", "open": "在 iTerminal 中打开", "plan": "方案", "how": "点击“在 iTerminal 中打开”，或将密钥粘贴到 iTerminal → 设置 → iTerminal Pro。请保存密钥和订单号 {txn}：任意一个都可以再次激活 Pro。", "sub": "订阅会自动续期。你可以随时通过 Paddle 收据邮件中的链接取消；Pro 会保留到已付费周期结束。", "noorder": "此链接中没有订单号。如果你已付款，请附上收据邮件联系我们。", "error": "暂时无法获取你的密钥。你的付款是安全的：请写信至 iterminal@usov.kz 并附上订单号 {txn}，我们会把密钥发给你。"},plans={"monthly": "按月", "yearly": "按年", "lifetime": "终身"},api="https://iterminal-license.iterminal-license.workers.dev",box=document.getElementById('license'),tries=0;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function say(t){box.innerHTML='<p>'+esc(t)+'</p>'}
 var txn=new URLSearchParams(location.search).get('txn')||'';

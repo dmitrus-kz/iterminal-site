@@ -75,7 +75,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div id="license" class="note"><noscript>請啟用 JavaScript 查看授權碼，或寫信至 iterminal@usov.kz。</noscript></div>
 <script>
 (function(){
-var T={"loading": "正在取得授權碼…", "pending": "付款仍在確認中。幾秒後將重試…", "key": "你的授權碼", "copy": "拷貝授權碼", "copied": "已拷貝", "open": "在 iTerminal 中打開", "plan": "方案", "how": "點一下「在 iTerminal 中打開」，或將授權碼貼到 iTerminal → 設定 → iTerminal Pro。請保存授權碼和訂單編號 {txn}：任一個都可以再次啟用 Pro。", "sub": "訂閱會自動續訂。你可以隨時透過 Paddle 收據郵件中的連結取消；Pro 會保留到已付費期間結束。", "noorder": "此連結中沒有訂單編號。如果你已付款，請附上收據郵件與我們聯絡。", "error": "目前無法取得你的授權碼。你的付款是安全的：請寫信至 iterminal@usov.kz 並附上訂單編號 {txn}，我們會把授權碼寄給你。"},plans={"monthly": "按月", "yearly": "按年", "lifetime": "終身"},api="",box=document.getElementById('license'),tries=0;
+var T={"loading": "正在取得授權碼…", "pending": "付款仍在確認中。幾秒後將重試…", "key": "你的授權碼", "copy": "拷貝授權碼", "copied": "已拷貝", "open": "在 iTerminal 中打開", "plan": "方案", "how": "點一下「在 iTerminal 中打開」，或將授權碼貼到 iTerminal → 設定 → iTerminal Pro。請保存授權碼和訂單編號 {txn}：任一個都可以再次啟用 Pro。", "sub": "訂閱會自動續訂。你可以隨時透過 Paddle 收據郵件中的連結取消；Pro 會保留到已付費期間結束。", "noorder": "此連結中沒有訂單編號。如果你已付款，請附上收據郵件與我們聯絡。", "error": "目前無法取得你的授權碼。你的付款是安全的：請寫信至 iterminal@usov.kz 並附上訂單編號 {txn}，我們會把授權碼寄給你。"},plans={"monthly": "按月", "yearly": "按年", "lifetime": "終身"},api="https://iterminal-license.iterminal-license.workers.dev",box=document.getElementById('license'),tries=0;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function say(t){box.innerHTML='<p>'+esc(t)+'</p>'}
 var txn=new URLSearchParams(location.search).get('txn')||'';

@@ -28,7 +28,7 @@ PADDLE_ENV = 'sandbox'
 PADDLE_TOKEN = ''
 PRICES = {'monthly': 'pri_01m8thjjmgr7jgn4k0gn8k2rrh', 'yearly': 'pri_01m8thkksybvhzkqzw842752m9', 'lifetime': 'pri_01m8thm43tm3ma0x66ddgewzfz'}
 # The license server (Cloudflare Worker), without a trailing slash.
-LICENSE_URL = ''
+LICENSE_URL = 'https://iterminal-license.iterminal-license.workers.dev'
 
 def load(code):
     spec = importlib.util.spec_from_file_location(code, os.path.join(ROOT, '_build', 'lang', code.replace('-', '_') + '.py'))

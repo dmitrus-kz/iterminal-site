@@ -3,7 +3,8 @@
 
 Content lives in _build/lang/<code>.py (one file per language, HTML bodies).
 Run: python3 _build/build.py   (writes index.html files into the repo root)
-English is at /iterminal-site/, other languages at /iterminal-site/<code>/.
+English is at /, other languages at /<code>/. The site is served from its own domain
+(the CNAME file); the old github.io address redirects to it.
 In bodies, @B@ is the base path of the current language and @EN@ is the
 English version of the same page.
 """
@@ -11,8 +12,8 @@ import importlib.util, json, os, sys
 sys.dont_write_bytecode = True
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = '/iterminal-site/'
-ORIGIN = 'https://dmitrus-kz.github.io'
+SITE = '/'
+ORIGIN = 'https://iterminal.usov.kz'
 # Order of the language menu. Codes are the URL folders; English is the root.
 CODES = ['en', 'de', 'es', 'fr', 'it', 'ja', 'kk', 'ko', 'pt-br', 'ru', 'tr', 'uk', 'zh-hans', 'zh-hant']
 if os.environ.get('LANGS'): CODES = os.environ['LANGS'].split(',')
@@ -24,8 +25,10 @@ LEGAL = {'terms/', 'refund/', 'privacy/'}
 # Website sales of Pro for the Mac version (repository iTerminal, license-server/README.md).
 # Without a token the pricing page has no Buy buttons. The token is Paddle's public
 # client-side token (Developer tools → Authentication), not the API key.
+# Empty until the live Paddle account is verified, so the public site never opens a sandbox
+# checkout. A local test build: PADDLE_TOKEN=test_bc72396f485e495873759f4d845 python3 _build/build.py
 PADDLE_ENV = 'sandbox'
-PADDLE_TOKEN = 'test_bc72396f485e495873759f4d845'
+PADDLE_TOKEN = os.environ.get('PADDLE_TOKEN', '')
 PRICES = {'monthly': 'pri_01m8thjjmgr7jgn4k0gn8k2rrh', 'yearly': 'pri_01m8thkksybvhzkqzw842752m9', 'lifetime': 'pri_01m8thm43tm3ma0x66ddgewzfz'}
 # The license server (Cloudflare Worker), without a trailing slash.
 LICENSE_URL = 'https://iterminal-license.iterminal-license.workers.dev'

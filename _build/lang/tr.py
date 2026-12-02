@@ -76,7 +76,7 @@ PAGES['pricing/'] = ('iTerminal Fiyatları', 'iTerminal’e ücretsiz başlayın
 
 PAGES['terms/'] = ('iTerminal Kullanım Koşulları', 'iTerminal ve iTerminal Pro kullanım ve lisans koşulları.', '''
 <h1>Kullanım Koşulları</h1>
-<p class="muted">Mac, iPhone ve iPad için iTerminal · Son güncelleme: 1 Aralık 2026</p>
+<p class="muted">Mac, iPhone ve iPad için iTerminal · Son güncelleme: 2 Aralık 2026</p>
 
 <p>Bu koşullar, Kazakistan’da bireysel bir geliştirici olan Dmitriy Ussov tarafından iTerminal adıyla geliştirilen iTerminal ve iTerminal Pro (“uygulama”) için geçerlidir (“biz”). Uygulamayı indirerek, yükleyerek veya kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız uygulamayı kullanmayın.</p>
 
@@ -84,7 +84,7 @@ PAGES['terms/'] = ('iTerminal Kullanım Koşulları', 'iTerminal ve iTerminal Pr
 <p>Uygulamayı App Store’dan veya Mac App Store’dan edindiyseniz Apple’ın <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi</a> geçerlidir; bu koşullar da onunla çelişmediği ölçüde uygulanır. Satın alımlar, yenilemeler, iptaller ve iadeler Apple tarafından yürütülür.</p>
 
 <h2>2. Web sitesi sürümü ve lisans</h2>
-<p>Bu web sitesinden indirilen Mac sürümü için size, sahip olduğunuz veya kontrol ettiğiniz Mac’lerde uygulamayı yükleyip kullanmanız için kişisel, münhasır olmayan, devredilemez bir lisans veririz. Ücretsiz sürüm lisans anahtarı olmadan kullanılabilir. Pro lisans anahtarı, onu satın alan kişi için kendisine ait en fazla 5 Mac’te Pro özelliklerinin kilidini açar. Lisans anahtarlarını yeniden satamaz, herkese açık paylaşamaz, kiralayamaz veya alt lisanslayamazsınız; lisans denetimlerini kaldıramaz veya atlatamazsınız. Uygulama satılmaz, lisanslanır; açıkça verilmeyen tüm haklar bize aittir.</p>
+<p>Bu web sitesinden indirilen Mac sürümü için size, sahip olduğunuz veya kontrol ettiğiniz Mac’lerde uygulamayı yükleyip kullanmanız için kişisel, münhasır olmayan, devredilemez bir lisans veririz. Ücretsiz sürüm lisans anahtarı olmadan kullanılabilir. Pro lisans anahtarı, onu satın alan kişi için Pro özelliklerinin kilidini açar: kendi iCloud hesabıyla giriş yaptığı tüm aygıtlarında ve iCloud’a giriş yapılmamış, kendisine ait en fazla 5 Mac’te. Lisans anahtarlarını yeniden satamaz, herkese açık paylaşamaz, kiralayamaz veya alt lisanslayamazsınız; lisans denetimlerini kaldıramaz veya atlatamazsınız. Uygulama satılmaz, lisanslanır; açıkça verilmeyen tüm haklar bize aittir.</p>
 
 <h2>3. Bu web sitesindeki satın alımlar</h2>
 <p>Sipariş sürecimiz çevrimiçi satıcımız Paddle.com tarafından yürütülür. Paddle.com, sitemizdeki tüm siparişlerin Merchant of Record’udur. Tüm müşteri hizmetleri taleplerini Paddle karşılar ve iadeleri yönetir. Web sitesindeki satın alımlar ayrıca <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle Alıcı Koşulları</a>’na tabidir. Fiyatlar ödeme sırasında geçerli vergilerle birlikte gösterilir.</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal Gizlilik Politikası', 'iTerminal veri toplamaz:
 <p><b>Ağ bağlantıları:</b> uygulama yalnızca girdiğiniz sunuculara, doğrudan aygıtınızdan bağlanır; Anthropic’e ise yalnızca yapay zekâ asistanını kendi Claude API anahtarınızla kullanırsanız bağlanır.</p>
 <p><b>Yapay zekâ asistanı (isteğe bağlı, iTerminal Pro):</b> Apple Intelligence ile istekler aygıtınızda işlenir. Kendi Claude API anahtarınızı eklerseniz, terminal çıktısı veya sorduğunuz görev, yalnızca asistanı kullandığınızda, Anthropic hesabınız altında aygıtınızdan doğrudan Anthropic’e gönderilir. Anthropic bu verileri kendi <a href="https://www.anthropic.com/legal/privacy">gizlilik politikasına</a> göre işler. Geliştirici hiçbir şey almaz.</p>
 <p><b>App Store’daki satın alımlar:</b> abonelikleri ve satın alımları Apple işler. Geliştirici ödeme bilgisi veya kişisel bilgi almaz.</p>
-<p><b>Bu web sitesindeki satın alımlar (Mac sürümü):</b> siparişler, Merchant of Record olan satıcımız Paddle.com tarafından <a href="https://www.paddle.com/legal/privacy">Paddle’ın gizlilik politikasına</a> göre işlenir. Ödeme bilgilerinizi Paddle toplar; biz bunları asla görmeyiz. Paddle, lisansınızı teslim etmek ve desteklemek için gerekenleri bizimle paylaşır: adınız, e-posta adresiniz, ülkeniz, satın aldığınız ürün ve lisans anahtarı. Bunları yalnızca bu amaçla ve destek taleplerinizi yanıtlamak için kullanırız. Uygulama lisans anahtarını ve Mac’inizin anonim kodunu (bir donanım tanımlayıcısının tek yönlü özeti) Cloudflare’deki lisans sunucumuza gönderir. Sunucu anahtarı Paddle üzerinden doğrular ve satın alımın kullanıldığı Mac’leri saymak için bu kodları sipariş numarasıyla birlikte saklar; başka veri gönderilmez.</p>
+<p><b>Bu web sitesindeki satın alımlar (Mac sürümü):</b> siparişler, Merchant of Record olan satıcımız Paddle.com tarafından <a href="https://www.paddle.com/legal/privacy">Paddle’ın gizlilik politikasına</a> göre işlenir. Ödeme bilgilerinizi Paddle toplar; biz bunları asla görmeyiz. Paddle, lisansınızı teslim etmek ve desteklemek için gerekenleri bizimle paylaşır: adınız, e-posta adresiniz, ülkeniz, satın aldığınız ürün ve lisans anahtarı. Bunları yalnızca bu amaçla ve destek taleplerinizi yanıtlamak için kullanırız. Uygulama lisans anahtarını ve anonim bir kodu (iCloud kullanıcı tanımlayıcınızın veya iCloud’a giriş yapılmamış bir Mac’te bir donanım tanımlayıcısının tek yönlü özeti) Cloudflare’deki lisans sunucumuza gönderir. Sunucu anahtarı Paddle üzerinden doğrular ve satın alımın hangi iCloud hesabıyla ve hangi Mac’lerde kullanıldığını bilmek için bu kodları sipariş numarasıyla birlikte saklar; başka veri gönderilmez. Diğer aygıtlarınız da Pro’yu alsın diye anahtar ayrıca iCloud’unuzda saklanır.</p>
 <p><b>Mac’te yerel terminal:</b> komutlar ve çıktı Mac’inizde kalır ve uygulama bunları hiçbir yere göndermez.</p>
 <p><b>Çocuklar:</b> uygulama, çocuklar dahil hiç kimseden bilerek bilgi toplamaz.</p>
 <p><b>Verileri silme:</b> ana makineleri ve anahtarları uygulamada silin ya da aygıttaki her şeyi kaldırmak için uygulamayı silin. iCloud’unuzdaki veriler uygulamanın eşzamanlama ayarlarından veya iCloud ayarlarınızdan kaldırılabilir.</p>
@@ -163,7 +163,7 @@ PAGES['support/'] = ('iTerminal Destek', 'Mac, iPhone ve iPad’de iTerminal iç
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
 BUY = 'Satın al'
-BUYNOTE = 'Bu düğmeler bu web sitesindeki Mac sürümü içindir. iPhone, iPad ve Mac App Store’da uygulama içinden satın alın.'
+BUYNOTE = 'Bu düğmeler bu web sitesindeki Mac sürümü içindir. iPhone, iPad ve Mac App Store’da uygulama içinden satın alın. Buradan satın alınan Pro, aynı iCloud hesabıyla giriş yapılmış aygıtlarda o sürümlerde de çalışır.'
 PLANS = ['Aylık', 'Yıllık', 'Ömür boyu']
 THANKS = {
     'loading': 'Lisans anahtarınız alınıyor…',

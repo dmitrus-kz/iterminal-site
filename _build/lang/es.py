@@ -76,7 +76,7 @@ PAGES['pricing/'] = ('Precios de iTerminal', 'iTerminal es gratis para empezar. 
 
 PAGES['terms/'] = ('Términos de uso de iTerminal', 'Términos de uso y de licencia de iTerminal e iTerminal Pro.', '''
 <h1>Términos de uso</h1>
-<p class="muted">iTerminal para Mac, iPhone y iPad · Última actualización: 1 de diciembre de 2026</p>
+<p class="muted">iTerminal para Mac, iPhone y iPad · Última actualización: 2 de diciembre de 2026</p>
 
 <p>Estos términos se aplican a iTerminal e iTerminal Pro («la app»), creados por Dmitriy Ussov, desarrollador individual en Kazajistán, con el nombre comercial iTerminal («nosotros»). Al descargar, instalar o usar la app, los aceptas. Si no estás de acuerdo, no uses la app.</p>
 
@@ -84,7 +84,7 @@ PAGES['terms/'] = ('Términos de uso de iTerminal', 'Términos de uso y de licen
 <p>Si obtuviste la app en el App Store o en el Mac App Store, se aplica el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrato de licencia de usuario final de aplicaciones con licencia</a> de Apple, junto con estos términos en lo que no lo contradigan. Apple gestiona las compras, renovaciones, cancelaciones y reembolsos.</p>
 
 <h2>2. Versión de la web y licencia</h2>
-<p>Para la versión para Mac descargada de esta web te concedemos una licencia personal, no exclusiva e intransferible para instalar y usar la app en los Mac que poseas o controles. La versión gratuita puede usarse sin clave de licencia. Una clave de licencia Pro desbloquea las funciones Pro para la persona que la compró, en hasta 5 de sus propios Mac. No puedes revender, compartir públicamente, alquilar ni sublicenciar claves de licencia, ni eliminar o eludir las comprobaciones de licencia. La app se licencia, no se vende; nos reservamos todos los derechos no concedidos expresamente.</p>
+<p>Para la versión para Mac descargada de esta web te concedemos una licencia personal, no exclusiva e intransferible para instalar y usar la app en los Mac que poseas o controles. La versión gratuita puede usarse sin clave de licencia. Una clave de licencia Pro desbloquea las funciones Pro para la persona que la compró: en todos sus dispositivos con sesión iniciada en su propia cuenta de iCloud y en hasta 5 de sus propios Mac sin sesión iniciada en iCloud. No puedes revender, compartir públicamente, alquilar ni sublicenciar claves de licencia, ni eliminar o eludir las comprobaciones de licencia. La app se licencia, no se vende; nos reservamos todos los derechos no concedidos expresamente.</p>
 
 <h2>3. Compras en esta web</h2>
 <p>Nuestro proceso de pedidos lo lleva a cabo nuestro revendedor en línea Paddle.com. Paddle.com es el Merchant of Record de todos los pedidos de nuestra web. Paddle atiende todas las consultas de los clientes y gestiona las devoluciones. Las compras en la web también están sujetas a los <a href="https://www.paddle.com/legal/checkout-buyer-terms">Términos para compradores de Paddle</a>. Los precios se muestran al pagar, con los impuestos aplicables.</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('Política de privacidad de iTerminal', 'iTerminal no recop
 <p><b>Conexiones de red:</b> la app se conecta solo a los servidores que introduces, directamente desde tu dispositivo, y a Anthropic solo si usas el asistente de IA con tu propia clave de la API de Claude.</p>
 <p><b>Asistente de IA (opcional, iTerminal Pro):</b> con Apple Intelligence, las solicitudes se procesan en tu dispositivo. Si añades tu propia clave de la API de Claude, la salida del terminal o la tarea sobre la que preguntas se envía desde tu dispositivo directamente a Anthropic, con tu cuenta de Anthropic, solo cuando usas el asistente. Anthropic trata esos datos según su propia <a href="https://www.anthropic.com/legal/privacy">política de privacidad</a>. El desarrollador no recibe nada.</p>
 <p><b>Compras en el App Store:</b> Apple procesa las suscripciones y compras. El desarrollador no recibe datos de pago ni información personal.</p>
-<p><b>Compras en esta web (versión para Mac):</b> los pedidos los procesa nuestro revendedor Paddle.com, el Merchant of Record, según la <a href="https://www.paddle.com/legal/privacy">política de privacidad de Paddle</a>. Paddle recopila tus datos de pago; nosotros nunca los vemos. Paddle comparte con nosotros lo necesario para entregar y dar soporte a tu licencia: tu nombre, dirección de correo, país, lo que compraste y la clave de licencia. Solo lo usamos para eso y para responder a tus solicitudes de soporte. La app envía la clave de licencia y un código anónimo de tu Mac (un hash unidireccional de un identificador de hardware) a nuestro servidor de licencias en Cloudflare. El servidor comprueba la clave con Paddle y guarda estos códigos junto al número de pedido para contar los Mac en los que se usa la compra; no se envía ningún otro dato.</p>
+<p><b>Compras en esta web (versión para Mac):</b> los pedidos los procesa nuestro revendedor Paddle.com, el Merchant of Record, según la <a href="https://www.paddle.com/legal/privacy">política de privacidad de Paddle</a>. Paddle recopila tus datos de pago; nosotros nunca los vemos. Paddle comparte con nosotros lo necesario para entregar y dar soporte a tu licencia: tu nombre, dirección de correo, país, lo que compraste y la clave de licencia. Solo lo usamos para eso y para responder a tus solicitudes de soporte. La app envía la clave de licencia y un código anónimo (un hash unidireccional de tu identificador de usuario de iCloud o, en un Mac sin sesión iniciada en iCloud, de un identificador de hardware) a nuestro servidor de licencias en Cloudflare. El servidor comprueba la clave con Paddle y guarda estos códigos junto al número de pedido para saber con qué cuenta de iCloud y en qué Mac se usa la compra; no se envía ningún otro dato. La clave también se guarda en tu iCloud para que tus otros dispositivos tengan Pro.</p>
 <p><b>Terminal local en el Mac:</b> los comandos y la salida se quedan en tu Mac y la app nunca los envía a ningún sitio.</p>
 <p><b>Menores:</b> la app no recopila a sabiendas información de nadie, incluidos los menores.</p>
 <p><b>Eliminar datos:</b> elimina hosts y claves en la app, o elimina la app para borrarlo todo del dispositivo. Los datos de tu iCloud pueden eliminarse en los ajustes de sincronización de la app o en los ajustes de iCloud.</p>
@@ -163,7 +163,7 @@ PAGES['support/'] = ('Soporte de iTerminal', 'Ayuda y contacto de iTerminal para
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
 BUY = 'Comprar'
-BUYNOTE = 'Estos botones son para la versión para Mac de este sitio web. En iPhone, iPad y el Mac App Store, compra dentro de la app.'
+BUYNOTE = 'Estos botones son para la versión para Mac de este sitio web. En iPhone, iPad y el Mac App Store, compra dentro de la app. El Pro comprado aquí también funciona en esas versiones, en dispositivos con sesión iniciada en la misma cuenta de iCloud.'
 PLANS = ['Mensual', 'Anual', 'De por vida']
 THANKS = {
     'loading': 'Obteniendo tu clave de licencia…',

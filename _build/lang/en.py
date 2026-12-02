@@ -77,7 +77,7 @@ PAGES['pricing/'] = ('iTerminal Pricing', 'iTerminal is free to start. iTerminal
 
 PAGES['terms/'] = ('iTerminal Terms of Use', 'Terms of use and license terms for iTerminal and iTerminal Pro.', '''
 <h1>Terms of Use</h1>
-<p class="muted">iTerminal for Mac, iPhone and iPad · Last updated: 1 December 2026</p>
+<p class="muted">iTerminal for Mac, iPhone and iPad · Last updated: 2 December 2026</p>
 
 <p>These terms apply to iTerminal and iTerminal Pro (“the app”), made by Dmitriy Ussov, an individual developer in Kazakhstan, trading as iTerminal (“we”, “us”). By downloading, installing or using the app you agree to them. If you don't agree, don't use the app.</p>
 
@@ -85,7 +85,7 @@ PAGES['terms/'] = ('iTerminal Terms of Use', 'Terms of use and license terms for
 <p>If you got the app from the App Store or the Mac App Store, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> applies, together with these terms where they don't conflict with it. Purchases, renewals, cancellations and refunds are handled by Apple.</p>
 
 <h2>2. Website version and license</h2>
-<p>For the Mac version downloaded from this website we grant you a personal, non-exclusive, non-transferable license to install and use the app on Macs you own or control. The free version may be used without a license key. A Pro license key unlocks Pro features for the person who bought it, on up to 5 of their own Macs. You may not resell, share publicly, rent or sublicense license keys, or remove or work around license checks. The app is licensed, not sold; we keep all rights not expressly granted.</p>
+<p>For the Mac version downloaded from this website we grant you a personal, non-exclusive, non-transferable license to install and use the app on Macs you own or control. The free version may be used without a license key. A Pro license key unlocks Pro features for the person who bought it: on all their devices signed in to their own iCloud account, and on up to 5 of their own Macs that are not signed in to iCloud. You may not resell, share publicly, rent or sublicense license keys, or remove or work around license checks. The app is licensed, not sold; we keep all rights not expressly granted.</p>
 
 <h2>3. Purchases on this website</h2>
 <p>Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our website orders. Paddle provides all customer service inquiries and handles returns. Buying from the website is also subject to <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle's Buyer Terms</a>. Prices are shown at checkout, including applicable taxes.</p>
@@ -142,7 +142,7 @@ PAGES['privacy/'] = ('iTerminal Privacy Policy', 'iTerminal collects no data: no
 <p><b>Network connections:</b> the app connects only to the servers you enter, directly from your device, and to Anthropic only if you use the AI assistant with your own Claude API key.</p>
 <p><b>AI assistant (optional, iTerminal Pro):</b> with Apple Intelligence, requests are processed on your device. If you add your own Claude API key, the terminal output or the task you ask about is sent from your device directly to Anthropic, under your Anthropic account, only when you use the assistant. Anthropic handles that data under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. The developer receives nothing.</p>
 <p><b>Purchases in the App Store:</b> Apple processes subscriptions and purchases. The developer receives no payment details or personal information.</p>
-<p><b>Purchases on this website (Mac version):</b> orders are processed by our reseller Paddle.com, the Merchant of Record, under <a href="https://www.paddle.com/legal/privacy">Paddle's privacy policy</a>. Paddle collects your payment details; we never see them. Paddle shares with us what we need to deliver and support your license: your name, email address, country, what you bought and the license key. We use it only for that and to answer your support requests. The app sends the license key and an anonymous code of your Mac (a one-way hash of a hardware identifier) to our license server on Cloudflare. The server checks the key with Paddle and keeps these codes with the order number, to count the Macs the purchase is used on; no other data is sent.</p>
+<p><b>Purchases on this website (Mac version):</b> orders are processed by our reseller Paddle.com, the Merchant of Record, under <a href="https://www.paddle.com/legal/privacy">Paddle's privacy policy</a>. Paddle collects your payment details; we never see them. Paddle shares with us what we need to deliver and support your license: your name, email address, country, what you bought and the license key. We use it only for that and to answer your support requests. The app sends the license key and an anonymous code (a one-way hash of your iCloud user identifier or, on a Mac not signed in to iCloud, of a hardware identifier) to our license server on Cloudflare. The server checks the key with Paddle and keeps these codes with the order number, to know which iCloud account and which Macs the purchase is used with; no other data is sent. The key is also stored in your iCloud, so that your other devices get Pro.</p>
 <p><b>Local terminal on the Mac:</b> commands and output stay on your Mac and are never sent anywhere by the app.</p>
 <p><b>Children:</b> the app does not knowingly collect any information from anyone, including children.</p>
 <p><b>Deleting data:</b> delete hosts and keys in the app, or delete the app to remove everything from the device. Data in your iCloud can be removed in the app's sync settings or in your iCloud settings.</p>
@@ -164,7 +164,7 @@ PAGES['support/'] = ('iTerminal Support', 'Help and contact for iTerminal on Mac
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
 BUY = 'Buy'
-BUYNOTE = 'These buttons are for the Mac version from this website. On iPhone, iPad and the Mac App Store, buy inside the app.'
+BUYNOTE = 'These buttons are for the Mac version from this website. On iPhone, iPad and the Mac App Store, buy inside the app. Pro bought here also works in those versions, on devices signed in to the same iCloud account.'
 PLANS = ['Monthly', 'Yearly', 'Lifetime']
 THANKS = {
     'loading': 'Getting your license key…',

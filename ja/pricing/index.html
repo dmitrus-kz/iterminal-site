@@ -75,10 +75,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div class="cards">
 <div class="card"><h3>無料</h3><div class="price">$0</div><p class="muted">ずっと無料</p>
 <ul><li>同時に 2 セッションまで</li><li>SSH、SFTP、鍵、既知ホスト</li><li>Mac のローカルターミナル</li><li>スニペット 5 件まで、内蔵テーマ</li></ul></div>
-<div class="card"><h3>Pro 月額</h3><div class="price">$2.99</div><p class="muted">毎月、自動更新</p></div>
-<div class="card"><h3>Pro 年額</h3><div class="price">$19.99</div><p class="muted">毎年、自動更新</p></div>
-<div class="card"><h3>Pro 買い切り</h3><div class="price">$39.99</div><p class="muted">1 回の購入、サブスクリプションなし</p></div>
+<div class="card"><h3>Pro 月額</h3><div class="price">$2.99</div><p class="muted">毎月、自動更新</p><button class="buy" type="button" data-plan="monthly">購入</button></div>
+<div class="card"><h3>Pro 年額</h3><div class="price">$19.99</div><p class="muted">毎年、自動更新</p><button class="buy" type="button" data-plan="yearly">購入</button></div>
+<div class="card"><h3>Pro 買い切り</h3><div class="price">$39.99</div><p class="muted">1 回の購入、サブスクリプションなし</p><button class="buy" type="button" data-plan="lifetime">購入</button></div>
 </div>
+<p class="muted">これらのボタンはこの Web サイトの Mac 版用です。iPhone、iPad、Mac App Store 版ではアプリ内で購入してください。</p>
 <p class="muted">価格は米ドルです。現地価格と税（付加価値税、売上税）は支払い時に表示され、国によって異なる場合があります。</p>
 
 <h2>Pro に含まれるもの</h2>
@@ -103,6 +104,18 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>App Store（iPhone、iPad、Mac App Store）：</b>アプリ内で購入します。支払い、更新、解約は Apple が処理し、1 回の購入で同じ Apple Account のすべての Apple デバイスで使えます。</p>
 <p><b>このサイトの Mac 版：</b>このサイトで購入すると、アプリに入力するライセンスキーが届きます。注文手続きはオンライン販売代理店の Paddle.com が行います。Paddle.com は当サイトのすべての注文における Merchant of Record（販売者）です。お客様からのお問い合わせと返品はすべて Paddle が対応します。サブスクリプションは領収書メールのリンクからいつでも解約でき、支払い済み期間の終わりまで Pro を利用できます。</p>
 <p><a href="/iterminal-site/ja/terms/">利用規約</a>と<a href="/iterminal-site/ja/refund/">返金ポリシー</a>をご覧ください。お問い合わせ：<a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></p>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+(function(){
+var prices={"monthly": "pri_01m8thjjmgr7jgn4k0gn8k2rrh", "yearly": "pri_01m8thkksybvhzkqzw842752m9", "lifetime": "pri_01m8thm43tm3ma0x66ddgewzfz"},thanks="/iterminal-site/ja/thanks/";
+if(!window.Paddle)return;
+if(true)Paddle.Environment.set('sandbox');
+Paddle.Initialize({token:"test_bc72396f485e495873759f4d845",eventCallback:function(e){
+ if(e.name==='checkout.completed'&&e.data&&e.data.transaction_id)location.href=thanks+'?txn='+encodeURIComponent(e.data.transaction_id);}});
+document.querySelectorAll('button[data-plan]').forEach(function(b){b.addEventListener('click',function(){
+ Paddle.Checkout.open({items:[{priceId:prices[b.dataset.plan],quantity:1}],settings:{displayMode:'overlay'}});});});
+})();
+</script>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/ja/terms/">利用規約</a> · <a href="/iterminal-site/ja/refund/">返金ポリシー</a> · <a href="/iterminal-site/ja/privacy/">プライバシーポリシー</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

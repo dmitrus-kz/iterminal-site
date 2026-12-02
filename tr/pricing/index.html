@@ -75,10 +75,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div class="cards">
 <div class="card"><h3>Ücretsiz</h3><div class="price">$0</div><p class="muted">süresiz</p>
 <ul><li>Aynı anda en fazla 2 oturum</li><li>SSH, SFTP, anahtarlar, bilinen ana makineler</li><li>Mac’te yerel terminal</li><li>En fazla 5 kod parçacığı, yerleşik temalar</li></ul></div>
-<div class="card"><h3>Pro aylık</h3><div class="price">$2.99</div><p class="muted">aylık, otomatik yenilenir</p></div>
-<div class="card"><h3>Pro yıllık</h3><div class="price">$19.99</div><p class="muted">yıllık, otomatik yenilenir</p></div>
-<div class="card"><h3>Pro ömür boyu</h3><div class="price">$39.99</div><p class="muted">tek seferlik satın alım, abonelik yok</p></div>
+<div class="card"><h3>Pro aylık</h3><div class="price">$2.99</div><p class="muted">aylık, otomatik yenilenir</p><button class="buy" type="button" data-plan="monthly">Satın al</button></div>
+<div class="card"><h3>Pro yıllık</h3><div class="price">$19.99</div><p class="muted">yıllık, otomatik yenilenir</p><button class="buy" type="button" data-plan="yearly">Satın al</button></div>
+<div class="card"><h3>Pro ömür boyu</h3><div class="price">$39.99</div><p class="muted">tek seferlik satın alım, abonelik yok</p><button class="buy" type="button" data-plan="lifetime">Satın al</button></div>
 </div>
+<p class="muted">Bu düğmeler bu web sitesindeki Mac sürümü içindir. iPhone, iPad ve Mac App Store’da uygulama içinden satın alın.</p>
 <p class="muted">Fiyatlar ABD doları cinsindendir. Yerel fiyatlar ve vergiler (KDV, satış vergisi) ödeme sırasında gösterilir ve ülkeye göre değişebilir.</p>
 
 <h2>Pro’ya neler dahil</h2>
@@ -103,6 +104,18 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>App Store (iPhone, iPad, Mac App Store):</b> uygulama içinden satın alın. Ödeme, yenileme ve iptal işlemlerini Apple yürütür; tek satın alım aynı Apple Hesabı’na sahip tüm Apple aygıtlarınızda geçerlidir.</p>
 <p><b>Bu web sitesindeki Mac sürümü:</b> bu siteden satın alın ve uygulamaya gireceğiniz bir lisans anahtarı alın. Sipariş sürecimiz çevrimiçi satıcımız Paddle.com tarafından yürütülür. Paddle.com, sitemizdeki tüm siparişlerin Merchant of Record’udur. Tüm müşteri hizmetleri taleplerini Paddle karşılar ve iadeleri yönetir. Aboneliği istediğiniz zaman makbuz e-postanızdaki bağlantıdan iptal edebilirsiniz; Pro, ödenen dönemin sonuna kadar etkin kalır.</p>
 <p><a href="/iterminal-site/tr/terms/">Koşullar</a> ve <a href="/iterminal-site/tr/refund/">İade Politikası</a> sayfalarına bakın. Sorular: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+(function(){
+var prices={"monthly": "pri_01m8thjjmgr7jgn4k0gn8k2rrh", "yearly": "pri_01m8thkksybvhzkqzw842752m9", "lifetime": "pri_01m8thm43tm3ma0x66ddgewzfz"},thanks="/iterminal-site/tr/thanks/";
+if(!window.Paddle)return;
+if(true)Paddle.Environment.set('sandbox');
+Paddle.Initialize({token:"test_bc72396f485e495873759f4d845",eventCallback:function(e){
+ if(e.name==='checkout.completed'&&e.data&&e.data.transaction_id)location.href=thanks+'?txn='+encodeURIComponent(e.data.transaction_id);}});
+document.querySelectorAll('button[data-plan]').forEach(function(b){b.addEventListener('click',function(){
+ Paddle.Checkout.open({items:[{priceId:prices[b.dataset.plan],quantity:1}],settings:{displayMode:'overlay'}});});});
+})();
+</script>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/tr/terms/">Koşullar</a> · <a href="/iterminal-site/tr/refund/">İade Politikası</a> · <a href="/iterminal-site/tr/privacy/">Gizlilik Politikası</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

@@ -25,7 +25,7 @@ LEGAL = {'terms/', 'refund/', 'privacy/'}
 # Without a token the pricing page has no Buy buttons. The token is Paddle's public
 # client-side token (Developer tools → Authentication), not the API key.
 PADDLE_ENV = 'sandbox'
-PADDLE_TOKEN = ''
+PADDLE_TOKEN = 'test_bc72396f485e495873759f4d845'
 PRICES = {'monthly': 'pri_01m8thjjmgr7jgn4k0gn8k2rrh', 'yearly': 'pri_01m8thkksybvhzkqzw842752m9', 'lifetime': 'pri_01m8thm43tm3ma0x66ddgewzfz'}
 # The license server (Cloudflare Worker), without a trailing slash.
 LICENSE_URL = 'https://iterminal-license.iterminal-license.workers.dev'

@@ -31,7 +31,7 @@ for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
  else if(l.indexOf('pt')===0)pick='pt-br';
  else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
  if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
-if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.search+location.hash);
 }catch(e){}})();
 </script>
 <style>
@@ -56,6 +56,10 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .card{background:var(--card);border-radius:14px;padding:16px 18px}
 .card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+.buy{display:inline-block;margin-top:6px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.buy.alt{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.key{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;resize:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 ul{padding-left:22px}li{margin:4px 0}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
@@ -71,7 +75,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>Сервер RSA кілтімді қабылдамайды.</b> OpenSSH-тың жаңа нұсқалары ескі ssh-rsa қолтаңбаларын өшіреді. «Кілттер» бөлімінде ed25519 кілтін жасап, оны серверге қосыңыз.</p>
 <p><b>Жазылымнан қалай бас тартуға болады?</b> App Store: iPhone немесе iPad-та Параметрлер → атыңыз → Жазылымдар, не Mac-тағы App Store қолданбасында. Сайт (Mac нұсқасы): Paddle жіберген түбіртек хаттағы сілтеме арқылы немесе бізге жазыңыз.</p>
 <p><b>Ақшаны қалай қайтаруға болады?</b> <a href="/iterminal-site/kk/refund/">Қайтару саясатын</a> қараңыз.</p>
-<p><b>Сатып алуды қалай қалпына келтіруге болады?</b> Параметрлерде iTerminal Pro-ны ашып, сол Apple Account-пен «Сатып алуларды қалпына келтіру» түймесін басыңыз.</p>
+<p><b>Сатып алуды қалай қалпына келтіруге болады?</b> Параметрлерде iTerminal Pro-ны ашып, сол Apple Account-пен «Сатып алуларды қалпына келтіру» түймесін басыңыз. Осы сайттағы нұсқа (Mac): лицензиялық кілтті немесе тапсырыс нөмірін Параметрлер → iTerminal Pro бөліміне қойыңыз.</p>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/kk/terms/">Шарттар</a> · <a href="/iterminal-site/kk/refund/">Қайтару саясаты</a> · <a href="/iterminal-site/kk/privacy/">Құпиялылық саясаты</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

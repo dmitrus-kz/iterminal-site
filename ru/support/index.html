@@ -31,7 +31,7 @@ for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
  else if(l.indexOf('pt')===0)pick='pt-br';
  else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
  if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
-if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.search+location.hash);
 }catch(e){}})();
 </script>
 <style>
@@ -56,6 +56,10 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .card{background:var(--card);border-radius:14px;padding:16px 18px}
 .card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+.buy{display:inline-block;margin-top:6px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.buy.alt{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.key{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;resize:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 ul{padding-left:22px}li{margin:4px 0}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
@@ -71,7 +75,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>Сервер не принимает мой ключ RSA.</b> Новые версии OpenSSH отключают старые подписи ssh-rsa. Создайте ключ ed25519 в разделе «Ключи» и добавьте его на сервер.</p>
 <p><b>Как отменить подписку?</b> App Store: в Настройки → ваше имя → Подписки на iPhone или iPad, или в приложении App Store на Mac. Сайт (версия для Mac): по ссылке из письма с чеком от Paddle или напишите нам.</p>
 <p><b>Как вернуть деньги?</b> См. <a href="/iterminal-site/ru/refund/">Политику возврата</a>.</p>
-<p><b>Как восстановить покупку?</b> Откройте iTerminal Pro в настройках и нажмите «Восстановить покупки» с тем же Apple Account.</p>
+<p><b>Как восстановить покупку?</b> Откройте iTerminal Pro в настройках и нажмите «Восстановить покупки» с тем же Apple Account. Версия с этого сайта (Mac): вставьте лицензионный ключ или номер заказа в Настройки → iTerminal Pro.</p>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/ru/terms/">Условия</a> · <a href="/iterminal-site/ru/refund/">Политика возврата</a> · <a href="/iterminal-site/ru/privacy/">Политика конфиденциальности</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

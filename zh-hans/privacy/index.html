@@ -31,7 +31,7 @@ for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
  else if(l.indexOf('pt')===0)pick='pt-br';
  else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
  if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
-if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.search+location.hash);
 }catch(e){}})();
 </script>
 <style>
@@ -56,6 +56,10 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .card{background:var(--card);border-radius:14px;padding:16px 18px}
 .card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+.buy{display:inline-block;margin-top:6px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.buy.alt{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.key{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;resize:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 ul{padding-left:22px}li{margin:4px 0}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
@@ -63,7 +67,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <header><nav><a href="/iterminal-site/zh-hans/">iTerminal</a><a href="/iterminal-site/zh-hans/pricing/">价格</a><a href="/iterminal-site/zh-hans/terms/">条款</a><a href="/iterminal-site/zh-hans/refund/">退款</a><a href="/iterminal-site/zh-hans/privacy/" class="here">隐私</a><a href="/iterminal-site/zh-hans/support/">支持</a></nav>
 <details class="lang"><summary aria-label="语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z"/></svg><span>简体中文</span></summary><ul><li><a href="/iterminal-site/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/iterminal-site/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/iterminal-site/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/iterminal-site/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/iterminal-site/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/iterminal-site/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/iterminal-site/kk/privacy/" hreflang="kk" lang="kk" data-lang="kk">Қазақша</a></li><li><a href="/iterminal-site/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/iterminal-site/pt-br/privacy/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="/iterminal-site/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/iterminal-site/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/iterminal-site/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/iterminal-site/zh-hans/privacy/" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-hans" aria-current="true">简体中文</a></li><li><a href="/iterminal-site/zh-hant/privacy/" hreflang="zh-Hant" lang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details></header>
 <h1>隐私政策</h1>
-<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 1 日</p>
+<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 2 日</p>
 <p class="note">此译文仅供参考，具有法律效力的是<a href="/iterminal-site/privacy/">英文版本</a>。</p>
 <p>iTerminal 是一款 SSH 和 SFTP 客户端，其设计让你的数据始终留在你的设备上。</p>
 <p><b>我们收集什么：</b>什么都不收集。iTerminal 没有分析、广告、跟踪和账户。开发者不运营任何与本应用通信的服务器。</p>
@@ -72,7 +76,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>网络连接：</b>本应用只会从你的设备直接连接你输入的服务器；只有当你使用自己的 Claude API 密钥使用 AI 助手时，才会连接 Anthropic。</p>
 <p><b>AI 助手（可选，iTerminal Pro）：</b>使用 Apple 智能时，请求在你的设备上处理。如果你添加了自己的 Claude API 密钥，只有在你使用助手时，终端输出或你询问的任务才会以你的 Anthropic 账户从设备直接发送给 Anthropic。Anthropic 按照其自身的<a href="https://www.anthropic.com/legal/privacy">隐私政策</a>处理这些数据。开发者不会收到任何内容。</p>
 <p><b>在 App Store 购买：</b>订阅和购买由 Apple 处理。开发者不会收到付款信息或个人信息。</p>
-<p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用通过 Paddle 验证许可证密钥，不会发送其他任何数据。</p>
+<p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用会将许可证密钥发送到我们位于 Cloudflare 的许可证服务器，由其通过 Paddle 验证，不会发送其他任何数据。</p>
 <p><b>Mac 上的本地终端：</b>命令和输出保留在你的 Mac 上，本应用不会将其发送到任何地方。</p>
 <p><b>儿童：</b>本应用不会有意收集任何人的信息，包括儿童。</p>
 <p><b>删除数据：</b>在应用中删除主机和密钥，或删除应用以清除设备上的全部内容。iCloud 中的数据可在应用的同步设置或你的 iCloud 设置中删除。</p>

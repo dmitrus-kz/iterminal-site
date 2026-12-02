@@ -133,7 +133,7 @@ PAGES['refund/'] = ('iTerminal 退款政策', 'iTerminal Pro 退款：網站訂�
 
 PAGES['privacy/'] = ('iTerminal 隱私權政策', 'iTerminal 不蒐集任何資料：沒有帳號、沒有分析、沒有追蹤。', '''
 <h1>隱私權政策</h1>
-<p class="muted">適用於 iPhone、iPad 和 Mac 的 iTerminal · 最後更新：2026 年 12 月 1 日</p>
+<p class="muted">適用於 iPhone、iPad 和 Mac 的 iTerminal · 最後更新：2026 年 12 月 2 日</p>
 <p>iTerminal 是 SSH 和 SFTP 用戶端，設計上讓你的資料留在你的裝置上。</p>
 <p><b>我們蒐集什麼：</b>什麼都不蒐集。iTerminal 沒有分析、廣告、追蹤和帳號。開發者沒有營運任何與本 App 通訊的伺服器。</p>
 <p><b>留在你裝置上的內容：</b>你加入的伺服器、受信任的伺服器指紋和設定儲存在 App 的資料庫中。密碼和私鑰儲存在鑰匙圈。指令記錄、伺服器備註、工作階段記錄以及 Claude API 密鑰（如果你有加入）都留在裝置上；該密鑰儲存在鑰匙圈。</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal 隱私權政策', 'iTerminal 不蒐集任何資�
 <p><b>網路連線：</b>本 App 只會從你的裝置直接連線到你輸入的伺服器；只有當你使用自己的 Claude API 密鑰使用 AI 助理時，才會連線到 Anthropic。</p>
 <p><b>AI 助理（選用，iTerminal Pro）：</b>使用 Apple Intelligence 時，請求會在你的裝置上處理。如果你加入自己的 Claude API 密鑰，只有在你使用助理時，終端機輸出或你詢問的任務才會以你的 Anthropic 帳號從裝置直接傳送給 Anthropic。Anthropic 依其自身的<a href="https://www.anthropic.com/legal/privacy">隱私權政策</a>處理這些資料。開發者不會收到任何內容。</p>
 <p><b>在 App Store 購買：</b>訂閱與購買由 Apple 處理。開發者不會收到付款資訊或個人資訊。</p>
-<p><b>在本網站購買（Mac 版）：</b>訂單由我們的經銷商、登記商家（Merchant of Record）Paddle.com 依 <a href="https://www.paddle.com/legal/privacy">Paddle 隱私權政策</a>處理。付款資訊由 Paddle 蒐集，我們永遠不會看到。Paddle 會與我們分享提供及支援你的授權所需的資訊：你的姓名、電子郵件地址、國家或地區、購買內容和授權碼。我們僅將其用於此目的及回覆你的支援請求。本 App 透過 Paddle 驗證授權碼，不會傳送其他任何資料。</p>
+<p><b>在本網站購買（Mac 版）：</b>訂單由我們的經銷商、登記商家（Merchant of Record）Paddle.com 依 <a href="https://www.paddle.com/legal/privacy">Paddle 隱私權政策</a>處理。付款資訊由 Paddle 蒐集，我們永遠不會看到。Paddle 會與我們分享提供及支援你的授權所需的資訊：你的姓名、電子郵件地址、國家或地區、購買內容和授權碼。我們僅將其用於此目的及回覆你的支援請求。本 App 會將授權碼傳送到我們位於 Cloudflare 的授權伺服器，由其透過 Paddle 驗證，不會傳送其他任何資料。</p>
 <p><b>Mac 上的本機終端機：</b>指令和輸出會留在你的 Mac 上，本 App 不會將其傳送到任何地方。</p>
 <p><b>兒童：</b>本 App 不會刻意蒐集任何人的資訊，包括兒童。</p>
 <p><b>刪除資料：</b>在 App 中刪除主機和密鑰，或刪除 App 以清除裝置上的所有內容。iCloud 中的資料可在 App 的同步設定或你的 iCloud 設定中刪除。</p>
@@ -158,5 +158,29 @@ PAGES['support/'] = ('iTerminal 支援', '適用於 Mac、iPhone 和 iPad 的 iT
 <p><b>伺服器拒絕我的 RSA 密鑰。</b>新版 OpenSSH 停用了舊的 ssh-rsa 簽章。請在「密鑰」中建立 ed25519 密鑰並加入伺服器。</p>
 <p><b>如何取消訂閱？</b>App Store：在 iPhone 或 iPad 的 設定 → 你的名稱 → 訂閱項目，或在 Mac 的 App Store App 中。網站（Mac 版）：使用 Paddle 收據郵件中的連結，或寫信給我們。</p>
 <p><b>如何申請退款？</b>請參閱<a href="@B@refund/">退款政策</a>。</p>
-<p><b>如何回復購買項目？</b>在設定中打開 iTerminal Pro，使用同一個 Apple 帳號點一下「回復購買項目」。</p>
+<p><b>如何回復購買項目？</b>在設定中打開 iTerminal Pro，使用同一個 Apple 帳號點一下「回復購買項目」。本網站版本（Mac）：在設定 → iTerminal Pro 中貼上授權碼或訂單編號。</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = '購買'
+BUYNOTE = '這些按鈕適用於本網站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，請在 App 內購買。'
+PLANS = ['按月', '按年', '終身']
+THANKS = {
+    'loading': '正在取得授權碼…',
+    'pending': '付款仍在確認中。幾秒後將重試…',
+    'key': '你的授權碼',
+    'copy': '拷貝授權碼',
+    'copied': '已拷貝',
+    'open': '在 iTerminal 中打開',
+    'plan': '方案',
+    'how': '點一下「在 iTerminal 中打開」，或將授權碼貼到 iTerminal → 設定 → iTerminal Pro。請保存授權碼和訂單編號 {txn}：任一個都可以再次啟用 Pro。',
+    'sub': '訂閱會自動續訂。你可以隨時透過 Paddle 收據郵件中的連結取消；Pro 會保留到已付費期間結束。',
+    'noorder': '此連結中沒有訂單編號。如果你已付款，請附上收據郵件與我們聯絡。',
+    'error': '目前無法取得你的授權碼。你的付款是安全的：請寫信至 iterminal@usov.kz 並附上訂單編號 {txn}，我們會把授權碼寄給你。',
+}
+
+PAGES['thanks/'] = ('感謝購買 iTerminal Pro', '你的 iTerminal Pro 授權碼。', '''
+<h1>謝謝！</h1>
+<p class="muted">你購買的 iTerminal Pro</p>
+<div id="license" class="note"><noscript>請啟用 JavaScript 查看授權碼，或寫信至 iterminal@usov.kz。</noscript></div>
 ''')

@@ -133,7 +133,7 @@ PAGES['refund/'] = ('iTerminal Erstattungsrichtlinie', 'Erstattungen für iTermi
 
 PAGES['privacy/'] = ('iTerminal Datenschutzerklärung', 'iTerminal sammelt keine Daten: keine Konten, keine Analyse, kein Tracking.', '''
 <h1>Datenschutzerklärung</h1>
-<p class="muted">iTerminal für iPhone, iPad und Mac · Zuletzt aktualisiert: 1. Dezember 2026</p>
+<p class="muted">iTerminal für iPhone, iPad und Mac · Zuletzt aktualisiert: 2. Dezember 2026</p>
 <p>iTerminal ist ein SSH- und SFTP-Client. Er ist so gebaut, dass deine Daten auf deinen Geräten bleiben.</p>
 <p><b>Was wir sammeln:</b> nichts. iTerminal hat keine Analyse, keine Werbung, kein Tracking und keine Konten. Der Entwickler betreibt keinen Server, mit dem die App kommuniziert.</p>
 <p><b>Was auf deinem Gerät bleibt:</b> die Server, die du hinzufügst, vertrauenswürdige Server-Fingerabdrücke und Einstellungen werden in der Datenbank der App gespeichert. Passwörter und private Schlüssel werden im Schlüsselbund gespeichert. Befehlsverlauf, Server-Notizen, Sitzungsprotokolle und der Claude-API-Schlüssel (falls du einen hinzufügst) bleiben auf dem Gerät; der Schlüssel liegt im Schlüsselbund.</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal Datenschutzerklärung', 'iTerminal sammelt keine
 <p><b>Netzwerkverbindungen:</b> die App verbindet sich nur mit den Servern, die du eingibst, direkt von deinem Gerät aus, und mit Anthropic nur, wenn du den KI-Assistenten mit deinem eigenen Claude-API-Schlüssel nutzt.</p>
 <p><b>KI-Assistent (optional, iTerminal Pro):</b> mit Apple Intelligence werden Anfragen auf deinem Gerät verarbeitet. Wenn du deinen eigenen Claude-API-Schlüssel hinzufügst, werden die Terminalausgabe oder die Aufgabe, nach der du fragst, von deinem Gerät direkt an Anthropic gesendet, unter deinem Anthropic-Konto und nur, wenn du den Assistenten nutzt. Anthropic verarbeitet diese Daten gemäß seiner eigenen <a href="https://www.anthropic.com/legal/privacy">Datenschutzerklärung</a>. Der Entwickler erhält nichts.</p>
 <p><b>Käufe im App Store:</b> Apple wickelt Abos und Käufe ab. Der Entwickler erhält keine Zahlungsdaten und keine persönlichen Informationen.</p>
-<p><b>Käufe auf dieser Website (Mac-Version):</b> Bestellungen werden von unserem Händler Paddle.com, dem Merchant of Record, gemäß der <a href="https://www.paddle.com/legal/privacy">Datenschutzerklärung von Paddle</a> abgewickelt. Paddle erhebt deine Zahlungsdaten; wir sehen sie nie. Paddle teilt mit uns, was wir brauchen, um deine Lizenz bereitzustellen und zu betreuen: deinen Namen, deine E-Mail-Adresse, dein Land, was du gekauft hast, und den Lizenzschlüssel. Wir nutzen das nur dafür und um deine Supportanfragen zu beantworten. Die App prüft den Lizenzschlüssel bei Paddle; andere Daten werden nicht gesendet.</p>
+<p><b>Käufe auf dieser Website (Mac-Version):</b> Bestellungen werden von unserem Händler Paddle.com, dem Merchant of Record, gemäß der <a href="https://www.paddle.com/legal/privacy">Datenschutzerklärung von Paddle</a> abgewickelt. Paddle erhebt deine Zahlungsdaten; wir sehen sie nie. Paddle teilt mit uns, was wir brauchen, um deine Lizenz bereitzustellen und zu betreuen: deinen Namen, deine E-Mail-Adresse, dein Land, was du gekauft hast, und den Lizenzschlüssel. Wir nutzen das nur dafür und um deine Supportanfragen zu beantworten. Die App sendet den Lizenzschlüssel an unseren Lizenzserver bei Cloudflare, der ihn bei Paddle prüft; andere Daten werden nicht gesendet.</p>
 <p><b>Lokales Terminal auf dem Mac:</b> Befehle und Ausgaben bleiben auf deinem Mac und werden von der App nirgendwohin gesendet.</p>
 <p><b>Kinder:</b> die App sammelt wissentlich keine Informationen von irgendjemandem, auch nicht von Kindern.</p>
 <p><b>Daten löschen:</b> lösche Hosts und Schlüssel in der App oder lösche die App, um alles vom Gerät zu entfernen. Daten in deiner iCloud kannst du in den Synchronisierungseinstellungen der App oder in deinen iCloud-Einstellungen entfernen.</p>
@@ -158,5 +158,29 @@ PAGES['support/'] = ('iTerminal Support', 'Hilfe und Kontakt für iTerminal auf 
 <p><b>Der Server lehnt meinen RSA-Schlüssel ab.</b> Neue OpenSSH-Versionen deaktivieren alte ssh-rsa-Signaturen. Erstelle unter „Schlüssel“ einen ed25519-Schlüssel und füge ihn auf dem Server hinzu.</p>
 <p><b>Wie kündige ich ein Abo?</b> App Store: auf iPhone oder iPad unter Einstellungen → dein Name → Abonnements oder in der App Store-App auf dem Mac. Website (Mac-Version): über den Link in deiner Quittungs-E-Mail von Paddle oder schreib uns.</p>
 <p><b>Wie bekomme ich eine Erstattung?</b> Siehe <a href="@B@refund/">Erstattungsrichtlinie</a>.</p>
-<p><b>Wie stelle ich einen Kauf wieder her?</b> Öffne iTerminal Pro in den Einstellungen und tippe auf „Käufe wiederherstellen“, mit demselben Apple Account.</p>
+<p><b>Wie stelle ich einen Kauf wieder her?</b> Öffne iTerminal Pro in den Einstellungen und tippe auf „Käufe wiederherstellen“, mit demselben Apple Account. Version von dieser Website (Mac): Füge den Lizenzschlüssel oder die Bestellnummer in Einstellungen → iTerminal Pro ein.</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = 'Kaufen'
+BUYNOTE = 'Diese Buttons gelten für die Mac-Version von dieser Website. Auf iPhone, iPad und im Mac App Store kaufst du in der App.'
+PLANS = ['Monatlich', 'Jährlich', 'Lifetime']
+THANKS = {
+    'loading': 'Lizenzschlüssel wird abgerufen…',
+    'pending': 'Deine Zahlung wird noch bestätigt. Neuer Versuch in ein paar Sekunden…',
+    'key': 'Dein Lizenzschlüssel',
+    'copy': 'Schlüssel kopieren',
+    'copied': 'Kopiert',
+    'open': 'In iTerminal öffnen',
+    'plan': 'Plan',
+    'how': 'Klicke auf „In iTerminal öffnen“ oder füge den Schlüssel in iTerminal → Einstellungen → iTerminal Pro ein. Bewahre den Schlüssel und die Bestellnummer {txn} auf: Mit beiden lässt sich Pro wieder aktivieren.',
+    'sub': 'Das Abo verlängert sich automatisch. Du kannst es jederzeit über den Link in deiner Beleg-E-Mail von Paddle kündigen; Pro bleibt bis zum Ende des bezahlten Zeitraums.',
+    'noorder': 'Dieser Link enthält keine Bestellnummer. Wenn du bezahlt hast, schreib uns und füge deine Beleg-E-Mail bei.',
+    'error': 'Dein Schlüssel konnte gerade nicht abgerufen werden. Deine Zahlung ist sicher: Schreib an iterminal@usov.kz mit der Bestellnummer {txn}, und wir senden dir den Schlüssel.',
+}
+
+PAGES['thanks/'] = ('Danke für deinen Kauf von iTerminal Pro', 'Dein Lizenzschlüssel für iTerminal Pro.', '''
+<h1>Danke!</h1>
+<p class="muted">Dein Kauf von iTerminal Pro</p>
+<div id="license" class="note"><noscript>Aktiviere JavaScript, um deinen Lizenzschlüssel zu sehen, oder schreib an iterminal@usov.kz.</noscript></div>
 ''')

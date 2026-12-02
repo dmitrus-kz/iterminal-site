@@ -31,7 +31,7 @@ for(var i=0;i<ls.length&&!pick;i++){var l=ls[i].toLowerCase();
  else if(l.indexOf('pt')===0)pick='pt-br';
  else{var b=l.split('-')[0];if(codes.indexOf(b)>=0)pick=b;}}
  if(!pick&&ls.some(function(l){return /-kz$/i.test(l)}))pick='ru';}
-if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.hash);
+if(pick&&pick!=='en'&&codes.indexOf(pick)>=0)location.replace(site+pick+'/'+location.pathname.slice(site.length)+location.search+location.hash);
 }catch(e){}})();
 </script>
 <style>
@@ -56,6 +56,10 @@ hr{border:none;border-top:1px solid var(--line);margin:40px 0}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
 .card{background:var(--card);border-radius:14px;padding:16px 18px}
 .card h3{margin:0 0 4px}.price{font-size:28px;font-weight:700}
+.buy{display:inline-block;margin-top:6px;padding:8px 18px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.buy.alt{background:var(--card);color:var(--accent);border:1px solid var(--line)}
+.key{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;resize:none}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
 ul{padding-left:22px}li{margin:4px 0}
 footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:var(--muted)}footer a{color:var(--muted)}
 </style></head>
@@ -71,7 +75,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>El servidor rechaza mi clave RSA.</b> Las versiones nuevas de OpenSSH desactivan las firmas ssh-rsa antiguas. Crea una clave ed25519 en Claves y añádela al servidor.</p>
 <p><b>¿Cómo cancelo una suscripción?</b> App Store: en Ajustes → tu nombre → Suscripciones en el iPhone o iPad, o en la app App Store en el Mac. Web (versión para Mac): con el enlace del correo con tu recibo de Paddle, o escríbenos.</p>
 <p><b>¿Cómo obtengo un reembolso?</b> Consulta la <a href="/iterminal-site/es/refund/">Política de reembolso</a>.</p>
-<p><b>¿Cómo restauro una compra?</b> Abre iTerminal Pro en Ajustes y toca «Restaurar compras», con la misma Apple Account.</p>
+<p><b>¿Cómo restauro una compra?</b> Abre iTerminal Pro en Ajustes y toca «Restaurar compras», con la misma Apple Account. Versión de este sitio web (Mac): pega la clave de licencia o el número de pedido en Ajustes → iTerminal Pro.</p>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/iterminal-site/es/terms/">Términos</a> · <a href="/iterminal-site/es/refund/">Política de reembolso</a> · <a href="/iterminal-site/es/privacy/">Política de privacidad</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

@@ -133,7 +133,7 @@ PAGES['refund/'] = ('iTerminal İade Politikası', 'iTerminal Pro iadeleri: web 
 
 PAGES['privacy/'] = ('iTerminal Gizlilik Politikası', 'iTerminal veri toplamaz: hesap yok, analiz yok, izleme yok.', '''
 <h1>Gizlilik Politikası</h1>
-<p class="muted">iPhone, iPad ve Mac için iTerminal · Son güncelleme: 1 Aralık 2026</p>
+<p class="muted">iPhone, iPad ve Mac için iTerminal · Son güncelleme: 2 Aralık 2026</p>
 <p>iTerminal bir SSH ve SFTP istemcisidir. Verilerinizin aygıtlarınızda kalacağı şekilde tasarlanmıştır.</p>
 <p><b>Ne topluyoruz:</b> hiçbir şey. iTerminal’de analiz, reklam, izleme ve hesap yoktur. Geliştiricinin, uygulamanın iletişim kurduğu bir sunucusu yoktur.</p>
 <p><b>Aygıtınızda ne kalır:</b> eklediğiniz sunucular, güvenilen sunucu parmak izleri ve ayarlar uygulamanın veritabanında saklanır. Parolalar ve özel anahtarlar Anahtar Zinciri’nde saklanır. Komut geçmişi, sunucu notları, oturum kayıtları ve Claude API anahtarı (eklerseniz) aygıtta kalır; anahtar Anahtar Zinciri’nde tutulur.</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal Gizlilik Politikası', 'iTerminal veri toplamaz:
 <p><b>Ağ bağlantıları:</b> uygulama yalnızca girdiğiniz sunuculara, doğrudan aygıtınızdan bağlanır; Anthropic’e ise yalnızca yapay zekâ asistanını kendi Claude API anahtarınızla kullanırsanız bağlanır.</p>
 <p><b>Yapay zekâ asistanı (isteğe bağlı, iTerminal Pro):</b> Apple Intelligence ile istekler aygıtınızda işlenir. Kendi Claude API anahtarınızı eklerseniz, terminal çıktısı veya sorduğunuz görev, yalnızca asistanı kullandığınızda, Anthropic hesabınız altında aygıtınızdan doğrudan Anthropic’e gönderilir. Anthropic bu verileri kendi <a href="https://www.anthropic.com/legal/privacy">gizlilik politikasına</a> göre işler. Geliştirici hiçbir şey almaz.</p>
 <p><b>App Store’daki satın alımlar:</b> abonelikleri ve satın alımları Apple işler. Geliştirici ödeme bilgisi veya kişisel bilgi almaz.</p>
-<p><b>Bu web sitesindeki satın alımlar (Mac sürümü):</b> siparişler, Merchant of Record olan satıcımız Paddle.com tarafından <a href="https://www.paddle.com/legal/privacy">Paddle’ın gizlilik politikasına</a> göre işlenir. Ödeme bilgilerinizi Paddle toplar; biz bunları asla görmeyiz. Paddle, lisansınızı teslim etmek ve desteklemek için gerekenleri bizimle paylaşır: adınız, e-posta adresiniz, ülkeniz, satın aldığınız ürün ve lisans anahtarı. Bunları yalnızca bu amaçla ve destek taleplerinizi yanıtlamak için kullanırız. Uygulama lisans anahtarını Paddle üzerinden doğrular; başka veri gönderilmez.</p>
+<p><b>Bu web sitesindeki satın alımlar (Mac sürümü):</b> siparişler, Merchant of Record olan satıcımız Paddle.com tarafından <a href="https://www.paddle.com/legal/privacy">Paddle’ın gizlilik politikasına</a> göre işlenir. Ödeme bilgilerinizi Paddle toplar; biz bunları asla görmeyiz. Paddle, lisansınızı teslim etmek ve desteklemek için gerekenleri bizimle paylaşır: adınız, e-posta adresiniz, ülkeniz, satın aldığınız ürün ve lisans anahtarı. Bunları yalnızca bu amaçla ve destek taleplerinizi yanıtlamak için kullanırız. Uygulama lisans anahtarını Cloudflare’deki lisans sunucumuza gönderir, sunucu da anahtarı Paddle üzerinden doğrular; başka veri gönderilmez.</p>
 <p><b>Mac’te yerel terminal:</b> komutlar ve çıktı Mac’inizde kalır ve uygulama bunları hiçbir yere göndermez.</p>
 <p><b>Çocuklar:</b> uygulama, çocuklar dahil hiç kimseden bilerek bilgi toplamaz.</p>
 <p><b>Verileri silme:</b> ana makineleri ve anahtarları uygulamada silin ya da aygıttaki her şeyi kaldırmak için uygulamayı silin. iCloud’unuzdaki veriler uygulamanın eşzamanlama ayarlarından veya iCloud ayarlarınızdan kaldırılabilir.</p>
@@ -158,5 +158,29 @@ PAGES['support/'] = ('iTerminal Destek', 'Mac, iPhone ve iPad’de iTerminal iç
 <p><b>Sunucu RSA anahtarımı reddediyor.</b> Yeni OpenSSH sürümleri eski ssh-rsa imzalarını kapatır. Anahtarlar bölümünde bir ed25519 anahtarı oluşturun ve sunucuya ekleyin.</p>
 <p><b>Aboneliği nasıl iptal ederim?</b> App Store: iPhone veya iPad’de Ayarlar → adınız → Abonelikler bölümünden ya da Mac’te App Store uygulamasından. Web sitesi (Mac sürümü): Paddle’dan gelen makbuz e-postanızdaki bağlantıyı kullanın veya bize yazın.</p>
 <p><b>Nasıl iade alırım?</b> <a href="@B@refund/">İade Politikası</a>’na bakın.</p>
-<p><b>Bir satın alımı nasıl geri yüklerim?</b> Ayarlar’da iTerminal Pro’yu açın ve aynı Apple Hesabı ile “Satın alımları geri yükle”ye dokunun.</p>
+<p><b>Bir satın alımı nasıl geri yüklerim?</b> Ayarlar’da iTerminal Pro’yu açın ve aynı Apple Hesabı ile “Satın alımları geri yükle”ye dokunun. Bu web sitesindeki sürüm (Mac): lisans anahtarını veya sipariş numarasını Ayarlar → iTerminal Pro’ya yapıştırın.</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = 'Satın al'
+BUYNOTE = 'Bu düğmeler bu web sitesindeki Mac sürümü içindir. iPhone, iPad ve Mac App Store’da uygulama içinden satın alın.'
+PLANS = ['Aylık', 'Yıllık', 'Ömür boyu']
+THANKS = {
+    'loading': 'Lisans anahtarınız alınıyor…',
+    'pending': 'Ödemeniz hâlâ onaylanıyor. Birkaç saniye içinde yeniden denenecek…',
+    'key': 'Lisans anahtarınız',
+    'copy': 'Anahtarı kopyala',
+    'copied': 'Kopyalandı',
+    'open': 'iTerminal’de aç',
+    'plan': 'Plan',
+    'how': '“iTerminal’de aç”a tıklayın veya anahtarı iTerminal → Ayarlar → iTerminal Pro’ya yapıştırın. Anahtarı ve {txn} sipariş numarasını saklayın: ikisinden biri Pro’yu yeniden etkinleştirir.',
+    'sub': 'Abonelik otomatik olarak yenilenir. Paddle’dan gelen makbuz e-postasındaki bağlantıyla istediğiniz zaman iptal edebilirsiniz; Pro ödenen dönemin sonuna kadar devam eder.',
+    'noorder': 'Bu bağlantıda sipariş numarası yok. Ödeme yaptıysanız makbuz e-postanızla birlikte bize yazın.',
+    'error': 'Anahtarınız şu anda alınamadı. Ödemeniz güvende: {txn} sipariş numarasıyla iterminal@usov.kz adresine yazın, anahtarı gönderelim.',
+}
+
+PAGES['thanks/'] = ('iTerminal Pro’yu satın aldığınız için teşekkürler', 'iTerminal Pro lisans anahtarınız.', '''
+<h1>Teşekkürler!</h1>
+<p class="muted">iTerminal Pro satın alımınız</p>
+<div id="license" class="note"><noscript>Lisans anahtarınızı görmek için JavaScript’i açın veya iterminal@usov.kz adresine yazın.</noscript></div>
 ''')

@@ -134,7 +134,7 @@ PAGES['refund/'] = ('iTerminal Refund Policy', 'Refunds for iTerminal Pro: 14 da
 
 PAGES['privacy/'] = ('iTerminal Privacy Policy', 'iTerminal collects no data: no accounts, no analytics, no tracking.', '''
 <h1>Privacy Policy</h1>
-<p class="muted">iTerminal for iPhone, iPad and Mac · Last updated: 1 December 2026</p>
+<p class="muted">iTerminal for iPhone, iPad and Mac · Last updated: 2 December 2026</p>
 <p>iTerminal is an SSH and SFTP client. It is built so that your data stays on your devices.</p>
 <p><b>What we collect:</b> nothing. iTerminal has no analytics, no advertising, no tracking and no accounts. The developer runs no server that the app talks to.</p>
 <p><b>What stays on your device:</b> the servers you add, trusted server fingerprints and settings are stored in the app's database. Passwords and private keys are stored in the Keychain. Command history, server notes, session logs and the Claude API key (if you add one) stay on the device; the key is kept in the Keychain.</p>
@@ -142,7 +142,7 @@ PAGES['privacy/'] = ('iTerminal Privacy Policy', 'iTerminal collects no data: no
 <p><b>Network connections:</b> the app connects only to the servers you enter, directly from your device, and to Anthropic only if you use the AI assistant with your own Claude API key.</p>
 <p><b>AI assistant (optional, iTerminal Pro):</b> with Apple Intelligence, requests are processed on your device. If you add your own Claude API key, the terminal output or the task you ask about is sent from your device directly to Anthropic, under your Anthropic account, only when you use the assistant. Anthropic handles that data under its own <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. The developer receives nothing.</p>
 <p><b>Purchases in the App Store:</b> Apple processes subscriptions and purchases. The developer receives no payment details or personal information.</p>
-<p><b>Purchases on this website (Mac version):</b> orders are processed by our reseller Paddle.com, the Merchant of Record, under <a href="https://www.paddle.com/legal/privacy">Paddle's privacy policy</a>. Paddle collects your payment details; we never see them. Paddle shares with us what we need to deliver and support your license: your name, email address, country, what you bought and the license key. We use it only for that and to answer your support requests. The app checks the license key against Paddle; no other data is sent.</p>
+<p><b>Purchases on this website (Mac version):</b> orders are processed by our reseller Paddle.com, the Merchant of Record, under <a href="https://www.paddle.com/legal/privacy">Paddle's privacy policy</a>. Paddle collects your payment details; we never see them. Paddle shares with us what we need to deliver and support your license: your name, email address, country, what you bought and the license key. We use it only for that and to answer your support requests. The app sends the license key to our license server on Cloudflare, which checks it with Paddle; no other data is sent.</p>
 <p><b>Local terminal on the Mac:</b> commands and output stay on your Mac and are never sent anywhere by the app.</p>
 <p><b>Children:</b> the app does not knowingly collect any information from anyone, including children.</p>
 <p><b>Deleting data:</b> delete hosts and keys in the app, or delete the app to remove everything from the device. Data in your iCloud can be removed in the app's sync settings or in your iCloud settings.</p>
@@ -159,5 +159,29 @@ PAGES['support/'] = ('iTerminal Support', 'Help and contact for iTerminal on Mac
 <p><b>The server rejects my RSA key.</b> New OpenSSH versions turn off old ssh-rsa signatures. Create an ed25519 key in Keys and add it to the server.</p>
 <p><b>How do I cancel a subscription?</b> App Store: in Settings → your name → Subscriptions on iPhone or iPad, or in the App Store app on the Mac. Website (Mac version): use the link in your receipt email from Paddle, or write to us.</p>
 <p><b>How do I get a refund?</b> See the <a href="@B@refund/">Refund Policy</a>.</p>
-<p><b>How do I restore a purchase?</b> Open iTerminal Pro in Settings and tap “Restore purchases”, with the same Apple Account.</p>
+<p><b>How do I restore a purchase?</b> Open iTerminal Pro in Settings and tap “Restore purchases”, with the same Apple Account. Version from this website (Mac): paste the license key or order number in Settings → iTerminal Pro.</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = 'Buy'
+BUYNOTE = 'These buttons are for the Mac version from this website. On iPhone, iPad and the Mac App Store, buy inside the app.'
+PLANS = ['Monthly', 'Yearly', 'Lifetime']
+THANKS = {
+    'loading': 'Getting your license key…',
+    'pending': 'Your payment is still being confirmed. Trying again in a few seconds…',
+    'key': 'Your license key',
+    'copy': 'Copy key',
+    'copied': 'Copied',
+    'open': 'Open in iTerminal',
+    'plan': 'Plan',
+    'how': 'Click “Open in iTerminal”, or paste the key in iTerminal → Settings → iTerminal Pro. Keep this key and the order number {txn}: either one activates Pro again.',
+    'sub': 'The subscription renews automatically. Cancel any time from the link in your receipt email from Paddle; Pro stays until the end of the paid period.',
+    'noorder': 'This link has no order number. If you have paid, write to us and include your receipt email.',
+    'error': 'We couldn’t get your key right now. Your payment is safe: write to iterminal@usov.kz with the order number {txn} and we’ll send the key.',
+}
+
+PAGES['thanks/'] = ('Thank you for buying iTerminal Pro', 'Your iTerminal Pro license key.', '''
+<h1>Thank you!</h1>
+<p class="muted">Your iTerminal Pro purchase</p>
+<div id="license" class="note"><noscript>Turn on JavaScript to see your license key, or write to iterminal@usov.kz.</noscript></div>
 ''')

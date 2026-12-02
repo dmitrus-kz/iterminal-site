@@ -133,7 +133,7 @@ PAGES['refund/'] = ('iTerminal 返金ポリシー', 'iTerminal Pro の返金：�
 
 PAGES['privacy/'] = ('iTerminal プライバシーポリシー', 'iTerminal はデータを収集しません。アカウントなし、解析なし、トラッキングなし。', '''
 <h1>プライバシーポリシー</h1>
-<p class="muted">iPhone、iPad、Mac 用 iTerminal · 最終更新日：2026 年 12 月 1 日</p>
+<p class="muted">iPhone、iPad、Mac 用 iTerminal · 最終更新日：2026 年 12 月 2 日</p>
 <p>iTerminal は SSH / SFTP クライアントです。あなたのデータがあなたのデバイスにとどまるように作られています。</p>
 <p><b>収集する情報：</b>ありません。iTerminal には解析、広告、トラッキング、アカウントがありません。開発者はアプリが通信するサーバを運用していません。</p>
 <p><b>デバイスに保存されるもの：</b>追加したサーバ、信頼済みサーバのフィンガープリント、設定はアプリのデータベースに保存されます。パスワードと秘密鍵はキーチェーンに保存されます。コマンド履歴、サーバのメモ、セッションログ、Claude API キー（追加した場合）はデバイスに残り、キーはキーチェーンに保管されます。</p>
@@ -141,7 +141,7 @@ PAGES['privacy/'] = ('iTerminal プライバシーポリシー', 'iTerminal は�
 <p><b>ネットワーク接続：</b>アプリはあなたが入力したサーバにのみ、デバイスから直接接続します。Anthropic には、自分の Claude API キーで AI アシスタントを使う場合にのみ接続します。</p>
 <p><b>AI アシスタント（オプション、iTerminal Pro）：</b>Apple Intelligence の場合、リクエストはデバイス上で処理されます。自分の Claude API キーを追加した場合、ターミナルの出力や質問したタスクは、アシスタントを使うときにのみ、あなたの Anthropic アカウントでデバイスから Anthropic に直接送信されます。Anthropic はそのデータを自社の<a href="https://www.anthropic.com/legal/privacy">プライバシーポリシー</a>に従って取り扱います。開発者は何も受け取りません。</p>
 <p><b>App Store での購入：</b>サブスクリプションと購入は Apple が処理します。開発者は支払い情報や個人情報を受け取りません。</p>
-<p><b>このサイトでの購入（Mac 版）：</b>注文は Merchant of Record（販売者）である販売代理店 Paddle.com が、<a href="https://www.paddle.com/legal/privacy">Paddle のプライバシーポリシー</a>に従って処理します。支払い情報は Paddle が収集し、当方が目にすることはありません。Paddle は、ライセンスの提供とサポートに必要な情報（氏名、メールアドレス、国、購入内容、ライセンスキー）を当方と共有します。当方はこれをその目的とサポートへの回答にのみ使用します。アプリはライセンスキーを Paddle で確認し、それ以外のデータは送信しません。</p>
+<p><b>このサイトでの購入（Mac 版）：</b>注文は Merchant of Record（販売者）である販売代理店 Paddle.com が、<a href="https://www.paddle.com/legal/privacy">Paddle のプライバシーポリシー</a>に従って処理します。支払い情報は Paddle が収集し、当方が目にすることはありません。Paddle は、ライセンスの提供とサポートに必要な情報（氏名、メールアドレス、国、購入内容、ライセンスキー）を当方と共有します。当方はこれをその目的とサポートへの回答にのみ使用します。アプリはライセンスキーを Cloudflare 上の当方のライセンスサーバーに送信し、サーバーが Paddle で確認します。それ以外のデータは送信しません。</p>
 <p><b>Mac のローカルターミナル：</b>コマンドと出力は Mac に残り、アプリがどこかに送信することはありません。</p>
 <p><b>お子様について：</b>本アプリは、お子様を含め、誰からも意図的に情報を収集しません。</p>
 <p><b>データの削除：</b>アプリでホストと鍵を削除するか、アプリを削除するとデバイスからすべて消去されます。iCloud のデータは、アプリの同期設定または iCloud の設定から削除できます。</p>
@@ -158,5 +158,29 @@ PAGES['support/'] = ('iTerminal サポート', 'Mac、iPhone、iPad 用 iTermina
 <p><b>サーバが RSA 鍵を受け付けません。</b>新しい OpenSSH では古い ssh-rsa 署名が無効になっています。「鍵」で ed25519 鍵を作成し、サーバに追加してください。</p>
 <p><b>サブスクリプションを解約するには？</b>App Store：iPhone または iPad の 設定 → ユーザ名 → サブスクリプション、または Mac の App Store アプリから。サイト（Mac 版）：Paddle からの領収書メールのリンクを使うか、当方にご連絡ください。</p>
 <p><b>返金を受けるには？</b><a href="@B@refund/">返金ポリシー</a>をご覧ください。</p>
-<p><b>購入を復元するには？</b>設定で iTerminal Pro を開き、同じ Apple Account で「購入を復元」をタップしてください。</p>
+<p><b>購入を復元するには？</b>設定で iTerminal Pro を開き、同じ Apple Account で「購入を復元」をタップしてください。この Web サイト版（Mac）：設定 → iTerminal Pro にライセンスキーまたは注文番号を貼り付けてください。</p>
+''')
+
+# Pricing buttons (Paddle checkout) and the page after purchase.
+BUY = '購入'
+BUYNOTE = 'これらのボタンはこの Web サイトの Mac 版用です。iPhone、iPad、Mac App Store 版ではアプリ内で購入してください。'
+PLANS = ['月額', '年額', '買い切り']
+THANKS = {
+    'loading': 'ライセンスキーを取得しています…',
+    'pending': 'お支払いを確認中です。数秒後にもう一度試します…',
+    'key': 'ライセンスキー',
+    'copy': 'キーをコピー',
+    'copied': 'コピーしました',
+    'open': 'iTerminal で開く',
+    'plan': 'プラン',
+    'how': '「iTerminal で開く」をクリックするか、iTerminal → 設定 → iTerminal Pro にキーを貼り付けてください。キーと注文番号 {txn} は保管してください。どちらでも Pro を再び有効にできます。',
+    'sub': 'サブスクリプションは自動更新されます。Paddle からの領収書メールのリンクからいつでも解約でき、Pro は支払い済み期間の終わりまで使えます。',
+    'noorder': 'このリンクには注文番号がありません。お支払い済みの場合は、領収書メールを添えてご連絡ください。',
+    'error': '現在キーを取得できませんでした。お支払いは失われません。注文番号 {txn} を添えて iterminal@usov.kz までご連絡いただければ、キーをお送りします。',
+}
+
+PAGES['thanks/'] = ('iTerminal Pro をご購入いただきありがとうございます', 'iTerminal Pro のライセンスキー。', '''
+<h1>ありがとうございます！</h1>
+<p class="muted">iTerminal Pro のご購入</p>
+<div id="license" class="note"><noscript>ライセンスキーを表示するには JavaScript を有効にするか、iterminal@usov.kz までご連絡ください。</noscript></div>
 ''')

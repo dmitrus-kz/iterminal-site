@@ -73,18 +73,37 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p class="muted">Mac, iPhone ve iPad için SSH, SFTP ve yerel terminal</p>
 <p>iTerminal, geliştiriciler ve sistem yöneticileri için bir terminal uygulamasıdır. Sunucularınıza SSH ile bağlanın, dosyalarını SFTP ile yönetin ve Mac’te aynı pencerede sekmeler ve bölünmüş ekranla yerel bir kabukta da çalışın.</p>
 
-<h2>Özellikler</h2>
+<h2>Düzenleyicideki gibi yazın</h2>
+<p>Sıradan bir terminalde uzun bir komutun başındaki yazım hatasını düzeltmek için ok tuşuna defalarca basmanız gerekir. iTerminal’de komut satırı neredeyse bir metin alanı gibi çalışır.</p>
 <ul>
-<li><b>Sekmelerde SSH oturumları</b>, bölünmüş ekran, girdiyi aynı anda birden çok sunucuya gönderme.</li>
-<li><b>Mac’te yerel terminal</b>: kendi oturum açma kabuğunuz (zsh, bash, fish), SSH oturumlarınızın yanında bir sekmede.</li>
-<li><b>SFTP dosya yöneticisi</b>: iki panel, sürükle ve bırak ve sözdizimi vurgulamalı kod düzenleyici.</li>
-<li><b>SSH anahtarları</b> (ed25519, RSA, ECDSA) Anahtar Zinciri’nde, Face ID / Touch ID koruması, bilinen ana makine denetimi.</li>
+<li><b>Tıklayarak imleç.</b> Yazdığınız komutun içine tıklayın (iPhone ve iPad’de dokunun), imleç oraya gider. bash, zsh, fish, Python ve düzenlenebilir satırı olan diğer programlarda çalışır.</li>
+<li><b>Seçimi silme.</b> Komutun bir kısmını seçip Backspace’e basın: seçimin tamamı bir kerede silinir.</li>
+<li><b>Sesle yazma.</b> Bir komutu ya da herhangi bir metni söyleyin, gerekirse düzeltin, sonra ekleyin veya hemen çalıştırın. Dil izin veriyorsa konuşma aygıtta tanınır, vermiyorsa Apple’ın konuşma tanıma hizmetiyle. Mikrofon iPhone ve iPad’de tuş çubuğunda; Mac’te ⌥⌘V.</li>
+<li><b>Geçmişten öneriler.</b> Siz yazarken iTerminal, komutun devamını bu sunucunun geçmişinden önerir: öneriye dokunun veya ⌘→ tuşuna basın.</li>
+<li><b>iPhone ve iPad’de tuş çubuğu:</b> Esc, Tab, Ctrl, Alt, oklar, ^C ve diğer kısayollar, simgeler, snippet’ler, yapıştırma ve tam tuş ızgarası.</li>
+</ul>
+<p class="muted">Bunların hepsi ücretsiz sürümde var.</p>
+
+<h2>Terminalde yapay zekâ asistanı</h2>
+<ul>
+<li><b>Çıktıyı açıklar.</b> Anlaşılmaz bir hata ya da uzun bir günlük: bir dokunuşla asistan, oturumun son ekranlarına bakarak ne olduğunu açıklar.</li>
+<li><b>Komut önerir.</b> Görevi kendi sözlerinizle anlatın, örneğin “/var/log içindeki en büyük 10 dosyayı bul”, ve önerilen komutu terminale ekleyin. Enter’a basana kadar hiçbir şey çalışmaz.</li>
+<li><b>Apple Intelligence veya Claude.</b> Apple Intelligence olan aygıtlarda istekler aygıtın kendisinde işlenir. Aksi halde Claude kendi API anahtarınızla, doğrudan aygıtınızdan Anthropic’e çalışır.</li>
+<li><b>Sunucuda yapay zekâ ajanları.</b> Bir ana makine, oturum açılır açılmaz Claude Code veya Codex’i başlatabilir. tmux ile bağlantınız kopukken de ajan çalışmaya devam eder.</li>
+</ul>
+<p class="muted">Yapay zekâ asistanı iTerminal Pro’ya dahildir; ajan başlatmak ücretsizdir.</p>
+
+<h2>iTerminal’de ayrıca</h2>
+<ul>
 <li><b>Kopmayan oturumlar</b>: tmux entegrasyonu ve otomatik yeniden bağlanma.</li>
-<li><b>Bağlantı noktası yönlendirme, atlama sunucuları</b> (ProxyJump) ve <code>~/.ssh/config</code> içe aktarma.</li>
+<li><b>SFTP dosya yöneticisi</b>: iki panel, sürükle ve bırak (Finder’dan da), sözdizimi vurgulamalı kod düzenleyici ve görüntüler ile PDF’ler için hızlı önizleme.</li>
+<li><b>iPhone, iPad ve Mac için tek satın alma</b>; ana makineler, kod parçacıkları ve anahtarlar iCloud ile eşzamanlanır.</li>
+<li><b>Sekmelerde SSH oturumları</b>, bölünmüş ekran, girdiyi aynı anda birden çok sunucuya gönderme.</li>
 <li><b>Kod parçacıkları, komut geçmişi</b>, çıktıda arama, tetikleyiciler, oturum kayıtları ve anında yeniden oynatma.</li>
-<li><b>Yapay zekâ asistanı</b>: çıktıyı açıklar ve komut önerir; aygıttaki Apple Intelligence ile ya da kendi Claude API anahtarınızla.</li>
-<li>Ana makineler, kod parçacıkları ve anahtarlar için aygıtlarınız arasında <b>iCloud eşzamanlama</b>.</li>
-<li>Temalar, yazı tipleri (JetBrains Mono, Fira Code), sesle giriş, 14 dil.</li>
+<li><b>Bağlantı noktası yönlendirme, atlama sunucuları</b> (ProxyJump) ve <code>~/.ssh/config</code> içe aktarma.</li>
+<li><b>Mac’te yerel terminal</b>: kendi oturum açma kabuğunuz (zsh, bash, fish), SSH oturumlarınızın yanında bir sekmede.</li>
+<li><b>SSH anahtarları</b> (ed25519, RSA, ECDSA) Anahtar Zinciri’nde, Face ID / Touch ID koruması, bilinen ana makine denetimi.</li>
+<li>Temalar, yazı tipleri (JetBrains Mono, Fira Code), 14 dil.</li>
 </ul>
 
 <h2>iTerminal’i edinin</h2>

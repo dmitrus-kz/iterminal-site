@@ -11,18 +11,37 @@ PAGES[''] = ('iTerminal — 適用於 Mac、iPhone 和 iPad 的 SSH、SFTP 與�
 <p class="muted">適用於 Mac、iPhone 和 iPad 的 SSH、SFTP 與本機終端機</p>
 <p>iTerminal 是為開發者和系統管理員打造的終端機 App。透過 SSH 連線到伺服器、透過 SFTP 管理檔案；在 Mac 上，還能在同一個視窗中使用本機 Shell，支援分頁和分割畫面。</p>
 
-<h2>功能</h2>
+<h2>像編輯器一樣輸入</h2>
+<p>在一般終端機裡，要修正長指令開頭的錯字，只能一再按方向鍵。在 iTerminal 中，命令列用起來幾乎就像一個文字欄位。</p>
 <ul>
-<li><b>分頁中的 SSH 工作階段</b>、分割畫面、同時對多台伺服器輸入。</li>
-<li><b>Mac 上的本機終端機</b>：在 SSH 工作階段旁的分頁中使用你自己的登入 Shell（zsh、bash、fish）。</li>
-<li><b>SFTP 檔案管理器</b>：雙欄、拖放，以及具語法標示的程式碼編輯器。</li>
-<li><b>SSH 密鑰</b>（ed25519、RSA、ECDSA）儲存在鑰匙圈，支援 Face ID / Touch ID 保護與已知主機檢查。</li>
+<li><b>點按移動游標。</b>在正在輸入的指令中按一下（在 iPhone 和 iPad 上點一下），游標就會跳到那裡。適用於 bash、zsh、fish、Python 及其他可編輯行的程式。</li>
+<li><b>刪除所選內容。</b>選取指令的一部分並按退格鍵，所選內容會一次刪除。</li>
+<li><b>語音輸入。</b>說出指令或任何文字，需要時修改，然後插入或直接執行。語言支援時在裝置上辨識語音，否則使用 Apple 的語音辨識。麥克風位於 iPhone 和 iPad 的按鍵列；在 Mac 上按 ⌥⌘V。</li>
+<li><b>歷史建議。</b>輸入時，iTerminal 會根據此伺服器的歷史記錄建議指令的其餘部分：點一下建議或按 ⌘→。</li>
+<li><b>iPhone 和 iPad 上的按鍵列：</b>Esc、Tab、Ctrl、Alt、方向鍵、^C 等快速鍵、符號、程式碼片段、貼上，以及完整的按鍵格。</li>
+</ul>
+<p class="muted">以上功能免費版皆可使用。</p>
+
+<h2>終端機裡的 AI 助理</h2>
+<ul>
+<li><b>解釋輸出。</b>看不懂的錯誤或很長的記錄，點一下，助理就會根據工作階段最近的畫面說明發生了什麼事。</li>
+<li><b>建議指令。</b>用自己的話描述工作，例如「找出 /var/log 中最大的 10 個檔案」，然後把建議的指令插入終端機。在你按下 Return 鍵之前不會執行任何內容。</li>
+<li><b>Apple Intelligence 或 Claude。</b>在支援 Apple Intelligence 的裝置上，請求會在裝置上處理。否則使用你自己的 API 密鑰呼叫 Claude，直接從你的裝置傳送到 Anthropic。</li>
+<li><b>伺服器上的 AI 代理程式。</b>主機可在登入後立即啟動 Claude Code 或 Codex。搭配 tmux，即使你中斷連線，代理程式也會繼續工作。</li>
+</ul>
+<p class="muted">AI 助理屬於 iTerminal Pro；啟動代理程式免費。</p>
+
+<h2>iTerminal 的更多功能</h2>
+<ul>
 <li><b>不中斷的工作階段</b>：tmux 整合與自動重新連線。</li>
-<li><b>連接埠轉送、跳板主機</b>（ProxyJump）以及匯入 <code>~/.ssh/config</code>。</li>
+<li><b>SFTP 檔案管理器</b>：雙欄、拖放（也可從 Finder 拖入）、具語法標示的程式碼編輯器，以及圖片和 PDF 快速預覽。</li>
+<li><b>一次購買，iPhone、iPad 和 Mac 通用</b>，主機、程式碼片段和密鑰透過 iCloud 同步。</li>
+<li><b>分頁中的 SSH 工作階段</b>、分割畫面、同時對多台伺服器輸入。</li>
 <li><b>程式碼片段、指令記錄</b>、輸出搜尋、觸發器、工作階段記錄與即時重播。</li>
-<li><b>AI 助理</b>：解釋輸出並建議指令，可使用裝置上的 Apple Intelligence 或你自己的 Claude API 密鑰。</li>
-<li>在你的裝置之間透過 <b>iCloud 同步</b>主機、程式碼片段和密鑰。</li>
-<li>主題、字體（JetBrains Mono、Fira Code）、語音輸入、14 種語言。</li>
+<li><b>連接埠轉送、跳板主機</b>（ProxyJump）以及匯入 <code>~/.ssh/config</code>。</li>
+<li><b>Mac 上的本機終端機</b>：在 SSH 工作階段旁的分頁中使用你自己的登入 Shell（zsh、bash、fish）。</li>
+<li><b>SSH 密鑰</b>（ed25519、RSA、ECDSA）儲存在鑰匙圈，支援 Face ID / Touch ID 保護與已知主機檢查。</li>
+<li>主題、字體（JetBrains Mono、Fira Code）、14 種語言。</li>
 </ul>
 
 <h2>取得 iTerminal</h2>

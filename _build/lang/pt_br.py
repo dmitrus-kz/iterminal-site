@@ -11,18 +11,37 @@ PAGES[''] = ('iTerminal: SSH, SFTP e um terminal local para Mac, iPhone e iPad',
 <p class="muted">SSH, SFTP e um terminal local para Mac, iPhone e iPad</p>
 <p>O iTerminal é um app de terminal para desenvolvedores e administradores de sistemas. Conecte-se aos seus servidores por SSH, gerencie os arquivos deles por SFTP e, no Mac, trabalhe também em um shell local na mesma janela, com abas e tela dividida.</p>
 
-<h2>Recursos</h2>
+<h2>Digite como num editor</h2>
+<p>Num terminal comum, corrigir um erro no começo de um comando longo exige apertar a seta várias e várias vezes. No iTerminal a linha de comando funciona quase como um campo de texto.</p>
 <ul>
-<li><b>Sessões SSH em abas</b>, tela dividida e envio da digitação para vários servidores ao mesmo tempo.</li>
-<li><b>Terminal local no Mac</b>: seu próprio shell de login (zsh, bash, fish) em uma aba, ao lado das sessões SSH.</li>
-<li><b>Gerenciador de arquivos SFTP</b> com dois painéis, arrastar e soltar e editor de código com realce de sintaxe.</li>
-<li><b>Chaves SSH</b> (ed25519, RSA, ECDSA) guardadas nas Chaves, proteção com Face ID / Touch ID e verificação de hosts conhecidos.</li>
+<li><b>Cursor com um clique.</b> Clique no comando que você está digitando (no iPhone e iPad, toque nele) e o cursor vai para lá. Funciona no bash, zsh, fish, Python e outros programas com linha editável.</li>
+<li><b>Apagar a seleção.</b> Selecione parte do comando e aperte Backspace: toda a seleção é apagada de uma vez.</li>
+<li><b>Ditado por voz.</b> Dite um comando ou qualquer texto, corrija se precisar e depois insira ou execute na hora. A fala é reconhecida no dispositivo quando o idioma permite; caso contrário, pelo reconhecimento de fala da Apple. O microfone fica na barra de teclas do iPhone e iPad; no Mac, ⌥⌘V.</li>
+<li><b>Sugestões do histórico.</b> Enquanto você digita, o iTerminal sugere o resto do comando a partir do histórico deste servidor: toque na sugestão ou aperte ⌘→.</li>
+<li><b>Barra de teclas no iPhone e iPad:</b> Esc, Tab, Ctrl, Alt, setas, ^C e outros atalhos, símbolos, snippets, colar e uma grade completa de teclas.</li>
+</ul>
+<p class="muted">Tudo isso está na versão gratuita.</p>
+
+<h2>Assistente de IA no terminal</h2>
+<ul>
+<li><b>Explica a saída.</b> Um erro enigmático ou um log longo: um toque e o assistente explica o que aconteceu com base nas últimas telas da sessão.</li>
+<li><b>Sugere um comando.</b> Descreva a tarefa com suas palavras, por exemplo “encontre os 10 maiores arquivos em /var/log”, e insira o comando sugerido no terminal. Nada é executado até você apertar Enter.</li>
+<li><b>Apple Intelligence ou Claude.</b> Em dispositivos com Apple Intelligence, os pedidos são processados no próprio dispositivo. Caso contrário, o Claude funciona com a sua chave de API, direto do seu dispositivo para a Anthropic.</li>
+<li><b>Agentes de IA no servidor.</b> Um host pode iniciar o Claude Code ou o Codex logo após o login. Com tmux, o agente continua trabalhando enquanto você está desconectado.</li>
+</ul>
+<p class="muted">O assistente de IA faz parte do iTerminal Pro; iniciar agentes é grátis.</p>
+
+<h2>E mais no iTerminal</h2>
+<ul>
 <li><b>Sessões que não caem</b>: integração com tmux e reconexão automática.</li>
-<li><b>Encaminhamento de portas, jump hosts</b> (ProxyJump) e importação do <code>~/.ssh/config</code>.</li>
+<li><b>Gerenciador de arquivos SFTP</b> com dois painéis, arrastar e soltar (inclusive do Finder), editor de código com realce de sintaxe e visualização rápida de imagens e PDFs.</li>
+<li><b>Uma só compra para iPhone, iPad e Mac</b>; hosts, snippets e chaves sincronizados pelo iCloud.</li>
+<li><b>Sessões SSH em abas</b>, tela dividida e envio da digitação para vários servidores ao mesmo tempo.</li>
 <li><b>Snippets, histórico de comandos</b>, busca na saída, gatilhos, registros de sessão e repetição instantânea.</li>
-<li><b>Assistente de IA</b>: explica a saída e sugere comandos, com o Apple Intelligence no dispositivo ou com a sua própria chave da API do Claude.</li>
-<li><b>Sincronização com o iCloud</b> de hosts, snippets e chaves entre seus dispositivos.</li>
-<li>Temas, fontes (JetBrains Mono, Fira Code), entrada por voz, 14 idiomas.</li>
+<li><b>Encaminhamento de portas, jump hosts</b> (ProxyJump) e importação do <code>~/.ssh/config</code>.</li>
+<li><b>Terminal local no Mac</b>: seu próprio shell de login (zsh, bash, fish) em uma aba, ao lado das sessões SSH.</li>
+<li><b>Chaves SSH</b> (ed25519, RSA, ECDSA) guardadas nas Chaves, proteção com Face ID / Touch ID e verificação de hosts conhecidos.</li>
+<li>Temas, fontes (JetBrains Mono, Fira Code), 14 idiomas.</li>
 </ul>
 
 <h2>Baixe o iTerminal</h2>

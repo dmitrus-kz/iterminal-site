@@ -1,0 +1,1 @@
+- **Otomatik güncellemeler.** iTerminal artık yaklaşık günde bir kez yeni sürümleri denetler ve yükler. Elle: iTerminal → Güncellemeleri Denetle…; ayarlar: Ayarlar → Hakkında.

@@ -1,0 +1,37 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>iTerminal</title>
+        <item>
+            <title>1.0.1</title>
+            <pubDate>Thu, 03 Dec 2026 21:57:15 +0500</pubDate>
+            <link>https://iterminal.usov.kz/</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://iterminal.usov.kz/download/iTerminal-1.0.1.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="de">https://iterminal.usov.kz/download/iTerminal-1.0.1.de.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://iterminal.usov.kz/download/iTerminal-1.0.1.es.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://iterminal.usov.kz/download/iTerminal-1.0.1.fr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="it">https://iterminal.usov.kz/download/iTerminal-1.0.1.it.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://iterminal.usov.kz/download/iTerminal-1.0.1.ja.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="kk">https://iterminal.usov.kz/download/iTerminal-1.0.1.kk.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://iterminal.usov.kz/download/iTerminal-1.0.1.ko.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt">https://iterminal.usov.kz/download/iTerminal-1.0.1.pt.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://iterminal.usov.kz/download/iTerminal-1.0.1.ru.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="tr">https://iterminal.usov.kz/download/iTerminal-1.0.1.tr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="uk">https://iterminal.usov.kz/download/iTerminal-1.0.1.uk.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh">https://iterminal.usov.kz/download/iTerminal-1.0.1.zh.md</sparkle:releaseNotesLink>
+            <enclosure url="https://iterminal.usov.kz/download/iTerminal-1.0.1.dmg" length="14431573" type="application/octet-stream" sparkle:edSignature="UKQM7m4sOw8xNhe8Z/pLH27KL3ghmuvtCAMSYnxbT7uxaAPf51CzSuFoV3/2iLIbEo2XunZdff6gLjrezXUrBg=="/>
+        </item>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 03 Dec 2026 21:48:18 +0500</pubDate>
+            <link>https://iterminal.usov.kz/</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://iterminal.usov.kz/download/iTerminal-1.0.0.dmg" length="13399424" type="application/octet-stream"/>
+        </item>
+    </channel>
+</rss>

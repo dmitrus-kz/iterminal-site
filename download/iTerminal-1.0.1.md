@@ -1,0 +1,1 @@
+- **Automatic updates.** iTerminal now checks for new versions about once a day and installs them for you. Check by hand in iTerminal → Check for Updates…, change it in Settings → About.

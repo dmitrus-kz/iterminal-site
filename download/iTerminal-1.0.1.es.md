@@ -1,0 +1,1 @@
+- **Actualizaciones automáticas.** iTerminal ahora busca nuevas versiones aproximadamente una vez al día y las instala. A mano: iTerminal → Buscar actualizaciones…; ajustes: Ajustes → Acerca de.

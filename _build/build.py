@@ -157,10 +157,12 @@ GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="
 def render(code, L, langs, path):
     title, desc, body = L.PAGES[path]
     b = base(code)
-    nav = ''.join(f'<a href="{b}{p}"{" class=\"here\"" if p == path else ""}>{n}</a>' for p, n in zip(NAV_PAGES, L.NAV))
+    # No backslashes or nested quotes inside f-string braces: macOS ships Python 3.9.
+    here, current = ' class="here"', ' aria-current="true"'
+    nav = ''.join(f'<a href="{b}{p}"{here if p == path else ""}>{n}</a>' for p, n in zip(NAV_PAGES, L.NAV))
     menu = ''.join(
         f'<li><a href="{base(c)}{path}" hreflang="{langs[c].HTML_LANG}" lang="{langs[c].HTML_LANG}" data-lang="{c}"'
-        f'{" aria-current=\"true\"" if c == code else ""}>{langs[c].NAME}</a></li>' for c in CODES)
+        f'{current if c == code else ""}>{langs[c].NAME}</a></li>' for c in CODES)
     alts = ''.join(f'<link rel="alternate" hreflang="{langs[c].HTML_LANG}" href="{ORIGIN}{base(c)}{path}">\n' for c in CODES)
     alts += f'<link rel="alternate" hreflang="x-default" href="{ORIGIN}{SITE}{path}">\n'
     body = body.strip('\n')

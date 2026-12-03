@@ -25,11 +25,15 @@ LEGAL = {'terms/', 'refund/', 'privacy/'}
 # Website sales of Pro for the Mac version (repository iTerminal, license-server/README.md).
 # Without a token the pricing page has no Buy buttons. The token is Paddle's public
 # client-side token (Developer tools → Authentication), not the API key.
-# Empty until the live Paddle account is verified, so the public site never opens a sandbox
-# checkout. A local test build: PADDLE_TOKEN=test_bc72396f485e495873759f4d845 python3 _build/build.py
-PADDLE_ENV = 'sandbox'
-PADDLE_TOKEN = os.environ.get('PADDLE_TOKEN', '')
-PRICES = {'monthly': 'pri_01m8thjjmgr7jgn4k0gn8k2rrh', 'yearly': 'pri_01m8thkksybvhzkqzw842752m9', 'lifetime': 'pri_01m8thm43tm3ma0x66ddgewzfz'}
+# Live account (verified and iterminal.usov.kz approved on 03.12.2026). A local sandbox test build:
+# PADDLE_ENV=sandbox PADDLE_TOKEN=test_bc72396f485e495873759f4d845 python3 _build/build.py
+# (the license server must run with PADDLE_ENV = "sandbox" too).
+LIVE_TOKEN = ''  # live_… client-side token from the live account, filled in before merge
+PADDLE_ENV = os.environ.get('PADDLE_ENV', 'production')
+PADDLE_TOKEN = os.environ.get('PADDLE_TOKEN', LIVE_TOKEN if PADDLE_ENV == 'production' else '')
+SANDBOX_PRICES = {'monthly': 'pri_01m8thjjmgr7jgn4k0gn8k2rrh', 'yearly': 'pri_01m8thkksybvhzkqzw842752m9', 'lifetime': 'pri_01m8thm43tm3ma0x66ddgewzfz'}
+LIVE_PRICES = {'monthly': 'pri_01m8vstqzc6282kj19ezwwxtqr', 'yearly': 'pri_01m8vsvwkn45h6ez3rqrdessvd', 'lifetime': 'pri_01m8vsx9jfnmcz9dqpenawm0s2'}
+PRICES = LIVE_PRICES if PADDLE_ENV == 'production' else SANDBOX_PRICES
 # The license server (Cloudflare Worker), without a trailing slash.
 LICENSE_URL = 'https://iterminal-license.iterminal-license.workers.dev'
 
@@ -99,8 +103,7 @@ CHECKOUT = '''<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 (function(){
 var prices=%s,thanks=%s;
 if(!window.Paddle)return;
-if(%s)Paddle.Environment.set('sandbox');
-Paddle.Initialize({token:%s,eventCallback:function(e){
+%sPaddle.Initialize({token:%s,eventCallback:function(e){
  if(e.name==='checkout.completed'&&e.data&&e.data.transaction_id)location.href=thanks+'?txn='+encodeURIComponent(e.data.transaction_id);}});
 document.querySelectorAll('button[data-plan]').forEach(function(b){b.addEventListener('click',function(){
  Paddle.Checkout.open({items:[{priceId:prices[b.dataset.plan],quantity:1}],settings:{displayMode:'overlay'}});});});
@@ -171,7 +174,7 @@ def render(code, L, langs, path):
         body = '<div class="card">'.join(cards)
         end = body.index('</div>\n</div>', body.rindex('<div class="card">')) + len('</div>\n</div>')
         body = body[:end] + f'\n<p class="muted">{L.BUYNOTE}</p>' + body[end:]
-        body += '\n' + CHECKOUT % (js(PRICES), js(f'{b}thanks/'), js(PADDLE_ENV == 'sandbox').lower(), js(PADDLE_TOKEN))
+        body += '\n' + CHECKOUT % (js(PRICES), js(f'{b}thanks/'), "Paddle.Environment.set('sandbox');\n" if PADDLE_ENV == 'sandbox' else '', js(PADDLE_TOKEN))
     if path == 'thanks/':
         head = '<meta name="robots" content="noindex">\n'
         body += '\n' + THANKS % (js(L.THANKS), js(dict(zip(('monthly', 'yearly', 'lifetime'), L.PLANS))), js(LICENSE_URL))

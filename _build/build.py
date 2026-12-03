@@ -175,7 +175,8 @@ def render(code, L, langs, path):
         cards = body.split('<div class="card">')
         assert len(cards) == 4, code
         i = cards[3].index('<p class="muted">'); j = cards[3].index('</p></div>', i)
-        cards[3] = (cards[3][:i] + f'<a class="buy" href="{SITE}download/{DOWNLOAD["file"]}" download>{L.DOWNLOAD}</a>'
+        # Through the license server: it counts the download (date and file name only) and redirects to download/.
+        cards[3] = (cards[3][:i] + f'<a class="buy" href="{LICENSE_URL}/download/{DOWNLOAD["file"]}">{L.DOWNLOAD}</a>'
                     f'<p class="muted">{L.DOWNLOAD_NOTE.format(v=DOWNLOAD["version"])}</p></div>' + cards[3][j + len('</p></div>'):])
         body = '<div class="card">'.join(cards)
     if path == 'pricing/' and PADDLE_TOKEN:

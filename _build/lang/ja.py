@@ -162,6 +162,9 @@ PAGES['support/'] = ('iTerminal サポート', 'Mac、iPhone、iPad 用 iTermina
 ''')
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
+# Home page, the card of the Mac version from this website: the download button and the line under it.
+DOWNLOAD = 'Mac 版をダウンロード'
+DOWNLOAD_NOTE = 'バージョン {v} · macOS 15 以降 · Apple シリコン / Intel'
 BUY = '購入'
 BUYNOTE = 'これらのボタンはこの Web サイトの Mac 版用です。iPhone、iPad、Mac App Store 版ではアプリ内で購入してください。ここで購入した Pro は、同じ iCloud アカウントでサインインしているデバイスであれば、それらのバージョンでも使えます。'
 PLANS = ['月額', '年額', '買い切り']

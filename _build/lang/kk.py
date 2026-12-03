@@ -162,6 +162,9 @@ PAGES['support/'] = ('iTerminal қолдауы', 'Mac, iPhone және iPad үш
 ''')
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
+# Home page, the card of the Mac version from this website: the download button and the line under it.
+DOWNLOAD = 'Mac үшін жүктеп алу'
+DOWNLOAD_NOTE = '{v} нұсқасы · macOS 15 немесе одан жаңа · Apple Silicon және Intel'
 BUY = 'Сатып алу'
 BUYNOTE = 'Бұл түймелер осы сайттағы Mac нұсқасына арналған. iPhone, iPad және Mac App Store-да қолданба ішінде сатып алыңыз. Осында сатып алынған Pro сол iCloud аккаунтына кірген құрылғыларда ол нұсқаларда да жұмыс істейді.'
 PLANS = ['Ай сайын', 'Жыл сайын', 'Мерзімсіз']

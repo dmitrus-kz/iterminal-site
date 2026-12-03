@@ -163,6 +163,9 @@ PAGES['support/'] = ('iTerminal Support', 'Help and contact for iTerminal on Mac
 ''')
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
+# Home page, the card of the Mac version from this website: the download button and the line under it.
+DOWNLOAD = 'Download for Mac'
+DOWNLOAD_NOTE = 'Version {v} · macOS 15 or later · Apple silicon and Intel'
 BUY = 'Buy'
 BUYNOTE = 'These buttons are for the Mac version from this website. On iPhone, iPad and the Mac App Store, buy inside the app. Pro bought here also works in those versions, on devices signed in to the same iCloud account.'
 PLANS = ['Monthly', 'Yearly', 'Lifetime']

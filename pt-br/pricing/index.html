@@ -75,10 +75,11 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div class="cards">
 <div class="card"><h3>Grátis</h3><div class="price">$0</div><p class="muted">para sempre</p>
 <ul><li>Até 2 sessões ao mesmo tempo</li><li>SSH, SFTP, chaves, hosts conhecidos</li><li>Terminal local no Mac</li><li>Até 5 snippets, temas integrados</li></ul></div>
-<div class="card"><h3>Pro mensal</h3><div class="price">$2.99</div><p class="muted">por mês, renovação automática</p></div>
-<div class="card"><h3>Pro anual</h3><div class="price">$19.99</div><p class="muted">por ano, renovação automática</p></div>
-<div class="card"><h3>Pro vitalício</h3><div class="price">$39.99</div><p class="muted">compra única, sem assinatura</p></div>
+<div class="card"><h3>Pro mensal</h3><div class="price">$2.99</div><p class="muted">por mês, renovação automática</p><button class="buy" type="button" data-plan="monthly">Comprar</button></div>
+<div class="card"><h3>Pro anual</h3><div class="price">$19.99</div><p class="muted">por ano, renovação automática</p><button class="buy" type="button" data-plan="yearly">Comprar</button></div>
+<div class="card"><h3>Pro vitalício</h3><div class="price">$39.99</div><p class="muted">compra única, sem assinatura</p><button class="buy" type="button" data-plan="lifetime">Comprar</button></div>
 </div>
+<p class="muted">Estes botões são para a versão para Mac deste site. No iPhone, iPad e na Mac App Store, compre dentro do app. O Pro comprado aqui também funciona nessas versões, em dispositivos conectados à mesma conta do iCloud.</p>
 <p class="muted">Preços em dólares americanos. Preços locais e impostos (IVA, imposto sobre vendas) aparecem no pagamento e podem variar conforme o país.</p>
 
 <h2>O que o Pro inclui</h2>
@@ -103,6 +104,17 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>App Store (iPhone, iPad, Mac App Store):</b> compre dentro do app. A Apple cuida do pagamento, das renovações e do cancelamento; uma compra vale em todos os seus dispositivos Apple com a mesma Apple Account.</p>
 <p><b>Versão para Mac deste site:</b> compre neste site e receba uma chave de licença para digitar no app. Nosso processo de pedidos é conduzido pelo nosso revendedor on-line Paddle.com. A Paddle.com é a Merchant of Record de todos os pedidos do nosso site. A Paddle atende todas as dúvidas dos clientes e cuida das devoluções. Você pode cancelar a assinatura a qualquer momento pelo link no e-mail do recibo; o Pro continua ativo até o fim do período pago.</p>
 <p>Veja os <a href="/pt-br/terms/">Termos</a> e a <a href="/pt-br/refund/">Política de reembolso</a>. Dúvidas: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+(function(){
+var prices={"monthly": "pri_01m8vstqzc6282kj19ezwwxtqr", "yearly": "pri_01m8vsvwkn45h6ez3rqrdessvd", "lifetime": "pri_01m8vsx9jfnmcz9dqpenawm0s2"},thanks="/pt-br/thanks/";
+if(!window.Paddle)return;
+Paddle.Initialize({token:"live_1246c5424af6bb7b7949b9c4ed5",eventCallback:function(e){
+ if(e.name==='checkout.completed'&&e.data&&e.data.transaction_id)location.href=thanks+'?txn='+encodeURIComponent(e.data.transaction_id);}});
+document.querySelectorAll('button[data-plan]').forEach(function(b){b.addEventListener('click',function(){
+ Paddle.Checkout.open({items:[{priceId:prices[b.dataset.plan],quantity:1}],settings:{displayMode:'overlay'}});});});
+})();
+</script>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/pt-br/terms/">Termos</a> · <a href="/pt-br/refund/">Política de reembolso</a> · <a href="/pt-br/privacy/">Política de privacidade</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

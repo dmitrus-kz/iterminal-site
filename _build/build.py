@@ -28,7 +28,7 @@ LEGAL = {'terms/', 'refund/', 'privacy/'}
 # Live account (verified and iterminal.usov.kz approved on 03.12.2026). A local sandbox test build:
 # PADDLE_ENV=sandbox PADDLE_TOKEN=test_bc72396f485e495873759f4d845 python3 _build/build.py
 # (the license server must run with PADDLE_ENV = "sandbox" too).
-LIVE_TOKEN = ''  # live_… client-side token from the live account, filled in before merge
+LIVE_TOKEN = 'live_1246c5424af6bb7b7949b9c4ed5'  # client-side token "iterminal.usov.kz pricing page" (live account)
 PADDLE_ENV = os.environ.get('PADDLE_ENV', 'production')
 PADDLE_TOKEN = os.environ.get('PADDLE_TOKEN', LIVE_TOKEN if PADDLE_ENV == 'production' else '')
 SANDBOX_PRICES = {'monthly': 'pri_01m8thjjmgr7jgn4k0gn8k2rrh', 'yearly': 'pri_01m8thkksybvhzkqzw842752m9', 'lifetime': 'pri_01m8thm43tm3ma0x66ddgewzfz'}

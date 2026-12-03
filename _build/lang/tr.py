@@ -162,6 +162,9 @@ PAGES['support/'] = ('iTerminal Destek', 'Mac, iPhone ve iPad’de iTerminal iç
 ''')
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
+# Home page, the card of the Mac version from this website: the download button and the line under it.
+DOWNLOAD = 'Mac için indir'
+DOWNLOAD_NOTE = 'Sürüm {v} · macOS 15 veya sonrası · Apple Silicon ve Intel'
 BUY = 'Satın al'
 BUYNOTE = 'Bu düğmeler bu web sitesindeki Mac sürümü içindir. iPhone, iPad ve Mac App Store’da uygulama içinden satın alın. Buradan satın alınan Pro, aynı iCloud hesabıyla giriş yapılmış aygıtlarda o sürümlerde de çalışır.'
 PLANS = ['Aylık', 'Yıllık', 'Ömür boyu']

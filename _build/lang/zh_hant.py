@@ -162,6 +162,9 @@ PAGES['support/'] = ('iTerminal 支援', '適用於 Mac、iPhone 和 iPad 的 iT
 ''')
 
 # Pricing buttons (Paddle checkout) and the page after purchase.
+# Home page, the card of the Mac version from this website: the download button and the line under it.
+DOWNLOAD = '下載 Mac 版'
+DOWNLOAD_NOTE = '版本 {v} · macOS 15 或以上版本 · Apple 晶片與 Intel'
 BUY = '購買'
 BUYNOTE = '這些按鈕適用於本網站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，請在 App 內購買。在此購買的 Pro 也適用於這些版本，只要裝置登入的是同一個 iCloud 帳號。'
 PLANS = ['按月', '按年', '終身']

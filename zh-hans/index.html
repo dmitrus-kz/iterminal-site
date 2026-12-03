@@ -73,18 +73,37 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p class="muted">适用于 Mac、iPhone 和 iPad 的 SSH、SFTP 与本地终端</p>
 <p>iTerminal 是为开发者和系统管理员打造的终端应用。通过 SSH 连接服务器，通过 SFTP 管理文件；在 Mac 上，还可以在同一窗口中使用本地 Shell，支持标签页和分屏。</p>
 
-<h2>功能</h2>
+<h2>像编辑器一样输入</h2>
+<p>在普通终端里，要改正长命令开头的错字，只能一遍遍按方向键。在 iTerminal 中，命令行用起来几乎就像一个文本框。</p>
 <ul>
-<li><b>标签页中的 SSH 会话</b>、分屏、同时向多台服务器输入。</li>
-<li><b>Mac 上的本地终端</b>：在 SSH 会话旁的标签页中使用你自己的登录 Shell（zsh、bash、fish）。</li>
-<li><b>SFTP 文件管理器</b>：双栏、拖放，以及带语法高亮的代码编辑器。</li>
-<li><b>SSH 密钥</b>（ed25519、RSA、ECDSA）存储在钥匙串中，支持面容 ID / 触控 ID 保护和已知主机校验。</li>
+<li><b>点击移动光标。</b>在正在输入的命令中点击（在 iPhone 和 iPad 上轻点），光标就会跳到那里。适用于 bash、zsh、fish、Python 及其他可编辑行的程序。</li>
+<li><b>删除所选内容。</b>选中命令的一部分并按退格键，所选内容会一次删除。</li>
+<li><b>语音输入。</b>说出命令或任意文字，需要时修改，然后插入或直接运行。语言支持时在设备上识别语音，否则使用 Apple 的语音识别。麦克风位于 iPhone 和 iPad 的按键栏；在 Mac 上按 ⌥⌘V。</li>
+<li><b>历史建议。</b>输入时，iTerminal 会根据此服务器的历史记录建议命令的剩余部分：轻点建议或按 ⌘→。</li>
+<li><b>iPhone 和 iPad 上的按键栏：</b>Esc、Tab、Ctrl、Alt、方向键、^C 等快捷键、符号、代码片段、粘贴，以及完整的按键网格。</li>
+</ul>
+<p class="muted">以上功能免费版均可使用。</p>
+
+<h2>终端里的 AI 助手</h2>
+<ul>
+<li><b>解释输出。</b>看不懂的错误或很长的日志，轻点一下，助手就会根据会话最近的屏幕内容解释发生了什么。</li>
+<li><b>建议命令。</b>用自己的话描述任务，例如“找出 /var/log 中最大的 10 个文件”，然后把建议的命令插入终端。在你按下回车键之前不会运行任何内容。</li>
+<li><b>Apple 智能或 Claude。</b>在支持 Apple 智能的设备上，请求在设备上处理。否则使用你自己的 API 密钥调用 Claude，直接从你的设备发送到 Anthropic。</li>
+<li><b>服务器上的 AI 代理。</b>主机可以在登录后立即启动 Claude Code 或 Codex。配合 tmux，即使你断开连接，代理也会继续工作。</li>
+</ul>
+<p class="muted">AI 助手属于 iTerminal Pro；启动代理免费。</p>
+
+<h2>iTerminal 的更多功能</h2>
+<ul>
 <li><b>不中断的会话</b>：tmux 集成和自动重新连接。</li>
-<li><b>端口转发、跳板主机</b>（ProxyJump）以及导入 <code>~/.ssh/config</code>。</li>
+<li><b>SFTP 文件管理器</b>：双栏、拖放（也可从访达拖入）、带语法高亮的代码编辑器，以及图片和 PDF 快速预览。</li>
+<li><b>一次购买，iPhone、iPad 和 Mac 通用</b>，主机、代码片段和密钥通过 iCloud 同步。</li>
+<li><b>标签页中的 SSH 会话</b>、分屏、同时向多台服务器输入。</li>
 <li><b>代码片段、命令历史</b>、输出搜索、触发器、会话日志和即时回放。</li>
-<li><b>AI 助手</b>：解释输出并建议命令，可使用设备上的 Apple 智能或你自己的 Claude API 密钥。</li>
-<li>在你的设备之间通过 <b>iCloud 同步</b>主机、代码片段和密钥。</li>
-<li>主题、字体（JetBrains Mono、Fira Code）、语音输入、14 种语言。</li>
+<li><b>端口转发、跳板主机</b>（ProxyJump）以及导入 <code>~/.ssh/config</code>。</li>
+<li><b>Mac 上的本地终端</b>：在 SSH 会话旁的标签页中使用你自己的登录 Shell（zsh、bash、fish）。</li>
+<li><b>SSH 密钥</b>（ed25519、RSA、ECDSA）存储在钥匙串中，支持面容 ID / 触控 ID 保护和已知主机校验。</li>
+<li>主题、字体（JetBrains Mono、Fira Code）、14 种语言。</li>
 </ul>
 
 <h2>获取 iTerminal</h2>

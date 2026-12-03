@@ -11,18 +11,37 @@ PAGES[''] = ('iTerminal — Mac, iPhone, iPad용 SSH, SFTP 및 로컬 터미널'
 <p class="muted">Mac, iPhone, iPad용 SSH, SFTP 및 로컬 터미널</p>
 <p>iTerminal은 개발자와 시스템 관리자를 위한 터미널 앱입니다. SSH로 서버에 접속하고, SFTP로 파일을 관리하고, Mac에서는 같은 윈도우에서 로컬 셸도 사용할 수 있습니다. 탭과 화면 분할을 지원합니다.</p>
 
-<h2>기능</h2>
+<h2>편집기처럼 입력</h2>
+<p>일반 터미널에서는 긴 명령어 앞부분의 오타를 고치려면 화살표 키를 여러 번 눌러야 합니다. iTerminal의 명령줄은 거의 텍스트 필드처럼 동작합니다.</p>
 <ul>
-<li><b>탭으로 여는 SSH 세션</b>, 화면 분할, 여러 서버에 동시 입력.</li>
-<li><b>Mac의 로컬 터미널</b>: 내 로그인 셸(zsh, bash, fish)을 SSH 세션 옆 탭에서.</li>
-<li><b>SFTP 파일 관리자</b>: 두 개의 패널, 드래그 앤 드롭, 구문 강조 코드 편집기.</li>
-<li><b>SSH 키</b>(ed25519, RSA, ECDSA)를 키체인에 보관, Face ID / Touch ID 보호, 알려진 호스트 확인.</li>
+<li><b>클릭으로 커서 이동.</b> 입력 중인 명령어를 클릭하면(iPhone과 iPad에서는 탭) 커서가 그 위치로 이동합니다. bash, zsh, fish, Python 등 줄 편집이 되는 프로그램에서 작동합니다.</li>
+<li><b>선택 영역 삭제.</b> 명령어의 일부를 선택하고 Backspace를 누르면 선택한 부분이 한 번에 지워집니다.</li>
+<li><b>음성으로 입력.</b> 명령어나 원하는 텍스트를 말하고, 필요하면 고친 뒤 삽입하거나 바로 실행합니다. 언어가 지원하면 음성은 기기에서 인식되고, 그렇지 않으면 Apple 음성 인식이 사용됩니다. 마이크는 iPhone과 iPad의 키 막대에 있고, Mac에서는 ⌥⌘V입니다.</li>
+<li><b>기록 기반 제안.</b> 입력하는 동안 이 서버의 기록에서 명령어의 나머지를 제안합니다. 제안을 탭하거나 ⌘→를 누르세요.</li>
+<li><b>iPhone과 iPad의 키 막대:</b> Esc, Tab, Ctrl, Alt, 화살표, ^C 등 단축키, 기호, 스니펫, 붙여넣기, 전체 키 그리드.</li>
+</ul>
+<p class="muted">모두 무료 버전에 포함되어 있습니다.</p>
+
+<h2>터미널 속 AI 어시스턴트</h2>
+<ul>
+<li><b>출력 설명.</b> 알 수 없는 오류나 긴 로그도 한 번 탭하면 세션의 최근 화면을 바탕으로 무슨 일이 있었는지 설명합니다.</li>
+<li><b>명령어 제안.</b> “/var/log에서 가장 큰 파일 10개 찾기”처럼 작업을 말로 설명하고, 제안된 명령어를 터미널에 삽입하세요. Enter를 누르기 전에는 아무것도 실행되지 않습니다.</li>
+<li><b>Apple Intelligence 또는 Claude.</b> Apple Intelligence를 지원하는 기기에서는 요청이 기기에서 처리됩니다. 그 밖에는 나의 API 키로 Claude를 사용하며, 기기에서 Anthropic으로 직접 전송됩니다.</li>
+<li><b>서버의 AI 에이전트.</b> 호스트는 로그인 직후 Claude Code나 Codex를 실행할 수 있습니다. tmux를 쓰면 연결이 끊긴 동안에도 에이전트가 계속 작업합니다.</li>
+</ul>
+<p class="muted">AI 어시스턴트는 iTerminal Pro에 포함되며, 에이전트 실행은 무료입니다.</p>
+
+<h2>iTerminal의 다른 기능</h2>
+<ul>
 <li><b>끊기지 않는 세션</b>: tmux 연동과 자동 재연결.</li>
-<li><b>포트 포워딩, 점프 호스트</b>(ProxyJump), <code>~/.ssh/config</code> 가져오기.</li>
+<li><b>SFTP 파일 관리자</b>: 두 개의 패널, 드래그 앤 드롭(Finder에서도), 구문 강조 코드 편집기, 이미지와 PDF 빠른 미리보기.</li>
+<li><b>iPhone, iPad, Mac에서 한 번의 구입</b>으로 사용하고, 호스트·스니펫·키는 iCloud로 동기화.</li>
+<li><b>탭으로 여는 SSH 세션</b>, 화면 분할, 여러 서버에 동시 입력.</li>
 <li><b>스니펫, 명령 기록</b>, 출력 검색, 트리거, 세션 로그, 즉시 재생.</li>
-<li><b>AI 어시스턴트</b>: 출력을 설명하고 명령을 제안합니다. 기기의 Apple Intelligence 또는 나의 Claude API 키로.</li>
-<li>호스트, 스니펫, 키를 기기 간 <b>iCloud 동기화</b>.</li>
-<li>테마, 글꼴(JetBrains Mono, Fira Code), 음성 입력, 14개 언어.</li>
+<li><b>포트 포워딩, 점프 호스트</b>(ProxyJump), <code>~/.ssh/config</code> 가져오기.</li>
+<li><b>Mac의 로컬 터미널</b>: 내 로그인 셸(zsh, bash, fish)을 SSH 세션 옆 탭에서.</li>
+<li><b>SSH 키</b>(ed25519, RSA, ECDSA)를 키체인에 보관, Face ID / Touch ID 보호, 알려진 호스트 확인.</li>
+<li>테마, 글꼴(JetBrains Mono, Fira Code), 14개 언어.</li>
 </ul>
 
 <h2>iTerminal 받기</h2>

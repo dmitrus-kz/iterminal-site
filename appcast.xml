@@ -9,19 +9,19 @@
             <sparkle:version>3</sparkle:version>
             <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="de">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.de.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="es">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.es.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="fr">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.fr.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="it">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.it.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ja">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.ja.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="kk">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.kk.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ko">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.ko.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="pt">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.pt.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="ru">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.ru.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="tr">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.tr.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="uk">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.uk.md</sparkle:releaseNotesLink>
-            <sparkle:releaseNotesLink xml:lang="zh">https://iterminal-license.iterminal-license.workers.dev/iTerminal-1.0.1.zh.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink>https://iterminal.usov.kz/download/iTerminal-1.0.1.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="de">https://iterminal.usov.kz/download/iTerminal-1.0.1.de.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://iterminal.usov.kz/download/iTerminal-1.0.1.es.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://iterminal.usov.kz/download/iTerminal-1.0.1.fr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="it">https://iterminal.usov.kz/download/iTerminal-1.0.1.it.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://iterminal.usov.kz/download/iTerminal-1.0.1.ja.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="kk">https://iterminal.usov.kz/download/iTerminal-1.0.1.kk.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://iterminal.usov.kz/download/iTerminal-1.0.1.ko.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt">https://iterminal.usov.kz/download/iTerminal-1.0.1.pt.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://iterminal.usov.kz/download/iTerminal-1.0.1.ru.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="tr">https://iterminal.usov.kz/download/iTerminal-1.0.1.tr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="uk">https://iterminal.usov.kz/download/iTerminal-1.0.1.uk.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh">https://iterminal.usov.kz/download/iTerminal-1.0.1.zh.md</sparkle:releaseNotesLink>
             <enclosure url="https://iterminal.usov.kz/download/iTerminal-1.0.1.dmg" length="14431573" type="application/octet-stream" sparkle:edSignature="UKQM7m4sOw8xNhe8Z/pLH27KL3ghmuvtCAMSYnxbT7uxaAPf51CzSuFoV3/2iLIbEo2XunZdff6gLjrezXUrBg=="/>
         </item>
         <item>

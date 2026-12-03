@@ -75,11 +75,10 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div class="cards">
 <div class="card"><h3>免费</h3><div class="price">$0</div><p class="muted">永久免费</p>
 <ul><li>最多同时 2 个会话</li><li>SSH、SFTP、密钥、已知主机</li><li>Mac 上的本地终端</li><li>最多 5 个代码片段，内置主题</li></ul></div>
-<div class="card"><h3>Pro 月度</h3><div class="price">$2.99</div><p class="muted">每月，自动续订</p><button class="buy" type="button" data-plan="monthly">购买</button></div>
-<div class="card"><h3>Pro 年度</h3><div class="price">$19.99</div><p class="muted">每年，自动续订</p><button class="buy" type="button" data-plan="yearly">购买</button></div>
-<div class="card"><h3>Pro 永久</h3><div class="price">$39.99</div><p class="muted">一次性购买，无需订阅</p><button class="buy" type="button" data-plan="lifetime">购买</button></div>
+<div class="card"><h3>Pro 月度</h3><div class="price">$2.99</div><p class="muted">每月，自动续订</p></div>
+<div class="card"><h3>Pro 年度</h3><div class="price">$19.99</div><p class="muted">每年，自动续订</p></div>
+<div class="card"><h3>Pro 永久</h3><div class="price">$39.99</div><p class="muted">一次性购买，无需订阅</p></div>
 </div>
-<p class="muted">这些按钮适用于本网站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，请在 App 内购买。在此购买的 Pro 也适用于这些版本，只要设备登录的是同一个 iCloud 账户。</p>
 <p class="muted">价格以美元计。当地价格和税费（增值税、销售税）在结账时显示，可能因国家或地区而异。</p>
 
 <h2>Pro 包含</h2>
@@ -104,17 +103,6 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>App Store（iPhone、iPad、Mac App Store）：</b>在应用内购买。付款、续订和取消由 Apple 处理；一次购买可在使用同一 Apple 账户的所有 Apple 设备上使用。</p>
 <p><b>本网站的 Mac 版：</b>在本网站购买，你将获得一个在应用中输入的许可证密钥。我们的订单流程由我们的在线经销商 Paddle.com 负责。Paddle.com 是本网站所有订单的记录商家（Merchant of Record）。Paddle 负责处理所有客户咨询和退货。你可以随时通过收据邮件中的链接取消订阅；Pro 在已付费期间结束前保持有效。</p>
 <p>请参阅<a href="/zh-hans/terms/">使用条款</a>和<a href="/zh-hans/refund/">退款政策</a>。问题：<a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></p>
-<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<script>
-(function(){
-var prices={"monthly": "pri_01m8vstqzc6282kj19ezwwxtqr", "yearly": "pri_01m8vsvwkn45h6ez3rqrdessvd", "lifetime": "pri_01m8vsx9jfnmcz9dqpenawm0s2"},thanks="/zh-hans/thanks/";
-if(!window.Paddle)return;
-Paddle.Initialize({token:"live_1246c5424af6bb7b7949b9c4ed5",eventCallback:function(e){
- if(e.name==='checkout.completed'&&e.data&&e.data.transaction_id)location.href=thanks+'?txn='+encodeURIComponent(e.data.transaction_id);}});
-document.querySelectorAll('button[data-plan]').forEach(function(b){b.addEventListener('click',function(){
- Paddle.Checkout.open({items:[{priceId:prices[b.dataset.plan],quantity:1}],settings:{displayMode:'overlay'}});});});
-})();
-</script>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/zh-hans/terms/">使用条款</a> · <a href="/zh-hans/refund/">退款政策</a> · <a href="/zh-hans/privacy/">隐私政策</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

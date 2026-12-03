@@ -75,11 +75,10 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div class="cards">
 <div class="card"><h3>Безкоштовно</h3><div class="price">$0</div><p class="muted">назавжди</p>
 <ul><li>До 2 сесій одночасно</li><li>SSH, SFTP, ключі, відомі хости</li><li>Локальний термінал на Mac</li><li>До 5 сніпетів, вбудовані теми</li></ul></div>
-<div class="card"><h3>Pro на місяць</h3><div class="price">$2.99</div><p class="muted">на місяць, продовжується автоматично</p><button class="buy" type="button" data-plan="monthly">Купити</button></div>
-<div class="card"><h3>Pro на рік</h3><div class="price">$19.99</div><p class="muted">на рік, продовжується автоматично</p><button class="buy" type="button" data-plan="yearly">Купити</button></div>
-<div class="card"><h3>Pro назавжди</h3><div class="price">$39.99</div><p class="muted">разова покупка, без підписки</p><button class="buy" type="button" data-plan="lifetime">Купити</button></div>
+<div class="card"><h3>Pro на місяць</h3><div class="price">$2.99</div><p class="muted">на місяць, продовжується автоматично</p></div>
+<div class="card"><h3>Pro на рік</h3><div class="price">$19.99</div><p class="muted">на рік, продовжується автоматично</p></div>
+<div class="card"><h3>Pro назавжди</h3><div class="price">$39.99</div><p class="muted">разова покупка, без підписки</p></div>
 </div>
-<p class="muted">Ці кнопки — для версії для Mac з цього сайту. На iPhone, iPad і в Mac App Store купуйте в застосунку. Pro, куплений тут, працює і в цих версіях, на пристроях із тим самим обліковим записом iCloud.</p>
 <p class="muted">Ціни в доларах США. Місцеві ціни й податки (ПДВ, податок із продажу) показуються під час оплати й можуть залежати від країни.</p>
 
 <h2>Що входить у Pro</h2>
@@ -104,17 +103,6 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>App Store (iPhone, iPad, Mac App Store):</b> покупка в застосунку. Оплату, продовження й скасування обробляє Apple; одна покупка працює на всіх ваших пристроях Apple з тим самим Apple Account.</p>
 <p><b>Версія для Mac з цього сайту:</b> купуйте на цьому сайті й отримайте ліцензійний ключ, який треба ввести в застосунку. Замовлення оформлює наш онлайн-реселер Paddle.com. Paddle.com — продавець (Merchant of Record) для всіх замовлень на нашому сайті. Paddle відповідає на всі запитання покупців і обробляє повернення. Підписку можна скасувати будь-коли за посиланням із листа з чеком; Pro діє до кінця оплаченого періоду.</p>
 <p>Див. <a href="/uk/terms/">Умови</a> та <a href="/uk/refund/">Політику повернення</a>. Запитання: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
-<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<script>
-(function(){
-var prices={"monthly": "pri_01m8vstqzc6282kj19ezwwxtqr", "yearly": "pri_01m8vsvwkn45h6ez3rqrdessvd", "lifetime": "pri_01m8vsx9jfnmcz9dqpenawm0s2"},thanks="/uk/thanks/";
-if(!window.Paddle)return;
-Paddle.Initialize({token:"live_1246c5424af6bb7b7949b9c4ed5",eventCallback:function(e){
- if(e.name==='checkout.completed'&&e.data&&e.data.transaction_id)location.href=thanks+'?txn='+encodeURIComponent(e.data.transaction_id);}});
-document.querySelectorAll('button[data-plan]').forEach(function(b){b.addEventListener('click',function(){
- Paddle.Checkout.open({items:[{priceId:prices[b.dataset.plan],quantity:1}],settings:{displayMode:'overlay'}});});});
-})();
-</script>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/uk/terms/">Умови</a> · <a href="/uk/refund/">Політика повернення</a> · <a href="/uk/privacy/">Політика конфіденційності</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

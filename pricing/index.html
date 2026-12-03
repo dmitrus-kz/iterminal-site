@@ -75,11 +75,10 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <div class="cards">
 <div class="card"><h3>Free</h3><div class="price">$0</div><p class="muted">forever</p>
 <ul><li>Up to 2 sessions at a time</li><li>SSH, SFTP, keys, known hosts</li><li>Local terminal on the Mac</li><li>Up to 5 snippets, built-in themes</li></ul></div>
-<div class="card"><h3>Pro Monthly</h3><div class="price">$2.99</div><p class="muted">per month, renews automatically</p><button class="buy" type="button" data-plan="monthly">Buy</button></div>
-<div class="card"><h3>Pro Yearly</h3><div class="price">$19.99</div><p class="muted">per year, renews automatically</p><button class="buy" type="button" data-plan="yearly">Buy</button></div>
-<div class="card"><h3>Pro Lifetime</h3><div class="price">$39.99</div><p class="muted">one-time purchase, no subscription</p><button class="buy" type="button" data-plan="lifetime">Buy</button></div>
+<div class="card"><h3>Pro Monthly</h3><div class="price">$2.99</div><p class="muted">per month, renews automatically</p></div>
+<div class="card"><h3>Pro Yearly</h3><div class="price">$19.99</div><p class="muted">per year, renews automatically</p></div>
+<div class="card"><h3>Pro Lifetime</h3><div class="price">$39.99</div><p class="muted">one-time purchase, no subscription</p></div>
 </div>
-<p class="muted">These buttons are for the Mac version from this website. On iPhone, iPad and the Mac App Store, buy inside the app. Pro bought here also works in those versions, on devices signed in to the same iCloud account.</p>
 <p class="muted">Prices in US dollars. Local prices and taxes (VAT, sales tax) are shown at checkout and may differ by country.</p>
 
 <h2>What Pro includes</h2>
@@ -104,17 +103,6 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 40px;font-size:14px;color:va
 <p><b>App Store (iPhone, iPad, Mac App Store):</b> buy inside the app. Apple handles payment, renewals and cancellation; one purchase works on all your Apple devices with the same Apple Account.</p>
 <p><b>Mac version from this website:</b> buy on this website and get a license key to enter in the app. Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our website orders. Paddle provides all customer service inquiries and handles returns. Subscriptions can be cancelled at any time from the link in your receipt email; you keep Pro until the end of the paid period.</p>
 <p>See the <a href="/terms/">Terms</a> and the <a href="/refund/">Refund Policy</a>. Questions: <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a>.</p>
-<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<script>
-(function(){
-var prices={"monthly": "pri_01m8vstqzc6282kj19ezwwxtqr", "yearly": "pri_01m8vsvwkn45h6ez3rqrdessvd", "lifetime": "pri_01m8vsx9jfnmcz9dqpenawm0s2"},thanks="/thanks/";
-if(!window.Paddle)return;
-Paddle.Initialize({token:"live_1246c5424af6bb7b7949b9c4ed5",eventCallback:function(e){
- if(e.name==='checkout.completed'&&e.data&&e.data.transaction_id)location.href=thanks+'?txn='+encodeURIComponent(e.data.transaction_id);}});
-document.querySelectorAll('button[data-plan]').forEach(function(b){b.addEventListener('click',function(){
- Paddle.Checkout.open({items:[{priceId:prices[b.dataset.plan],quantity:1}],settings:{displayMode:'overlay'}});});});
-})();
-</script>
 </main>
 <footer>© 2026 Dmitriy Ussov · iTerminal · <a href="/terms/">Terms</a> · <a href="/refund/">Refund Policy</a> · <a href="/privacy/">Privacy Policy</a> · <a href="mailto:iterminal@usov.kz">iterminal@usov.kz</a></footer>
 </body></html>

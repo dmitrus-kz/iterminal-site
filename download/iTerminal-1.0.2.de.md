@@ -1,0 +1,3 @@
+- **Bilder für KI-Agenten.** Fügen Sie ein Bild in eine SSH-Sitzung ein (⌘V) oder ziehen Sie es hinein: iTerminal lädt es auf den Server und tippt den Pfad, damit Claude Code es sieht. Sitzung → „Dateien einfügen …“ (⌥⌘U).
+- **Claude Code mit Ihrem Abo.** Der KI-Assistent kann Claude Code auf dem Server oder auf diesem Mac ausführen oder die Anfrage mit „In Claude fragen“ an Claude senden.
+- Die Spracheingabe wählt standardmäßig die richtige Erkennungssprache, dazu weitere Korrekturen.

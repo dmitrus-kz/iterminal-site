@@ -1,0 +1,3 @@
+- **Pictures for AI agents.** Paste (⌘V) or drag a picture onto an SSH session: iTerminal uploads it to the server and types its path, so Claude Code can see it. Session → Insert Files… (⌥⌘U).
+- **Claude Code with your subscription.** The AI assistant can run Claude Code on the server or on this Mac, or send the request to Claude with “Ask in Claude”.
+- Voice input picks the right recognition language by default, and other fixes.

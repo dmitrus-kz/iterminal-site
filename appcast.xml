@@ -3,6 +3,28 @@
     <channel>
         <title>iTerminal</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sat, 05 Dec 2026 00:35:41 +0500</pubDate>
+            <link>https://iterminal.usov.kz/</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://iterminal.usov.kz/download/iTerminal-1.0.2.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="de">https://iterminal.usov.kz/download/iTerminal-1.0.2.de.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="es">https://iterminal.usov.kz/download/iTerminal-1.0.2.es.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="fr">https://iterminal.usov.kz/download/iTerminal-1.0.2.fr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="it">https://iterminal.usov.kz/download/iTerminal-1.0.2.it.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ja">https://iterminal.usov.kz/download/iTerminal-1.0.2.ja.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="kk">https://iterminal.usov.kz/download/iTerminal-1.0.2.kk.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ko">https://iterminal.usov.kz/download/iTerminal-1.0.2.ko.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="pt">https://iterminal.usov.kz/download/iTerminal-1.0.2.pt.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="ru">https://iterminal.usov.kz/download/iTerminal-1.0.2.ru.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="tr">https://iterminal.usov.kz/download/iTerminal-1.0.2.tr.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="uk">https://iterminal.usov.kz/download/iTerminal-1.0.2.uk.md</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink xml:lang="zh">https://iterminal.usov.kz/download/iTerminal-1.0.2.zh.md</sparkle:releaseNotesLink>
+            <enclosure url="https://iterminal.usov.kz/download/iTerminal-1.0.2.dmg" length="14669997" type="application/octet-stream" sparkle:edSignature="97MGxoXyRMKbbTnujxecJvMzFNAyyHMrXxbV+F/3GaBFF3w6hg4sC+tXRQrFNzjxYp+AXE5NF6Gb1t2IxoDNBA=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Thu, 03 Dec 2026 21:57:15 +0500</pubDate>
             <link>https://iterminal.usov.kz/</link>

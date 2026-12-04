@@ -1,0 +1,3 @@
+- **Yapay zekâ ajanları için resimler.** Bir SSH oturumuna resim yapıştırın (⌘V) veya sürükleyin: iTerminal onu sunucuya yükler ve yolunu yazar, böylece Claude Code onu görür. Oturum → Dosya Ekle… (⌥⌘U).
+- **Aboneliğinizle Claude Code.** Yapay zekâ asistanı Claude Code’u sunucuda veya bu Mac’te çalıştırabilir ya da isteği “Claude’a Sor” ile Claude’a gönderebilir.
+- Sesle giriş varsayılan olarak doğru tanıma dilini seçer, ve diğer düzeltmeler.

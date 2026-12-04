@@ -1,0 +1,3 @@
+- **Images pour les agents IA.** Collez (⌘V) ou glissez une image dans une session SSH : iTerminal la téléverse sur le serveur et tape son chemin, pour que Claude Code la voie. Session → Insérer des fichiers… (⌥⌘U).
+- **Claude Code avec votre abonnement.** L’assistant IA peut lancer Claude Code sur le serveur ou sur ce Mac, ou envoyer la demande à Claude avec « Demander à Claude ».
+- La dictée choisit par défaut la bonne langue de reconnaissance, et d’autres corrections.

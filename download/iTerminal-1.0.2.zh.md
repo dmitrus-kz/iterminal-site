@@ -1,0 +1,3 @@
+- **为 AI 代理提供图片。** 将图片粘贴（⌘V）或拖到 SSH 会话中：iTerminal 会把它上传到服务器并输入路径，让 Claude Code 看到它。会话 →“插入文件…”（⌥⌘U）。
+- **用你的订阅使用 Claude Code。** AI 助手可以在服务器或这台 Mac 上运行 Claude Code，或用“在 Claude 中提问”把请求发给 Claude。
+- 语音输入默认选择正确的识别语言，以及其他修复。

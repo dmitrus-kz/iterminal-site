@@ -1,0 +1,1 @@
+- **Mise à jour de sécurité.** Corrige une vulnérabilité de la bibliothèque SSH : un serveur malveillant ou un intermédiaire sur le réseau pouvait envoyer une signature spécialement forgée avant la vérification de la clé de l’hôte. La mise à jour est recommandée à tous.

@@ -39,7 +39,7 @@ LIVE_PRICES = {'monthly': 'pri_01m8vstqzc6282kj19ezwwxtqr', 'yearly': 'pri_01m8v
 PRICES = LIVE_PRICES if PADDLE_ENV == 'production' else SANDBOX_PRICES
 # The Mac version from this website (iTerminal: scripts/release-direct.sh makes the notarized DMG).
 # The file lives in download/; None puts "Download coming soon" back on the home page.
-DOWNLOAD = {'version': '1.0.2', 'file': 'iTerminal-1.0.2.dmg'}
+DOWNLOAD = {'version': '1.0.4', 'file': 'iTerminal-1.0.4.dmg'}
 # The license server (Cloudflare Worker), without a trailing slash.
 LICENSE_URL = 'https://iterminal-license.iterminal-license.workers.dev'
 

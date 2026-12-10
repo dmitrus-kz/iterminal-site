@@ -1,0 +1,1 @@
+- **Atualização de segurança.** Corrige uma vulnerabilidade na biblioteca SSH: um servidor malicioso ou um intermediário na rede podia enviar uma assinatura especialmente forjada antes da verificação da chave do host. Recomenda-se que todos atualizem.

@@ -152,7 +152,7 @@ PAGES['refund/'] = ('iTerminal 退款政策', 'iTerminal Pro 退款：網站訂�
 
 PAGES['privacy/'] = ('iTerminal 隱私權政策', 'iTerminal 不蒐集任何資料：沒有帳號、沒有分析、沒有追蹤。', '''
 <h1>隱私權政策</h1>
-<p class="muted">適用於 iPhone、iPad 和 Mac 的 iTerminal · 最後更新：2026 年 12 月 3 日</p>
+<p class="muted">適用於 iPhone、iPad 和 Mac 的 iTerminal · 最後更新：2026 年 12 月 10 日</p>
 <p>iTerminal 是 SSH 和 SFTP 用戶端，設計上讓你的資料留在你的裝置上。</p>
 <p><b>我們收集什麼：</b>不收集任何個人資料。iTerminal 沒有分析服務、廣告、追蹤和帳號。App 只在驗證本網站購買的 Pro 授權時，以及本網站提供的 Mac 版檢查更新時，才會連線到開發者的伺服器。伺服器不會儲存 IP 位址。</p>
 <p><b>留在你裝置上的內容：</b>你加入的伺服器、受信任的伺服器指紋和設定儲存在 App 的資料庫中。密碼和私鑰儲存在鑰匙圈。指令記錄、伺服器備註、工作階段記錄以及 Claude API 密鑰（如果你有加入）都留在裝置上；該密鑰儲存在鑰匙圈。</p>
@@ -160,6 +160,7 @@ PAGES['privacy/'] = ('iTerminal 隱私權政策', 'iTerminal 不蒐集任何資�
 <p><b>網路連線：</b>本 App 只會從你的裝置直接連線到你輸入的伺服器；只有當你使用自己的 Claude API 密鑰使用 AI 助理時，才會連線到 Anthropic。</p>
 <p><b>更新和下載（本網站提供的 Mac 版）：</b>App 大約每天一次向我們位於 Cloudflare 的伺服器請求本網站（託管於 GitHub Pages）發佈的版本列表，只有在你同意或開啟了自動安裝時才會下載新版本。請求只包含 App 的名稱和版本號碼。伺服器按日期和 App 版本統計這些檢查次數，以大致了解有多少份在使用。當你從本網站下載 App 時，同一伺服器會統計這次下載（日期和檔案名稱），然後把你轉到檔案。除此之外不會儲存任何內容：沒有 IP 位址，也沒有識別碼。與任何網站託管服務一樣，Cloudflare 和 GitHub 能看到你的 IP 位址。你可以在「設定」→「關於」中關閉更新檢查。</p>
 <p><b>AI 助理（選用，iTerminal Pro）：</b>使用 Apple Intelligence 時，請求會在你的裝置上處理。如果你加入自己的 Claude API 密鑰，只有在你使用助理時，終端機輸出或你詢問的任務才會以你的 Anthropic 帳號從裝置直接傳送給 Anthropic。Anthropic 依其自身的<a href="https://www.anthropic.com/legal/privacy">隱私權政策</a>處理這些資料。開發者不會收到任何內容。</p>
+<p><b>Claude Code 和「在 Claude 中提問」（選用）：</b>如果你選擇 Claude Code，請求及其所需的終端機輸出會交給你伺服器上（或本網站版本中你 Mac 上）的 Claude Code 程式，由它以你自己的 Claude 帳號傳送給 Anthropic。「在 Claude 中提問」會先顯示請求讓你檢查和編輯，然後拷貝它並開啟 Claude App 或 claude.ai：在你貼上並點一下傳送之前，任何內容都不會離開你的裝置。終端機輸出絕不會放進連結。</p>
 <p><b>在 App Store 購買：</b>訂閱與購買由 Apple 處理。開發者不會收到付款資訊或個人資訊。</p>
 <p><b>在本網站購買（Mac 版）：</b>訂單由我們的經銷商、登記商家（Merchant of Record）Paddle.com 依 <a href="https://www.paddle.com/legal/privacy">Paddle 隱私權政策</a>處理。付款資訊由 Paddle 蒐集，我們永遠不會看到。Paddle 會與我們分享提供及支援你的授權所需的資訊：你的姓名、電子郵件地址、國家或地區、購買內容和授權碼。我們僅將其用於此目的及回覆你的支援請求。本 App 會將授權碼和一個匿名代碼（你的 iCloud 使用者識別碼的單向雜湊；在未登入 iCloud 的 Mac 上則為硬體識別碼的單向雜湊）傳送到我們位於 Cloudflare 的授權伺服器。伺服器透過 Paddle 驗證授權碼，並將這些代碼與訂單編號一併保存，用於了解該購買項目用於哪個 iCloud 帳號和哪些 Mac；不會傳送其他任何資料。授權碼也會保存在你的 iCloud 中，讓你的其他裝置取得 Pro。</p>
 <p><b>Mac 上的本機終端機：</b>指令和輸出會留在你的 Mac 上，本 App 不會將其傳送到任何地方。</p>

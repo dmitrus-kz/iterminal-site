@@ -152,7 +152,7 @@ PAGES['refund/'] = ('iTerminal 退款政策', 'iTerminal Pro 退款：网站订�
 
 PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据：无账户、无分析、无跟踪。', '''
 <h1>隐私政策</h1>
-<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 3 日</p>
+<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 10 日</p>
 <p>iTerminal 是一款 SSH 和 SFTP 客户端，其设计让你的数据始终留在你的设备上。</p>
 <p><b>我们收集什么：</b>不收集任何个人数据。iTerminal 没有分析服务、广告、跟踪和账户。App 只在验证本网站购买的 Pro 许可证时，以及本网站提供的 Mac 版检查更新时，才会连接开发者的服务器。服务器不保存 IP 地址。</p>
 <p><b>保存在你设备上的内容：</b>你添加的服务器、受信任的服务器指纹和设置保存在应用的数据库中。密码和私钥保存在钥匙串中。命令历史、服务器备注、会话日志以及 Claude API 密钥（如果你添加了）保留在设备上；该密钥保存在钥匙串中。</p>
@@ -160,6 +160,7 @@ PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据�
 <p><b>网络连接：</b>本应用只会从你的设备直接连接你输入的服务器；只有当你使用自己的 Claude API 密钥使用 AI 助手时，才会连接 Anthropic。</p>
 <p><b>更新和下载（本网站提供的 Mac 版）：</b>App 大约每天一次向我们位于 Cloudflare 的服务器请求本网站（托管于 GitHub Pages）发布的版本列表，只有在你同意或开启了自动安装时才会下载新版本。请求只包含 App 的名称和版本号。服务器按日期和 App 版本统计这些检查次数，以大致了解有多少份在使用。当你从本网站下载 App 时，同一服务器会统计这次下载（日期和文件名），然后把你转到文件。除此之外不保存任何内容：没有 IP 地址，也没有标识符。与任何网站托管服务一样，Cloudflare 和 GitHub 能看到你的 IP 地址。你可以在“设置”→“关于”中关闭更新检查。</p>
 <p><b>AI 助手（可选，iTerminal Pro）：</b>使用 Apple 智能时，请求在你的设备上处理。如果你添加了自己的 Claude API 密钥，只有在你使用助手时，终端输出或你询问的任务才会以你的 Anthropic 账户从设备直接发送给 Anthropic。Anthropic 按照其自身的<a href="https://www.anthropic.com/legal/privacy">隐私政策</a>处理这些数据。开发者不会收到任何内容。</p>
+<p><b>Claude Code 和“在 Claude 中提问”（可选）：</b>如果你选择 Claude Code，请求及其所需的终端输出会交给你服务器上（或本网站版本中你 Mac 上）的 Claude Code 程序，由它以你自己的 Claude 账户发送给 Anthropic。“在 Claude 中提问”会先显示请求供你检查和编辑，然后复制它并打开 Claude 应用或 claude.ai：在你粘贴并点按发送之前，任何内容都不会离开你的设备。终端输出绝不会放进链接。</p>
 <p><b>在 App Store 购买：</b>订阅和购买由 Apple 处理。开发者不会收到付款信息或个人信息。</p>
 <p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用会将许可证密钥和一个匿名代码（你的 iCloud 用户标识符的单向哈希；在未登录 iCloud 的 Mac 上则为硬件标识符的单向哈希）发送到我们位于 Cloudflare 的许可证服务器。服务器通过 Paddle 验证密钥，并将这些代码与订单号一起保存，用于了解该购买用于哪个 iCloud 账户和哪些 Mac；不会发送其他任何数据。密钥还会保存在你的 iCloud 中，以便你的其他设备获得 Pro。</p>
 <p><b>Mac 上的本地终端：</b>命令和输出保留在你的 Mac 上，本应用不会将其发送到任何地方。</p>

@@ -1,0 +1,1 @@
+- **Security update.** Fixes a vulnerability in the SSH library: a malicious server or a man in the middle could send a specially crafted signature before the host key was checked. Updating is recommended for everyone.

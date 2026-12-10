@@ -162,6 +162,7 @@ PAGES['privacy/'] = ('iTerminal 개인정보 처리방침', 'iTerminal은 데이
 <p><b>AI 어시스턴트(선택 사항, iTerminal Pro):</b> Apple Intelligence를 사용하면 요청이 기기에서 처리됩니다. 내 Claude API 키를 추가하면, 어시스턴트를 사용할 때에만 터미널 출력이나 질문한 작업이 내 Anthropic 계정으로 기기에서 Anthropic에 직접 전송됩니다. Anthropic은 해당 데이터를 자체 <a href="https://www.anthropic.com/legal/privacy">개인정보 처리방침</a>에 따라 처리합니다. 개발자는 아무것도 받지 않습니다.</p>
 <p><b>App Store에서의 구입:</b> 구독과 구입은 Apple이 처리합니다. 개발자는 결제 정보나 개인 정보를 받지 않습니다.</p>
 <p><b>이 웹사이트에서의 구입(Mac 버전):</b> 주문은 Merchant of Record(판매자)인 리셀러 Paddle.com이 <a href="https://www.paddle.com/legal/privacy">Paddle 개인정보 처리방침</a>에 따라 처리합니다. 결제 정보는 Paddle이 수집하며 당사는 볼 수 없습니다. Paddle은 라이선스 제공과 지원에 필요한 정보(이름, 이메일 주소, 국가, 구입 내역, 라이선스 키)를 당사와 공유합니다. 당사는 이 정보를 그 목적과 지원 문의 응답에만 사용합니다. 앱은 라이선스 키와 익명 코드(iCloud 사용자 식별자의 단방향 해시, iCloud에 로그인하지 않은 Mac에서는 하드웨어 식별자의 단방향 해시)를 Cloudflare에 있는 당사 라이선스 서버로 보냅니다. 서버는 Paddle을 통해 키를 확인하고, 구입이 어떤 iCloud 계정과 어떤 Mac에서 사용되는지 알기 위해 이 코드를 주문 번호와 함께 보관합니다. 그 밖의 데이터는 전송하지 않습니다. 다른 기기에서도 Pro를 사용할 수 있도록 키는 사용자의 iCloud에도 저장됩니다.</p>
+<p><b>App Store 버전에서 Pro 로그인(선택 사항):</b> 이 웹사이트에서 Pro를 구입했다면 iPhone, iPad, Mac App Store 버전에서 구입한 이메일로 로그인할 수 있습니다. 앱은 이 이메일을 Cloudflare의 라이선스 서버로 보내고, 서버는 Paddle에서 구입 내역을 찾아 이메일 서비스 Resend를 통해 일회용 코드를 보냅니다(<a href="https://resend.com/legal/privacy-policy">Resend 개인정보 처리방침</a> 적용). 서버는 이메일 사본을 보관하지 않으며, 발송 횟수를 제한하기 위해 이메일의 단방향 해시와 최근 하루 동안의 코드 발송 시각만 보관합니다. 코드를 입력하면 서버는 위에서 설명한 대로 iCloud 계정(iCloud가 없으면 기기)의 익명 코드를 주문 번호와 함께 보관합니다. IP 주소는 요청 제한에만 사용되며 저장되지 않습니다.</p>
 <p><b>Mac의 로컬 터미널:</b> 명령과 출력은 Mac에 남으며 앱이 어디로도 전송하지 않습니다.</p>
 <p><b>아동:</b> 앱은 아동을 포함해 누구로부터도 고의로 정보를 수집하지 않습니다.</p>
 <p><b>데이터 삭제:</b> 앱에서 호스트와 키를 삭제하거나, 앱을 삭제하면 기기에서 모든 데이터가 지워집니다. iCloud의 데이터는 앱의 동기화 설정이나 iCloud 설정에서 삭제할 수 있습니다.</p>
@@ -186,7 +187,7 @@ PAGES['support/'] = ('iTerminal 지원', 'Mac, iPhone, iPad용 iTerminal 도움�
 DOWNLOAD = 'Mac용 다운로드'
 DOWNLOAD_NOTE = '버전 {v} · macOS 15 이상 · Apple Silicon 및 Intel'
 BUY = '구매'
-BUYNOTE = '이 버튼은 이 웹사이트의 Mac 버전용입니다. iPhone, iPad, Mac App Store 버전은 앱 안에서 구매하세요. 여기서 구입한 Pro는 같은 iCloud 계정으로 로그인한 기기라면 그 버전들에서도 작동합니다.'
+BUYNOTE = '이 버튼은 이 웹사이트의 Mac 버전용입니다. iPhone, iPad, Mac App Store 버전은 앱 안에서 구매하세요. 여기서 구입한 Pro는 그 버전들에서도 작동합니다. 앱에서 ‘이미 iTerminal Pro가 있나요? 로그인’을 탭하고 구입한 이메일을 입력하세요.'
 PLANS = ['월간', '연간', '평생']
 THANKS = {
     'loading': '라이선스 키를 가져오는 중…',

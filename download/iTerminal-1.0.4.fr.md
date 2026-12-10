@@ -1,0 +1,6 @@
+- **La saisie diffusée garde les mots de passe privés.** Face à une demande de mot de passe, de phrase secrète ou de code, ce que vous tapez reste dans cette session et n’est pas envoyé aux autres.
+- **Enregistrement plus sûr via SFTP.** Si un fichier ne peut pas être remplacé en toute sécurité, iTerminal demande avant de l’écraser et garde une copie sur votre Mac jusqu’à la fin de l’écriture.
+- **« Demander à Claude » montre d’abord le texte.** Vous voyez et pouvez modifier ce qui sera envoyé. Le texte est copié dans le presse-papiers et n’est jamais placé dans un lien.
+- **Les journaux de session** sont conservés 30 jours par défaut (7, 30, 90 jours ou toujours), peuvent tous être supprimés d’un bouton, et l’onglet de la session indique quand un journal est en cours d’écriture.
+- **Les notifications des déclencheurs** n’affichent plus la sortie du terminal, sauf si vous l’activez.
+- **Plus de confidentialité et de fiabilité.** Claude Code reçoit votre demande par l’entrée standard, et non par la ligne de commande. Les copies temporaires des fichiers distants sont supprimées. Seule la clé la plus récente enregistrée pour un hôte est approuvée. Une base de données endommagée n’empêche plus l’app de démarrer.

@@ -1,0 +1,6 @@
+- **Broadcast-Eingabe hält Passwörter privat.** Bei einer Abfrage von Passwort, Passphrase oder Code bleibt Ihre Eingabe in dieser Sitzung und wird nicht an die anderen gesendet.
+- **Sichereres Speichern über SFTP.** Lässt sich eine Datei nicht sicher ersetzen, fragt iTerminal vor dem Überschreiben und behält eine Kopie auf dem Mac, bis das Schreiben gelungen ist.
+- **„In Claude fragen“ zeigt den Text zuerst.** Sie sehen und bearbeiten, was gesendet wird. Der Text wird in die Zwischenablage kopiert und nie in einen Link gesetzt.
+- **Sitzungsprotokolle** werden standardmäßig 30 Tage aufbewahrt (7, 30, 90 Tage oder unbegrenzt), lassen sich mit einer Taste alle löschen, und der Sitzungs-Tab zeigt an, wenn protokolliert wird.
+- **Trigger-Mitteilungen** zeigen keine Terminalausgabe mehr, außer Sie schalten das ein.
+- **Mehr Datenschutz und Zuverlässigkeit.** Claude Code erhält Ihre Anfrage über die Standardeingabe statt über die Befehlszeile. Temporäre Kopien entfernter Dateien werden gelöscht. Nur dem neuesten gespeicherten Schlüssel eines Hosts wird vertraut. Eine beschädigte Datenbank verhindert den Start der App nicht mehr.

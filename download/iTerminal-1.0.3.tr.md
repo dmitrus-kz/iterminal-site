@@ -1,0 +1,1 @@
+- **Güvenlik güncellemesi.** SSH kitaplığındaki bir güvenlik açığı giderildi: kötü niyetli bir sunucu veya ağdaki bir aracı, ana bilgisayar anahtarı doğrulanmadan önce özel hazırlanmış bir imza gönderebiliyordu. Herkesin güncellemesi önerilir.

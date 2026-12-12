@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal 使用条款', 'iTerminal 和 iTerminal Pro 的使
 <p>如果你从 App Store 或 Mac App Store 获取本应用，则适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议</a>，本条款在不与其冲突的范围内同时适用。购买、续订、取消和退款由 Apple 处理。</p>
 
 <h2>2. 网站版本与许可</h2>
-<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人解锁 Pro 功能：仅限本网站的 Mac 版，适用于登录其本人 iCloud 账户的自有 Mac，以及其自有的、未登录 iCloud 的最多 5 台 Mac。它不会解锁 App Store 版本中的 Pro。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
+<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人解锁 Pro 功能：仅限本网站的 Mac 版，适用于登录其本人 iCloud 账户的自有 Mac，以及其自有的、未登录 iCloud 的最多 5 台 Mac。在 App Store 版本中，购买者使用购买时的邮箱登录即可获得 Pro。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
 
 <h2>3. 在本网站购买</h2>
 <p>我们的订单流程由我们的在线经销商 Paddle.com 负责。Paddle.com 是本网站所有订单的记录商家（Merchant of Record）。Paddle 负责处理所有客户咨询和退货。在本网站的购买还须遵守 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 买家条款</a>。价格在结账时显示，含适用税费。</p>
@@ -163,6 +163,7 @@ PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据�
 <p><b>Claude Code 和“在 Claude 中提问”（可选）：</b>如果你选择 Claude Code，请求及其所需的终端输出会交给你服务器上（或本网站版本中你 Mac 上）的 Claude Code 程序，由它以你自己的 Claude 账户发送给 Anthropic。“在 Claude 中提问”会先显示请求供你检查和编辑，然后复制它并打开 Claude 应用或 claude.ai：在你粘贴并点按发送之前，任何内容都不会离开你的设备。终端输出绝不会放进链接。</p>
 <p><b>在 App Store 购买：</b>订阅和购买由 Apple 处理。开发者不会收到付款信息或个人信息。</p>
 <p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用会将许可证密钥和一个匿名代码（你的 iCloud 用户标识符的单向哈希；在未登录 iCloud 的 Mac 上则为硬件标识符的单向哈希）发送到我们位于 Cloudflare 的许可证服务器。服务器通过 Paddle 验证密钥，并将这些代码与订单号一起保存，用于了解该购买用于哪个 iCloud 账户和哪些 Mac；不会发送其他任何数据。密钥还会保存在你的 iCloud 中，以便你的其他设备获得 Pro。</p>
+<p><b>在 App Store 版本中登录 Pro（可选）：</b>如果你在本网站购买了 Pro，可以在 iPhone、iPad 和 Mac App Store 版本中使用购买时的邮箱登录。App 会把该邮箱发送到我们位于 Cloudflare 的许可证服务器，服务器在 Paddle 中查找你的购买记录，并通过邮件服务 Resend 发送一次性验证码（适用 <a href="https://resend.com/legal/privacy-policy">Resend 隐私政策</a>）。服务器不保存邮箱的副本，只保存其单向哈希以及最近一天内验证码的发送时间，用于限制邮件数量。输入验证码后，服务器会按上文所述，将你的 iCloud 账户（未登录 iCloud 时为设备）的匿名代码与订单号一起保存。IP 地址仅用于限制请求次数，不会被保存。</p>
 <p><b>Mac 上的本地终端：</b>命令和输出保留在你的 Mac 上，本应用不会将其发送到任何地方。</p>
 <p><b>儿童：</b>本应用不会有意收集任何人的信息，包括儿童。</p>
 <p><b>删除数据：</b>在应用中删除主机和密钥，或删除应用以清除设备上的全部内容。iCloud 中的数据可在应用的同步设置或你的 iCloud 设置中删除。</p>
@@ -187,7 +188,7 @@ PAGES['support/'] = ('iTerminal 支持', '适用于 Mac、iPhone 和 iPad 的 iT
 DOWNLOAD = '下载 Mac 版'
 DOWNLOAD_NOTE = '版本 {v} · macOS 15 或更高版本 · Apple 芯片和 Intel'
 BUY = '购买'
-BUYNOTE = '这些按钮适用于本网站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，请在 App 内购买。在此购买的 Pro 仅适用于本网站的 Mac 版本，不会解锁 App Store 版本中的 Pro。'
+BUYNOTE = '这些按钮适用于本网站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，请在 App 内购买。在此购买的 Pro 也适用于这些版本：在 App 中轻点“已有 iTerminal Pro？登录”，然后输入购买时使用的邮箱。'
 PLANS = ['按月', '按年', '终身']
 THANKS = {
     'loading': '正在获取许可证密钥…',

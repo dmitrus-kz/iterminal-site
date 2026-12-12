@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal 使用條款', 'iTerminal 和 iTerminal Pro 的使
 <p>如果你從 App Store 或 Mac App Store 取得本 App，則適用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">授權應用程式終端使用者授權合約</a>，本條款在不與其牴觸的範圍內一併適用。購買、續訂、取消與退款由 Apple 處理。</p>
 
 <h2>2. 網站版本與授權</h2>
-<p>對於從本網站下載的 Mac 版，我們授予你個人、非專屬、不可轉讓的授權，可在你擁有或管理的 Mac 上安裝並使用本 App。免費版本無需授權碼即可使用。Pro 授權碼可為購買者本人解鎖 Pro 功能：僅限本網站的 Mac 版，適用於登入其本人 iCloud 帳號的自有 Mac，以及其自有的、未登入 iCloud 的最多 5 台 Mac。它不會解鎖 App Store 版本中的 Pro。你不得轉售、公開分享、出租或再授權授權碼，也不得移除或規避授權檢查。本 App 為授權使用而非出售；未明確授予的一切權利均由我們保留。</p>
+<p>對於從本網站下載的 Mac 版，我們授予你個人、非專屬、不可轉讓的授權，可在你擁有或管理的 Mac 上安裝並使用本 App。免費版本無需授權碼即可使用。Pro 授權碼可為購買者本人解鎖 Pro 功能：僅限本網站的 Mac 版，適用於登入其本人 iCloud 帳號的自有 Mac，以及其自有的、未登入 iCloud 的最多 5 台 Mac。在 App Store 版本中，購買者使用購買時的電子郵件登入即可取得 Pro。你不得轉售、公開分享、出租或再授權授權碼，也不得移除或規避授權檢查。本 App 為授權使用而非出售；未明確授予的一切權利均由我們保留。</p>
 
 <h2>3. 在本網站購買</h2>
 <p>我們的訂購流程由我們的線上經銷商 Paddle.com 負責。Paddle.com 是本網站所有訂單的登記商家（Merchant of Record）。Paddle 負責處理所有客戶詢問與退貨。在本網站的購買亦須遵守 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 買方條款</a>。價格於結帳時顯示，含適用稅金。</p>
@@ -163,6 +163,7 @@ PAGES['privacy/'] = ('iTerminal 隱私權政策', 'iTerminal 不蒐集任何資�
 <p><b>Claude Code 和「在 Claude 中提問」（選用）：</b>如果你選擇 Claude Code，請求及其所需的終端機輸出會交給你伺服器上（或本網站版本中你 Mac 上）的 Claude Code 程式，由它以你自己的 Claude 帳號傳送給 Anthropic。「在 Claude 中提問」會先顯示請求讓你檢查和編輯，然後拷貝它並開啟 Claude App 或 claude.ai：在你貼上並點一下傳送之前，任何內容都不會離開你的裝置。終端機輸出絕不會放進連結。</p>
 <p><b>在 App Store 購買：</b>訂閱與購買由 Apple 處理。開發者不會收到付款資訊或個人資訊。</p>
 <p><b>在本網站購買（Mac 版）：</b>訂單由我們的經銷商、登記商家（Merchant of Record）Paddle.com 依 <a href="https://www.paddle.com/legal/privacy">Paddle 隱私權政策</a>處理。付款資訊由 Paddle 蒐集，我們永遠不會看到。Paddle 會與我們分享提供及支援你的授權所需的資訊：你的姓名、電子郵件地址、國家或地區、購買內容和授權碼。我們僅將其用於此目的及回覆你的支援請求。本 App 會將授權碼和一個匿名代碼（你的 iCloud 使用者識別碼的單向雜湊；在未登入 iCloud 的 Mac 上則為硬體識別碼的單向雜湊）傳送到我們位於 Cloudflare 的授權伺服器。伺服器透過 Paddle 驗證授權碼，並將這些代碼與訂單編號一併保存，用於了解該購買項目用於哪個 iCloud 帳號和哪些 Mac；不會傳送其他任何資料。授權碼也會保存在你的 iCloud 中，讓你的其他裝置取得 Pro。</p>
+<p><b>在 App Store 版本中登入 Pro（選用）：</b>如果你在本網站購買了 Pro，可以在 iPhone、iPad 和 Mac App Store 版本中使用購買時的電子郵件登入。App 會將該電子郵件傳送到我們位於 Cloudflare 的授權伺服器，伺服器在 Paddle 中查找你的購買紀錄，並透過郵件服務 Resend 寄送一次性驗證碼（適用 <a href="https://resend.com/legal/privacy-policy">Resend 隱私權政策</a>）。伺服器不保存電子郵件的副本，只保存其單向雜湊以及最近一天內驗證碼的寄送時間，用於限制郵件數量。輸入驗證碼後，伺服器會依上文所述，將你的 iCloud 帳號（未登入 iCloud 時為裝置）的匿名代碼與訂單編號一併保存。IP 位址僅用於限制請求次數，不會被保存。</p>
 <p><b>Mac 上的本機終端機：</b>指令和輸出會留在你的 Mac 上，本 App 不會將其傳送到任何地方。</p>
 <p><b>兒童：</b>本 App 不會刻意蒐集任何人的資訊，包括兒童。</p>
 <p><b>刪除資料：</b>在 App 中刪除主機和密鑰，或刪除 App 以清除裝置上的所有內容。iCloud 中的資料可在 App 的同步設定或你的 iCloud 設定中刪除。</p>
@@ -187,7 +188,7 @@ PAGES['support/'] = ('iTerminal 支援', '適用於 Mac、iPhone 和 iPad 的 iT
 DOWNLOAD = '下載 Mac 版'
 DOWNLOAD_NOTE = '版本 {v} · macOS 15 或以上版本 · Apple 晶片與 Intel'
 BUY = '購買'
-BUYNOTE = '這些按鈕適用於本網站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，請在 App 內購買。在此購買的 Pro 僅適用於本網站的 Mac 版本，不會解鎖 App Store 版本中的 Pro。'
+BUYNOTE = '這些按鈕適用於本網站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，請在 App 內購買。在此購買的 Pro 也適用於這些版本：在 App 中點一下「已有 iTerminal Pro？登入」，然後輸入購買時使用的電子郵件。'
 PLANS = ['按月', '按年', '終身']
 THANKS = {
     'loading': '正在取得授權碼…',

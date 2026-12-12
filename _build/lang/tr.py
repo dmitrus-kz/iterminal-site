@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('iTerminal Fiyatları', 'iTerminal’e ücretsiz başlayın
 
 PAGES['terms/'] = ('iTerminal Kullanım Koşulları', 'iTerminal ve iTerminal Pro kullanım ve lisans koşulları.', '''
 <h1>Kullanım Koşulları</h1>
-<p class="muted">Mac, iPhone ve iPad için iTerminal · Son güncelleme: 2 Aralık 2026</p>
+<p class="muted">Mac, iPhone ve iPad için iTerminal · Son güncelleme: 12 Aralık 2026</p>
 
 <p>Bu koşullar, Kazakistan’da bireysel bir geliştirici olan Dmitriy Ussov tarafından iTerminal adıyla geliştirilen iTerminal ve iTerminal Pro (“uygulama”) için geçerlidir (“biz”). Uygulamayı indirerek, yükleyerek veya kullanarak bu koşulları kabul etmiş olursunuz. Kabul etmiyorsanız uygulamayı kullanmayın.</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal Kullanım Koşulları', 'iTerminal ve iTerminal Pr
 <p>Uygulamayı App Store’dan veya Mac App Store’dan edindiyseniz Apple’ın <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Lisanslı Uygulama Son Kullanıcı Lisans Sözleşmesi</a> geçerlidir; bu koşullar da onunla çelişmediği ölçüde uygulanır. Satın alımlar, yenilemeler, iptaller ve iadeler Apple tarafından yürütülür.</p>
 
 <h2>2. Web sitesi sürümü ve lisans</h2>
-<p>Bu web sitesinden indirilen Mac sürümü için size, sahip olduğunuz veya kontrol ettiğiniz Mac’lerde uygulamayı yükleyip kullanmanız için kişisel, münhasır olmayan, devredilemez bir lisans veririz. Ücretsiz sürüm lisans anahtarı olmadan kullanılabilir. Pro lisans anahtarı, onu satın alan kişi için Pro özelliklerinin kilidini açar: kendi iCloud hesabıyla giriş yaptığı tüm aygıtlarında ve iCloud’a giriş yapılmamış, kendisine ait en fazla 5 Mac’te. Lisans anahtarlarını yeniden satamaz, herkese açık paylaşamaz, kiralayamaz veya alt lisanslayamazsınız; lisans denetimlerini kaldıramaz veya atlatamazsınız. Uygulama satılmaz, lisanslanır; açıkça verilmeyen tüm haklar bize aittir.</p>
+<p>Bu web sitesinden indirilen Mac sürümü için size, sahip olduğunuz veya kontrol ettiğiniz Mac’lerde uygulamayı yükleyip kullanmanız için kişisel, münhasır olmayan, devredilemez bir lisans veririz. Ücretsiz sürüm lisans anahtarı olmadan kullanılabilir. Pro lisans anahtarı, onu satın alan kişi için Pro özelliklerinin kilidini açar: bu web sitesindeki Mac sürümünde, kendi iCloud hesabıyla giriş yaptığı Mac’lerinde ve iCloud’a giriş yapılmamış, kendisine ait en fazla 5 Mac’te. App Store sürümlerinde Pro’nun kilidini açmaz. Lisans anahtarlarını yeniden satamaz, herkese açık paylaşamaz, kiralayamaz veya alt lisanslayamazsınız; lisans denetimlerini kaldıramaz veya atlatamazsınız. Uygulama satılmaz, lisanslanır; açıkça verilmeyen tüm haklar bize aittir.</p>
 
 <h2>3. Bu web sitesindeki satın alımlar</h2>
 <p>Sipariş sürecimiz çevrimiçi satıcımız Paddle.com tarafından yürütülür. Paddle.com, sitemizdeki tüm siparişlerin Merchant of Record’udur. Tüm müşteri hizmetleri taleplerini Paddle karşılar ve iadeleri yönetir. Web sitesindeki satın alımlar ayrıca <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle Alıcı Koşulları</a>’na tabidir. Fiyatlar ödeme sırasında geçerli vergilerle birlikte gösterilir.</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('iTerminal Destek', 'Mac, iPhone ve iPad’de iTerminal iç
 DOWNLOAD = 'Mac için indir'
 DOWNLOAD_NOTE = 'Sürüm {v} · macOS 15 veya sonrası · Apple Silicon ve Intel'
 BUY = 'Satın al'
-BUYNOTE = 'Bu düğmeler bu web sitesindeki Mac sürümü içindir. iPhone, iPad ve Mac App Store’da uygulama içinden satın alın. Buradan satın alınan Pro, aynı iCloud hesabıyla giriş yapılmış aygıtlarda o sürümlerde de çalışır.'
+BUYNOTE = 'Bu düğmeler bu web sitesindeki Mac sürümü içindir. iPhone, iPad ve Mac App Store’da uygulama içinden satın alın. Buradan satın alınan Pro yalnızca bu web sitesindeki Mac sürümünde çalışır; App Store sürümlerinde Pro’nun kilidini açmaz.'
 PLANS = ['Aylık', 'Yıllık', 'Ömür boyu']
 THANKS = {
     'loading': 'Lisans anahtarınız alınıyor…',

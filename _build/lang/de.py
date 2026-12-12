@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('iTerminal Preise', 'iTerminal ist kostenlos zum Start. iTe
 
 PAGES['terms/'] = ('iTerminal Nutzungsbedingungen', 'Nutzungs- und Lizenzbedingungen für iTerminal und iTerminal Pro.', '''
 <h1>Nutzungsbedingungen</h1>
-<p class="muted">iTerminal für Mac, iPhone und iPad · Zuletzt aktualisiert: 2. Dezember 2026</p>
+<p class="muted">iTerminal für Mac, iPhone und iPad · Zuletzt aktualisiert: 12. Dezember 2026</p>
 
 <p>Diese Bedingungen gelten für iTerminal und iTerminal Pro („die App“), entwickelt von Dmitriy Ussov, einem Einzelentwickler in Kasachstan, unter dem Namen iTerminal („wir“). Indem du die App herunterlädst, installierst oder nutzt, stimmst du ihnen zu. Wenn du nicht zustimmst, nutze die App nicht.</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal Nutzungsbedingungen', 'Nutzungs- und Lizenzbedingu
 <p>Wenn du die App aus dem App Store oder dem Mac App Store hast, gilt Apples <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Endbenutzer-Lizenzvertrag für lizenzierte Apps</a>, zusammen mit diesen Bedingungen, soweit sie ihm nicht widersprechen. Käufe, Verlängerungen, Kündigungen und Erstattungen wickelt Apple ab.</p>
 
 <h2>2. Website-Version und Lizenz</h2>
-<p>Für die von dieser Website geladene Mac-Version gewähren wir dir eine persönliche, nicht ausschließliche, nicht übertragbare Lizenz, die App auf Macs zu installieren und zu nutzen, die dir gehören oder die du verwaltest. Die kostenlose Version kann ohne Lizenzschlüssel genutzt werden. Ein Pro-Lizenzschlüssel schaltet Pro-Funktionen für die Person frei, die ihn gekauft hat: auf allen ihren Geräten, die bei ihrem eigenen iCloud-Account angemeldet sind, und auf bis zu 5 ihrer eigenen Macs, die nicht bei iCloud angemeldet sind. Du darfst Lizenzschlüssel nicht weiterverkaufen, öffentlich teilen, vermieten oder unterlizenzieren und keine Lizenzprüfungen entfernen oder umgehen. Die App wird lizenziert, nicht verkauft; alle nicht ausdrücklich eingeräumten Rechte bleiben bei uns.</p>
+<p>Für die von dieser Website geladene Mac-Version gewähren wir dir eine persönliche, nicht ausschließliche, nicht übertragbare Lizenz, die App auf Macs zu installieren und zu nutzen, die dir gehören oder die du verwaltest. Die kostenlose Version kann ohne Lizenzschlüssel genutzt werden. Ein Pro-Lizenzschlüssel schaltet Pro-Funktionen für die Person frei, die ihn gekauft hat: in der Mac-Version von dieser Website, auf ihren Macs, die bei ihrem eigenen iCloud-Account angemeldet sind, und auf bis zu 5 ihrer eigenen Macs, die nicht bei iCloud angemeldet sind. In den App Store-Versionen schaltet er Pro nicht frei. Du darfst Lizenzschlüssel nicht weiterverkaufen, öffentlich teilen, vermieten oder unterlizenzieren und keine Lizenzprüfungen entfernen oder umgehen. Die App wird lizenziert, nicht verkauft; alle nicht ausdrücklich eingeräumten Rechte bleiben bei uns.</p>
 
 <h2>3. Käufe auf dieser Website</h2>
 <p>Unser Bestellvorgang wird von unserem Online-Händler Paddle.com abgewickelt. Paddle.com ist der Merchant of Record für alle Bestellungen auf unserer Website. Paddle beantwortet alle Kundenanfragen und wickelt Rückgaben ab. Für Käufe auf der Website gelten außerdem die <a href="https://www.paddle.com/legal/checkout-buyer-terms">Käuferbedingungen von Paddle</a>. Die Preise werden beim Bezahlen einschließlich anfallender Steuern angezeigt.</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('iTerminal Support', 'Hilfe und Kontakt für iTerminal auf 
 DOWNLOAD = 'Für Mac laden'
 DOWNLOAD_NOTE = 'Version {v} · macOS 15 oder neuer · Apple Silicon und Intel'
 BUY = 'Kaufen'
-BUYNOTE = 'Diese Buttons gelten für die Mac-Version von dieser Website. Auf iPhone, iPad und im Mac App Store kaufst du in der App. Hier gekauftes Pro funktioniert auch in diesen Versionen, auf Geräten, die beim selben iCloud-Account angemeldet sind.'
+BUYNOTE = 'Diese Buttons gelten für die Mac-Version von dieser Website. Auf iPhone, iPad und im Mac App Store kaufst du in der App. Hier gekauftes Pro funktioniert nur in der Mac-Version von dieser Website; in den App Store-Versionen schaltet es Pro nicht frei.'
 PLANS = ['Monatlich', 'Jährlich', 'Lifetime']
 THANKS = {
     'loading': 'Lizenzschlüssel wird abgerufen…',

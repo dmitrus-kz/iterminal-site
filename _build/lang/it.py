@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('Prezzi di iTerminal', 'iTerminal è gratis per iniziare. i
 
 PAGES['terms/'] = ('Termini di utilizzo di iTerminal', 'Termini di utilizzo e di licenza di iTerminal e iTerminal Pro.', '''
 <h1>Termini di utilizzo</h1>
-<p class="muted">iTerminal per Mac, iPhone e iPad · Ultimo aggiornamento: 2 dicembre 2026</p>
+<p class="muted">iTerminal per Mac, iPhone e iPad · Ultimo aggiornamento: 12 dicembre 2026</p>
 
 <p>Questi termini si applicano a iTerminal e iTerminal Pro («l’app»), realizzati da Dmitriy Ussov, sviluppatore individuale in Kazakistan, con il nome iTerminal («noi»). Scaricando, installando o usando l’app li accetti. Se non li accetti, non usare l’app.</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('Termini di utilizzo di iTerminal', 'Termini di utilizzo e di
 <p>Se hai ottenuto l’app dall’App Store o dal Mac App Store, si applica il <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contratto di licenza per l’utente finale delle applicazioni concesse in licenza</a> di Apple, insieme a questi termini dove non sono in contrasto con esso. Acquisti, rinnovi, annullamenti e rimborsi sono gestiti da Apple.</p>
 
 <h2>2. Versione del sito e licenza</h2>
-<p>Per la versione Mac scaricata da questo sito ti concediamo una licenza personale, non esclusiva e non trasferibile per installare e usare l’app sui Mac di tua proprietà o sotto il tuo controllo. La versione gratuita può essere usata senza chiave di licenza. Una chiave di licenza Pro sblocca le funzioni Pro per la persona che l’ha acquistata: su tutti i suoi dispositivi che hanno effettuato l’accesso al suo account iCloud e su un massimo di 5 suoi Mac che non hanno effettuato l’accesso a iCloud. Non puoi rivendere, condividere pubblicamente, noleggiare o concedere in sublicenza le chiavi, né rimuovere o aggirare i controlli di licenza. L’app è concessa in licenza, non venduta; ci riserviamo tutti i diritti non espressamente concessi.</p>
+<p>Per la versione Mac scaricata da questo sito ti concediamo una licenza personale, non esclusiva e non trasferibile per installare e usare l’app sui Mac di tua proprietà o sotto il tuo controllo. La versione gratuita può essere usata senza chiave di licenza. Una chiave di licenza Pro sblocca le funzioni Pro per la persona che l’ha acquistata: nella versione Mac di questo sito, sui suoi Mac che hanno effettuato l’accesso al suo account iCloud e su un massimo di 5 suoi Mac che non hanno effettuato l’accesso a iCloud. Non sblocca Pro nelle versioni dell’App Store. Non puoi rivendere, condividere pubblicamente, noleggiare o concedere in sublicenza le chiavi, né rimuovere o aggirare i controlli di licenza. L’app è concessa in licenza, non venduta; ci riserviamo tutti i diritti non espressamente concessi.</p>
 
 <h2>3. Acquisti su questo sito</h2>
 <p>Il nostro processo di ordine è gestito dal nostro rivenditore online Paddle.com. Paddle.com è il Merchant of Record per tutti gli ordini sul nostro sito. Paddle gestisce tutte le richieste dei clienti e i resi. Gli acquisti sul sito sono soggetti anche ai <a href="https://www.paddle.com/legal/checkout-buyer-terms">Termini per gli acquirenti di Paddle</a>. I prezzi sono mostrati al pagamento, comprese le imposte applicabili.</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('Assistenza iTerminal', 'Aiuto e contatti per iTerminal su 
 DOWNLOAD = 'Scarica per Mac'
 DOWNLOAD_NOTE = 'Versione {v} · macOS 15 o versioni successive · Apple Silicon e Intel'
 BUY = 'Acquista'
-BUYNOTE = 'Questi pulsanti sono per la versione Mac di questo sito. Su iPhone, iPad e nel Mac App Store acquista dall’app. Il Pro acquistato qui funziona anche in quelle versioni, sui dispositivi che hanno effettuato l’accesso allo stesso account iCloud.'
+BUYNOTE = 'Questi pulsanti sono per la versione Mac di questo sito. Su iPhone, iPad e nel Mac App Store acquista dall’app. Il Pro acquistato qui funziona solo nella versione Mac di questo sito; non sblocca Pro nelle versioni dell’App Store.'
 PLANS = ['Mensile', 'Annuale', 'A vita']
 THANKS = {
     'loading': 'Recupero della chiave di licenza…',

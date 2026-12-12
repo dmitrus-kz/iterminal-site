@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('iTerminal 价格', 'iTerminal 可免费开始使用。iTer
 
 PAGES['terms/'] = ('iTerminal 使用条款', 'iTerminal 和 iTerminal Pro 的使用条款与许可条款。', '''
 <h1>使用条款</h1>
-<p class="muted">适用于 Mac、iPhone 和 iPad 的 iTerminal · 最后更新：2026 年 12 月 2 日</p>
+<p class="muted">适用于 Mac、iPhone 和 iPad 的 iTerminal · 最后更新：2026 年 12 月 12 日</p>
 
 <p>本条款适用于由哈萨克斯坦个人开发者 Dmitriy Ussov 以 iTerminal 名义开发的 iTerminal 和 iTerminal Pro（"本应用"）（"我们"）。下载、安装或使用本应用即表示你同意本条款。如果你不同意，请不要使用本应用。</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal 使用条款', 'iTerminal 和 iTerminal Pro 的使
 <p>如果你从 App Store 或 Mac App Store 获取本应用，则适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议</a>，本条款在不与其冲突的范围内同时适用。购买、续订、取消和退款由 Apple 处理。</p>
 
 <h2>2. 网站版本与许可</h2>
-<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人解锁 Pro 功能：适用于登录其本人 iCloud 账户的所有设备，以及其自有的、未登录 iCloud 的最多 5 台 Mac。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
+<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人解锁 Pro 功能：仅限本网站的 Mac 版，适用于登录其本人 iCloud 账户的自有 Mac，以及其自有的、未登录 iCloud 的最多 5 台 Mac。它不会解锁 App Store 版本中的 Pro。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
 
 <h2>3. 在本网站购买</h2>
 <p>我们的订单流程由我们的在线经销商 Paddle.com 负责。Paddle.com 是本网站所有订单的记录商家（Merchant of Record）。Paddle 负责处理所有客户咨询和退货。在本网站的购买还须遵守 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 买家条款</a>。价格在结账时显示，含适用税费。</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('iTerminal 支持', '适用于 Mac、iPhone 和 iPad 的 iT
 DOWNLOAD = '下载 Mac 版'
 DOWNLOAD_NOTE = '版本 {v} · macOS 15 或更高版本 · Apple 芯片和 Intel'
 BUY = '购买'
-BUYNOTE = '这些按钮适用于本网站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，请在 App 内购买。在此购买的 Pro 也适用于这些版本，只要设备登录的是同一个 iCloud 账户。'
+BUYNOTE = '这些按钮适用于本网站的 Mac 版本。在 iPhone、iPad 和 Mac App Store 版本中，请在 App 内购买。在此购买的 Pro 仅适用于本网站的 Mac 版本，不会解锁 App Store 版本中的 Pro。'
 PLANS = ['按月', '按年', '终身']
 THANKS = {
     'loading': '正在获取许可证密钥…',

@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('Tarifs d’iTerminal', 'iTerminal est gratuit pour commenc
 
 PAGES['terms/'] = ('Conditions d’utilisation d’iTerminal', 'Conditions d’utilisation et de licence d’iTerminal et d’iTerminal Pro.', '''
 <h1>Conditions d’utilisation</h1>
-<p class="muted">iTerminal pour Mac, iPhone et iPad · Dernière mise à jour : 2 décembre 2026</p>
+<p class="muted">iTerminal pour Mac, iPhone et iPad · Dernière mise à jour : 12 décembre 2026</p>
 
 <p>Ces conditions s’appliquent à iTerminal et iTerminal Pro (« l’app »), développés par Dmitriy Ussov, développeur indépendant au Kazakhstan, sous le nom d’iTerminal (« nous »). En téléchargeant, en installant ou en utilisant l’app, vous les acceptez. Si vous ne les acceptez pas, n’utilisez pas l’app.</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('Conditions d’utilisation d’iTerminal', 'Conditions d’u
 <p>Si vous avez obtenu l’app sur l’App Store ou le Mac App Store, le <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrat de licence utilisateur final des applications sous licence</a> d’Apple s’applique, ainsi que ces conditions dans la mesure où elles ne le contredisent pas. Apple gère les achats, renouvellements, résiliations et remboursements.</p>
 
 <h2>2. Version du site et licence</h2>
-<p>Pour la version Mac téléchargée depuis ce site, nous vous accordons une licence personnelle, non exclusive et non transférable pour installer et utiliser l’app sur les Mac que vous possédez ou contrôlez. La version gratuite peut être utilisée sans clé de licence. Une clé de licence Pro débloque les fonctionnalités Pro pour la personne qui l’a achetée : sur tous ses appareils connectés à son propre compte iCloud, et sur 5 de ses propres Mac non connectés à iCloud au maximum. Vous ne pouvez pas revendre, partager publiquement, louer ou sous-licencier des clés de licence, ni supprimer ou contourner les vérifications de licence. L’app est concédée sous licence, et non vendue ; nous conservons tous les droits qui ne sont pas expressément accordés.</p>
+<p>Pour la version Mac téléchargée depuis ce site, nous vous accordons une licence personnelle, non exclusive et non transférable pour installer et utiliser l’app sur les Mac que vous possédez ou contrôlez. La version gratuite peut être utilisée sans clé de licence. Une clé de licence Pro débloque les fonctionnalités Pro pour la personne qui l’a achetée : dans la version Mac de ce site, sur ses Mac connectés à son propre compte iCloud, et sur 5 de ses propres Mac non connectés à iCloud au maximum. Elle ne débloque pas Pro dans les versions de l’App Store. Vous ne pouvez pas revendre, partager publiquement, louer ou sous-licencier des clés de licence, ni supprimer ou contourner les vérifications de licence. L’app est concédée sous licence, et non vendue ; nous conservons tous les droits qui ne sont pas expressément accordés.</p>
 
 <h2>3. Achats sur ce site</h2>
 <p>Notre processus de commande est assuré par notre revendeur en ligne Paddle.com. Paddle.com est le Merchant of Record pour toutes les commandes passées sur notre site. Paddle traite toutes les demandes du service client et gère les retours. Les achats sur le site sont également soumis aux <a href="https://www.paddle.com/legal/checkout-buyer-terms">Conditions acheteur de Paddle</a>. Les prix sont affichés au paiement, taxes applicables comprises.</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('Assistance iTerminal', 'Aide et contact pour iTerminal sur
 DOWNLOAD = 'Télécharger pour Mac'
 DOWNLOAD_NOTE = 'Version {v} · macOS 15 ou version ultérieure · Apple Silicon et Intel'
 BUY = 'Acheter'
-BUYNOTE = 'Ces boutons concernent la version Mac de ce site. Sur iPhone, iPad et dans le Mac App Store, achetez dans l’app. Pro acheté ici fonctionne aussi dans ces versions, sur les appareils connectés au même compte iCloud.'
+BUYNOTE = 'Ces boutons concernent la version Mac de ce site. Sur iPhone, iPad et dans le Mac App Store, achetez dans l’app. Pro acheté ici fonctionne uniquement dans la version Mac de ce site ; il ne débloque pas Pro dans les versions de l’App Store.'
 PLANS = ['Mensuel', 'Annuel', 'À vie']
 THANKS = {
     'loading': 'Récupération de votre clé de licence…',

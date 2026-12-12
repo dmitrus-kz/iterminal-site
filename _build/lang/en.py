@@ -96,7 +96,7 @@ PAGES['pricing/'] = ('iTerminal Pricing', 'iTerminal is free to start. iTerminal
 
 PAGES['terms/'] = ('iTerminal Terms of Use', 'Terms of use and license terms for iTerminal and iTerminal Pro.', '''
 <h1>Terms of Use</h1>
-<p class="muted">iTerminal for Mac, iPhone and iPad · Last updated: 2 December 2026</p>
+<p class="muted">iTerminal for Mac, iPhone and iPad · Last updated: 12 December 2026</p>
 
 <p>These terms apply to iTerminal and iTerminal Pro (“the app”), made by Dmitriy Ussov, an individual developer in Kazakhstan, trading as iTerminal (“we”, “us”). By downloading, installing or using the app you agree to them. If you don't agree, don't use the app.</p>
 
@@ -104,7 +104,7 @@ PAGES['terms/'] = ('iTerminal Terms of Use', 'Terms of use and license terms for
 <p>If you got the app from the App Store or the Mac App Store, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> applies, together with these terms where they don't conflict with it. Purchases, renewals, cancellations and refunds are handled by Apple.</p>
 
 <h2>2. Website version and license</h2>
-<p>For the Mac version downloaded from this website we grant you a personal, non-exclusive, non-transferable license to install and use the app on Macs you own or control. The free version may be used without a license key. A Pro license key unlocks Pro features for the person who bought it: on all their devices signed in to their own iCloud account, and on up to 5 of their own Macs that are not signed in to iCloud. You may not resell, share publicly, rent or sublicense license keys, or remove or work around license checks. The app is licensed, not sold; we keep all rights not expressly granted.</p>
+<p>For the Mac version downloaded from this website we grant you a personal, non-exclusive, non-transferable license to install and use the app on Macs you own or control. The free version may be used without a license key. A Pro license key unlocks Pro features for the person who bought it: in the Mac version from this website, on their Macs signed in to their own iCloud account, and on up to 5 of their own Macs that are not signed in to iCloud. It does not unlock Pro in the App Store versions. You may not resell, share publicly, rent or sublicense license keys, or remove or work around license checks. The app is licensed, not sold; we keep all rights not expressly granted.</p>
 
 <h2>3. Purchases on this website</h2>
 <p>Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our website orders. Paddle provides all customer service inquiries and handles returns. Buying from the website is also subject to <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle's Buyer Terms</a>. Prices are shown at checkout, including applicable taxes.</p>
@@ -188,7 +188,7 @@ PAGES['support/'] = ('iTerminal Support', 'Help and contact for iTerminal on Mac
 DOWNLOAD = 'Download for Mac'
 DOWNLOAD_NOTE = 'Version {v} · macOS 15 or later · Apple silicon and Intel'
 BUY = 'Buy'
-BUYNOTE = 'These buttons are for the Mac version from this website. On iPhone, iPad and the Mac App Store, buy inside the app. Pro bought here also works in those versions, on devices signed in to the same iCloud account.'
+BUYNOTE = 'These buttons are for the Mac version from this website. On iPhone, iPad and the Mac App Store, buy inside the app. Pro bought here works only in the Mac version from this website; it does not unlock Pro in the App Store versions.'
 PLANS = ['Monthly', 'Yearly', 'Lifetime']
 THANKS = {
     'loading': 'Getting your license key…',

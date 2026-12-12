@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('Precios de iTerminal', 'iTerminal es gratis para empezar. 
 
 PAGES['terms/'] = ('Términos de uso de iTerminal', 'Términos de uso y de licencia de iTerminal e iTerminal Pro.', '''
 <h1>Términos de uso</h1>
-<p class="muted">iTerminal para Mac, iPhone y iPad · Última actualización: 2 de diciembre de 2026</p>
+<p class="muted">iTerminal para Mac, iPhone y iPad · Última actualización: 12 de diciembre de 2026</p>
 
 <p>Estos términos se aplican a iTerminal e iTerminal Pro («la app»), creados por Dmitriy Ussov, desarrollador individual en Kazajistán, con el nombre comercial iTerminal («nosotros»). Al descargar, instalar o usar la app, los aceptas. Si no estás de acuerdo, no uses la app.</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('Términos de uso de iTerminal', 'Términos de uso y de licen
 <p>Si obtuviste la app en el App Store o en el Mac App Store, se aplica el <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Contrato de licencia de usuario final de aplicaciones con licencia</a> de Apple, junto con estos términos en lo que no lo contradigan. Apple gestiona las compras, renovaciones, cancelaciones y reembolsos.</p>
 
 <h2>2. Versión de la web y licencia</h2>
-<p>Para la versión para Mac descargada de esta web te concedemos una licencia personal, no exclusiva e intransferible para instalar y usar la app en los Mac que poseas o controles. La versión gratuita puede usarse sin clave de licencia. Una clave de licencia Pro desbloquea las funciones Pro para la persona que la compró: en todos sus dispositivos con sesión iniciada en su propia cuenta de iCloud y en hasta 5 de sus propios Mac sin sesión iniciada en iCloud. No puedes revender, compartir públicamente, alquilar ni sublicenciar claves de licencia, ni eliminar o eludir las comprobaciones de licencia. La app se licencia, no se vende; nos reservamos todos los derechos no concedidos expresamente.</p>
+<p>Para la versión para Mac descargada de esta web te concedemos una licencia personal, no exclusiva e intransferible para instalar y usar la app en los Mac que poseas o controles. La versión gratuita puede usarse sin clave de licencia. Una clave de licencia Pro desbloquea las funciones Pro para la persona que la compró: en la versión para Mac de esta web, en sus Mac con sesión iniciada en su propia cuenta de iCloud y en hasta 5 de sus propios Mac sin sesión iniciada en iCloud. No desbloquea Pro en las versiones del App Store. No puedes revender, compartir públicamente, alquilar ni sublicenciar claves de licencia, ni eliminar o eludir las comprobaciones de licencia. La app se licencia, no se vende; nos reservamos todos los derechos no concedidos expresamente.</p>
 
 <h2>3. Compras en esta web</h2>
 <p>Nuestro proceso de pedidos lo lleva a cabo nuestro revendedor en línea Paddle.com. Paddle.com es el Merchant of Record de todos los pedidos de nuestra web. Paddle atiende todas las consultas de los clientes y gestiona las devoluciones. Las compras en la web también están sujetas a los <a href="https://www.paddle.com/legal/checkout-buyer-terms">Términos para compradores de Paddle</a>. Los precios se muestran al pagar, con los impuestos aplicables.</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('Soporte de iTerminal', 'Ayuda y contacto de iTerminal para
 DOWNLOAD = 'Descargar para Mac'
 DOWNLOAD_NOTE = 'Versión {v} · macOS 15 o posterior · Apple Silicon e Intel'
 BUY = 'Comprar'
-BUYNOTE = 'Estos botones son para la versión para Mac de este sitio web. En iPhone, iPad y el Mac App Store, compra dentro de la app. El Pro comprado aquí también funciona en esas versiones, en dispositivos con sesión iniciada en la misma cuenta de iCloud.'
+BUYNOTE = 'Estos botones son para la versión para Mac de este sitio web. En iPhone, iPad y el Mac App Store, compra dentro de la app. El Pro comprado aquí solo funciona en la versión para Mac de este sitio web; no desbloquea Pro en las versiones del App Store.'
 PLANS = ['Mensual', 'Anual', 'De por vida']
 THANKS = {
     'loading': 'Obteniendo tu clave de licencia…',

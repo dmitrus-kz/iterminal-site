@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('iTerminal 가격', 'iTerminal은 무료로 시작할 수 �
 
 PAGES['terms/'] = ('iTerminal 이용 약관', 'iTerminal 및 iTerminal Pro의 이용 약관과 라이선스 조건.', '''
 <h1>이용 약관</h1>
-<p class="muted">Mac, iPhone, iPad용 iTerminal · 최종 업데이트: 2026년 12월 2일</p>
+<p class="muted">Mac, iPhone, iPad용 iTerminal · 최종 업데이트: 2026년 12월 12일</p>
 
 <p>본 약관은 카자흐스탄의 개인 개발자 Dmitriy Ussov가 iTerminal이라는 이름으로 제공하는 iTerminal 및 iTerminal Pro(이하 "앱")에 적용됩니다(이하 "당사"). 앱을 다운로드, 설치 또는 사용하면 본 약관에 동의하는 것입니다. 동의하지 않으면 앱을 사용하지 마세요.</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal 이용 약관', 'iTerminal 및 iTerminal Pro의 �
 <p>App Store 또는 Mac App Store에서 앱을 받은 경우 Apple의 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">라이선스 응용 프로그램 최종 사용자 사용권 계약</a>이 적용되며, 본 약관은 그와 상충하지 않는 범위에서 함께 적용됩니다. 구입, 갱신, 취소, 환불은 Apple이 처리합니다.</p>
 
 <h2>2. 웹사이트 버전과 라이선스</h2>
-<p>이 웹사이트에서 다운로드한 Mac 버전에 대해, 당사는 귀하가 소유하거나 관리하는 Mac에 앱을 설치하고 사용할 수 있는 개인적, 비독점적, 양도 불가능한 라이선스를 부여합니다. 무료 버전은 라이선스 키 없이 사용할 수 있습니다. Pro 라이선스 키는 이를 구입한 본인에게, 본인의 iCloud 계정으로 로그인한 모든 기기와 iCloud에 로그인하지 않은 본인 소유 Mac 최대 5대에서 Pro 기능을 활성화합니다. 라이선스 키를 재판매, 공개 공유, 대여 또는 재라이선스하거나, 라이선스 확인을 제거하거나 우회해서는 안 됩니다. 앱은 판매가 아니라 사용 허가되며, 명시적으로 부여되지 않은 모든 권리는 당사에 있습니다.</p>
+<p>이 웹사이트에서 다운로드한 Mac 버전에 대해, 당사는 귀하가 소유하거나 관리하는 Mac에 앱을 설치하고 사용할 수 있는 개인적, 비독점적, 양도 불가능한 라이선스를 부여합니다. 무료 버전은 라이선스 키 없이 사용할 수 있습니다. Pro 라이선스 키는 이를 구입한 본인에게, 이 웹사이트의 Mac 버전에서, 본인의 iCloud 계정으로 로그인한 본인의 Mac과 iCloud에 로그인하지 않은 본인 소유 Mac 최대 5대에서 Pro 기능을 활성화합니다. App Store 버전에서는 구입한 사람이 구입한 이메일로 로그인하면 Pro를 사용할 수 있습니다. 라이선스 키를 재판매, 공개 공유, 대여 또는 재라이선스하거나, 라이선스 확인을 제거하거나 우회해서는 안 됩니다. 앱은 판매가 아니라 사용 허가되며, 명시적으로 부여되지 않은 모든 권리는 당사에 있습니다.</p>
 
 <h2>3. 이 웹사이트에서의 구입</h2>
 <p>주문 절차는 온라인 리셀러인 Paddle.com이 진행합니다. Paddle.com은 당사 웹사이트의 모든 주문에 대한 Merchant of Record(판매자)입니다. 모든 고객 문의와 반품은 Paddle이 처리합니다. 웹사이트에서의 구입에는 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 구매자 약관</a>도 적용됩니다. 가격은 결제 시 해당 세금을 포함해 표시됩니다.</p>
@@ -152,7 +152,7 @@ PAGES['refund/'] = ('iTerminal 환불 정책', 'iTerminal Pro 환불: 웹사이�
 
 PAGES['privacy/'] = ('iTerminal 개인정보 처리방침', 'iTerminal은 데이터를 수집하지 않습니다. 계정 없음, 분석 없음, 추적 없음.', '''
 <h1>개인정보 처리방침</h1>
-<p class="muted">iPhone, iPad, Mac용 iTerminal · 최종 업데이트: 2026년 12월 3일</p>
+<p class="muted">iPhone, iPad, Mac용 iTerminal · 최종 업데이트: 2026년 12월 10일</p>
 <p>iTerminal은 SSH 및 SFTP 클라이언트입니다. 데이터가 내 기기에 남도록 설계되었습니다.</p>
 <p><b>수집하는 정보:</b> 개인 데이터는 수집하지 않습니다. iTerminal에는 분석 서비스, 광고, 추적, 계정이 없습니다. 앱은 이 웹사이트에서 구입한 Pro 라이선스를 확인할 때와 이 웹사이트의 Mac 버전에서 업데이트를 확인할 때만 개발자의 서버에 연결합니다. 서버는 IP 주소를 저장하지 않습니다.</p>
 <p><b>기기에 남는 정보:</b> 추가한 서버, 신뢰하는 서버 지문, 설정은 앱의 데이터베이스에 저장됩니다. 암호와 개인 키는 키체인에 저장됩니다. 명령 기록, 서버 메모, 세션 로그, Claude API 키(추가한 경우)는 기기에 남으며, 키는 키체인에 보관됩니다.</p>
@@ -160,6 +160,7 @@ PAGES['privacy/'] = ('iTerminal 개인정보 처리방침', 'iTerminal은 데이
 <p><b>네트워크 연결:</b> 앱은 내가 입력한 서버에만 기기에서 직접 연결하며, Anthropic에는 내 Claude API 키로 AI 어시스턴트를 사용할 때만 연결합니다.</p>
 <p><b>업데이트 및 다운로드(이 웹사이트의 Mac 버전):</b> 앱은 하루에 한 번 정도 Cloudflare에 있는 당사 서버에 이 웹사이트(GitHub Pages에서 호스팅)에 게시된 버전 목록을 요청하며, 사용자가 동의했거나 자동 설치를 켠 경우에만 새 버전을 다운로드합니다. 요청에는 앱 이름과 버전만 포함됩니다. 서버는 사용 중인 사본 수를 대략 알기 위해 이 확인을 날짜와 앱 버전별로 셉니다. 이 웹사이트에서 앱을 다운로드하면 같은 서버가 다운로드(날짜와 파일 이름)를 세고 파일로 연결합니다. 그 밖에는 IP 주소도, 식별자도 저장하지 않습니다. 다른 웹 호스팅과 마찬가지로 Cloudflare와 GitHub는 IP 주소를 볼 수 있습니다. 업데이트 확인은 설정 → 정보에서 끌 수 있습니다.</p>
 <p><b>AI 어시스턴트(선택 사항, iTerminal Pro):</b> Apple Intelligence를 사용하면 요청이 기기에서 처리됩니다. 내 Claude API 키를 추가하면, 어시스턴트를 사용할 때에만 터미널 출력이나 질문한 작업이 내 Anthropic 계정으로 기기에서 Anthropic에 직접 전송됩니다. Anthropic은 해당 데이터를 자체 <a href="https://www.anthropic.com/legal/privacy">개인정보 처리방침</a>에 따라 처리합니다. 개발자는 아무것도 받지 않습니다.</p>
+<p><b>Claude Code와 'Claude에서 질문'(선택 사항):</b> Claude Code를 선택하면 요청과 필요한 터미널 출력이 서버(또는 이 웹사이트 버전에서는 Mac)의 Claude Code 프로그램으로 전달되고, 이 프로그램이 사용자 본인의 Claude 계정으로 Anthropic에 보냅니다. 'Claude에서 질문'은 먼저 요청을 확인하고 편집할 수 있도록 보여 준 다음, 복사하여 Claude 앱 또는 claude.ai를 엽니다. 그곳에 붙여 넣고 보내기를 누르기 전에는 기기에서 아무것도 나가지 않습니다. 터미널 출력은 절대 링크에 포함되지 않습니다.</p>
 <p><b>App Store에서의 구입:</b> 구독과 구입은 Apple이 처리합니다. 개발자는 결제 정보나 개인 정보를 받지 않습니다.</p>
 <p><b>이 웹사이트에서의 구입(Mac 버전):</b> 주문은 Merchant of Record(판매자)인 리셀러 Paddle.com이 <a href="https://www.paddle.com/legal/privacy">Paddle 개인정보 처리방침</a>에 따라 처리합니다. 결제 정보는 Paddle이 수집하며 당사는 볼 수 없습니다. Paddle은 라이선스 제공과 지원에 필요한 정보(이름, 이메일 주소, 국가, 구입 내역, 라이선스 키)를 당사와 공유합니다. 당사는 이 정보를 그 목적과 지원 문의 응답에만 사용합니다. 앱은 라이선스 키와 익명 코드(iCloud 사용자 식별자의 단방향 해시, iCloud에 로그인하지 않은 Mac에서는 하드웨어 식별자의 단방향 해시)를 Cloudflare에 있는 당사 라이선스 서버로 보냅니다. 서버는 Paddle을 통해 키를 확인하고, 구입이 어떤 iCloud 계정과 어떤 Mac에서 사용되는지 알기 위해 이 코드를 주문 번호와 함께 보관합니다. 그 밖의 데이터는 전송하지 않습니다. 다른 기기에서도 Pro를 사용할 수 있도록 키는 사용자의 iCloud에도 저장됩니다.</p>
 <p><b>App Store 버전에서 Pro 로그인(선택 사항):</b> 이 웹사이트에서 Pro를 구입했다면 iPhone, iPad, Mac App Store 버전에서 구입한 이메일로 로그인할 수 있습니다. 앱은 이 이메일을 Cloudflare의 라이선스 서버로 보내고, 서버는 Paddle에서 구입 내역을 찾아 이메일 서비스 Resend를 통해 일회용 코드를 보냅니다(<a href="https://resend.com/legal/privacy-policy">Resend 개인정보 처리방침</a> 적용). 서버는 이메일 사본을 보관하지 않으며, 발송 횟수를 제한하기 위해 이메일의 단방향 해시와 최근 하루 동안의 코드 발송 시각만 보관합니다. 코드를 입력하면 서버는 위에서 설명한 대로 iCloud 계정(iCloud가 없으면 기기)의 익명 코드를 주문 번호와 함께 보관합니다. IP 주소는 요청 제한에만 사용되며 저장되지 않습니다.</p>

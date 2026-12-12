@@ -1,0 +1,6 @@
+- **A entrada transmitida mantém as senhas privadas.** Num pedido de senha, frase secreta ou código, o que você digita fica nessa sessão e não é enviado às outras.
+- **Gravação mais segura por SFTP.** Se um arquivo não puder ser substituído com segurança, o iTerminal pergunta antes de sobrescrevê-lo e guarda uma cópia no Mac até a gravação terminar.
+- **“Perguntar ao Claude” mostra o texto primeiro.** Você vê e pode editar o que será enviado. O texto é copiado para a área de transferência e nunca vai em um link.
+- **Os registros de sessão** ficam guardados 30 dias por padrão (7, 30, 90 dias ou sempre), podem ser todos apagados com um botão e a aba da sessão mostra quando um registro está sendo gravado.
+- **As notificações de gatilhos** não mostram mais a saída do terminal, a menos que você ative isso.
+- **Mais privacidade e confiabilidade.** O Claude Code recebe seu pedido pela entrada padrão, não pela linha de comando. Cópias temporárias de arquivos remotos são apagadas. Só a chave salva mais recente de um host é considerada confiável. Um banco de dados danificado não impede mais o app de abrir.

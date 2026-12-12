@@ -1,0 +1,6 @@
+- **Yayınlanan girdi parolaları gizli tutar.** Parola, parola ifadesi veya kod istendiğinde yazdıklarınız o oturumda kalır ve diğerlerine gönderilmez.
+- **SFTP ile daha güvenli kaydetme.** Bir dosya güvenli şekilde değiştirilemiyorsa iTerminal üzerine yazmadan önce sorar ve yazma başarıyla bitene kadar Mac'inizde bir kopya tutar.
+- **“Claude'a sor” önce metni gösterir.** Gönderilecek metni görür ve düzenleyebilirsiniz. Metin panoya kopyalanır ve asla bir bağlantıya konmaz.
+- **Oturum günlükleri** varsayılan olarak 30 gün saklanır (7, 30, 90 gün veya her zaman), tek düğmeyle tümü silinebilir ve oturum sekmesi kayıt yapıldığını gösterir.
+- **Tetikleyici bildirimleri** siz açmadıkça artık terminal çıktısını göstermez.
+- **Daha fazla gizlilik ve güvenilirlik.** Claude Code isteğinizi komut satırı yerine standart girdiden alır. Uzak dosyaların geçici kopyaları silinir. Bir sunucunun yalnızca en yeni kaydedilmiş anahtarına güvenilir. Bozuk bir veritabanı artık uygulamanın açılmasını engellemez.

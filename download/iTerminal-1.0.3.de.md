@@ -1,0 +1,1 @@
+- **Sicherheitsupdate.** Behebt eine Schwachstelle in der SSH-Bibliothek: Ein bösartiger Server oder ein Angreifer im Netzwerk konnte eine speziell präparierte Signatur senden, bevor der Hostschlüssel geprüft wurde. Das Update wird allen empfohlen.

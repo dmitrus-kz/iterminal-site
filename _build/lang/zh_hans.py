@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('iTerminal 价格', 'iTerminal 可免费开始使用。iTer
 
 PAGES['terms/'] = ('iTerminal 使用条款', 'iTerminal 和 iTerminal Pro 的使用条款与许可条款。', '''
 <h1>使用条款</h1>
-<p class="muted">适用于 Mac、iPhone 和 iPad 的 iTerminal · 最后更新：2026 年 12 月 2 日</p>
+<p class="muted">适用于 Mac、iPhone 和 iPad 的 iTerminal · 最后更新：2026 年 12 月 12 日</p>
 
 <p>本条款适用于由哈萨克斯坦个人开发者 Dmitriy Ussov 以 iTerminal 名义开发的 iTerminal 和 iTerminal Pro（"本应用"）（"我们"）。下载、安装或使用本应用即表示你同意本条款。如果你不同意，请不要使用本应用。</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal 使用条款', 'iTerminal 和 iTerminal Pro 的使
 <p>如果你从 App Store 或 Mac App Store 获取本应用，则适用 Apple 的<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">许可应用程序最终用户许可协议</a>，本条款在不与其冲突的范围内同时适用。购买、续订、取消和退款由 Apple 处理。</p>
 
 <h2>2. 网站版本与许可</h2>
-<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人解锁 Pro 功能：适用于登录其本人 iCloud 账户的所有设备，以及其自有的、未登录 iCloud 的最多 5 台 Mac。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
+<p>对于从本网站下载的 Mac 版，我们授予你一项个人的、非独占的、不可转让的许可，允许你在你拥有或控制的 Mac 上安装和使用本应用。免费版本无需许可证密钥即可使用。Pro 许可证密钥为购买者本人解锁 Pro 功能：仅限本网站的 Mac 版，适用于登录其本人 iCloud 账户的自有 Mac，以及其自有的、未登录 iCloud 的最多 5 台 Mac。在 App Store 版本中，购买者使用购买时的邮箱登录即可获得 Pro。你不得转售、公开分享、出租或再许可许可证密钥，也不得移除或绕过许可证检查。本应用是许可使用而非出售；未明确授予的所有权利均由我们保留。</p>
 
 <h2>3. 在本网站购买</h2>
 <p>我们的订单流程由我们的在线经销商 Paddle.com 负责。Paddle.com 是本网站所有订单的记录商家（Merchant of Record）。Paddle 负责处理所有客户咨询和退货。在本网站的购买还须遵守 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 买家条款</a>。价格在结账时显示，含适用税费。</p>
@@ -152,7 +152,7 @@ PAGES['refund/'] = ('iTerminal 退款政策', 'iTerminal Pro 退款：网站订�
 
 PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据：无账户、无分析、无跟踪。', '''
 <h1>隐私政策</h1>
-<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 3 日</p>
+<p class="muted">适用于 iPhone、iPad 和 Mac 的 iTerminal · 最后更新：2026 年 12 月 10 日</p>
 <p>iTerminal 是一款 SSH 和 SFTP 客户端，其设计让你的数据始终留在你的设备上。</p>
 <p><b>我们收集什么：</b>不收集任何个人数据。iTerminal 没有分析服务、广告、跟踪和账户。App 只在验证本网站购买的 Pro 许可证时，以及本网站提供的 Mac 版检查更新时，才会连接开发者的服务器。服务器不保存 IP 地址。</p>
 <p><b>保存在你设备上的内容：</b>你添加的服务器、受信任的服务器指纹和设置保存在应用的数据库中。密码和私钥保存在钥匙串中。命令历史、服务器备注、会话日志以及 Claude API 密钥（如果你添加了）保留在设备上；该密钥保存在钥匙串中。</p>
@@ -160,6 +160,7 @@ PAGES['privacy/'] = ('iTerminal 隐私政策', 'iTerminal 不收集任何数据�
 <p><b>网络连接：</b>本应用只会从你的设备直接连接你输入的服务器；只有当你使用自己的 Claude API 密钥使用 AI 助手时，才会连接 Anthropic。</p>
 <p><b>更新和下载（本网站提供的 Mac 版）：</b>App 大约每天一次向我们位于 Cloudflare 的服务器请求本网站（托管于 GitHub Pages）发布的版本列表，只有在你同意或开启了自动安装时才会下载新版本。请求只包含 App 的名称和版本号。服务器按日期和 App 版本统计这些检查次数，以大致了解有多少份在使用。当你从本网站下载 App 时，同一服务器会统计这次下载（日期和文件名），然后把你转到文件。除此之外不保存任何内容：没有 IP 地址，也没有标识符。与任何网站托管服务一样，Cloudflare 和 GitHub 能看到你的 IP 地址。你可以在“设置”→“关于”中关闭更新检查。</p>
 <p><b>AI 助手（可选，iTerminal Pro）：</b>使用 Apple 智能时，请求在你的设备上处理。如果你添加了自己的 Claude API 密钥，只有在你使用助手时，终端输出或你询问的任务才会以你的 Anthropic 账户从设备直接发送给 Anthropic。Anthropic 按照其自身的<a href="https://www.anthropic.com/legal/privacy">隐私政策</a>处理这些数据。开发者不会收到任何内容。</p>
+<p><b>Claude Code 和“在 Claude 中提问”（可选）：</b>如果你选择 Claude Code，请求及其所需的终端输出会交给你服务器上（或本网站版本中你 Mac 上）的 Claude Code 程序，由它以你自己的 Claude 账户发送给 Anthropic。“在 Claude 中提问”会先显示请求供你检查和编辑，然后复制它并打开 Claude 应用或 claude.ai：在你粘贴并点按发送之前，任何内容都不会离开你的设备。终端输出绝不会放进链接。</p>
 <p><b>在 App Store 购买：</b>订阅和购买由 Apple 处理。开发者不会收到付款信息或个人信息。</p>
 <p><b>在本网站购买（Mac 版）：</b>订单由我们的经销商、记录商家（Merchant of Record）Paddle.com 按照 <a href="https://www.paddle.com/legal/privacy">Paddle 隐私政策</a>处理。付款信息由 Paddle 收集，我们从不会看到。Paddle 会与我们共享提供和支持你的许可证所需的信息：你的姓名、电子邮件地址、国家或地区、购买内容和许可证密钥。我们仅将其用于此目的以及回复你的支持请求。本应用会将许可证密钥和一个匿名代码（你的 iCloud 用户标识符的单向哈希；在未登录 iCloud 的 Mac 上则为硬件标识符的单向哈希）发送到我们位于 Cloudflare 的许可证服务器。服务器通过 Paddle 验证密钥，并将这些代码与订单号一起保存，用于了解该购买用于哪个 iCloud 账户和哪些 Mac；不会发送其他任何数据。密钥还会保存在你的 iCloud 中，以便你的其他设备获得 Pro。</p>
 <p><b>在 App Store 版本中登录 Pro（可选）：</b>如果你在本网站购买了 Pro，可以在 iPhone、iPad 和 Mac App Store 版本中使用购买时的邮箱登录。App 会把该邮箱发送到我们位于 Cloudflare 的许可证服务器，服务器在 Paddle 中查找你的购买记录，并通过邮件服务 Resend 发送一次性验证码（适用 <a href="https://resend.com/legal/privacy-policy">Resend 隐私政策</a>）。服务器不保存邮箱的副本，只保存其单向哈希以及最近一天内验证码的发送时间，用于限制邮件数量。输入验证码后，服务器会按上文所述，将你的 iCloud 账户（未登录 iCloud 时为设备）的匿名代码与订单号一起保存。IP 地址仅用于限制请求次数，不会被保存。</p>

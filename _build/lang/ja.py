@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('iTerminal の価格', 'iTerminal は無料で始められ�
 
 PAGES['terms/'] = ('iTerminal 利用規約', 'iTerminal と iTerminal Pro の利用規約とライセンス条件。', '''
 <h1>利用規約</h1>
-<p class="muted">Mac、iPhone、iPad 用 iTerminal · 最終更新日：2026 年 12 月 2 日</p>
+<p class="muted">Mac、iPhone、iPad 用 iTerminal · 最終更新日：2026 年 12 月 12 日</p>
 
 <p>本規約は、カザフスタンの個人開発者 Dmitriy Ussov が iTerminal の名称で提供する iTerminal および iTerminal Pro（以下「本アプリ」）に適用されます（以下「当方」）。本アプリをダウンロード、インストール、または使用することで、本規約に同意したものとみなされます。同意しない場合は本アプリを使用しないでください。</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal 利用規約', 'iTerminal と iTerminal Pro の利
 <p>App Store または Mac App Store から本アプリを入手した場合は、Apple の<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">ライセンスアプリケーションのエンドユーザ使用許諾契約</a>が適用され、本規約はそれに反しない範囲で適用されます。購入、更新、解約、返金は Apple が処理します。</p>
 
 <h2>2. ウェブサイト版とライセンス</h2>
-<p>このサイトからダウンロードした Mac 版について、当方はあなたが所有または管理する Mac に本アプリをインストールして使用するための、個人的、非独占的、譲渡不能なライセンスを付与します。無料版はライセンスキーなしで使用できます。Pro ライセンスキーは、購入した本人に対し、本人の iCloud アカウントでサインインしているすべてのデバイスと、iCloud にサインインしていない本人所有の Mac 最大 5 台で Pro 機能を有効にします。ライセンスキーの転売、公開、貸与、サブライセンス、およびライセンス確認の削除や回避は禁止します。本アプリは販売ではなく使用許諾されるものであり、明示的に付与されていない権利はすべて当方に帰属します。</p>
+<p>このサイトからダウンロードした Mac 版について、当方はあなたが所有または管理する Mac に本アプリをインストールして使用するための、個人的、非独占的、譲渡不能なライセンスを付与します。無料版はライセンスキーなしで使用できます。Pro ライセンスキーは、購入した本人に対し、このサイトの Mac 版において、本人の iCloud アカウントでサインインしている本人の Mac と、iCloud にサインインしていない本人所有の Mac 最大 5 台で Pro 機能を有効にします。App Store 版の Pro は有効になりません。ライセンスキーの転売、公開、貸与、サブライセンス、およびライセンス確認の削除や回避は禁止します。本アプリは販売ではなく使用許諾されるものであり、明示的に付与されていない権利はすべて当方に帰属します。</p>
 
 <h2>3. このサイトでの購入</h2>
 <p>注文手続きはオンライン販売代理店の Paddle.com が行います。Paddle.com は当サイトのすべての注文における Merchant of Record（販売者）です。お客様からのお問い合わせと返品はすべて Paddle が対応します。サイトでの購入には <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle の購入者規約</a>も適用されます。価格は支払い時に、適用される税を含めて表示されます。</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('iTerminal サポート', 'Mac、iPhone、iPad 用 iTermina
 DOWNLOAD = 'Mac 版をダウンロード'
 DOWNLOAD_NOTE = 'バージョン {v} · macOS 15 以降 · Apple シリコン / Intel'
 BUY = '購入'
-BUYNOTE = 'これらのボタンはこの Web サイトの Mac 版用です。iPhone、iPad、Mac App Store 版ではアプリ内で購入してください。ここで購入した Pro は、同じ iCloud アカウントでサインインしているデバイスであれば、それらのバージョンでも使えます。'
+BUYNOTE = 'これらのボタンはこの Web サイトの Mac 版用です。iPhone、iPad、Mac App Store 版ではアプリ内で購入してください。ここで購入した Pro は、この Web サイトの Mac 版でのみ使えます。App Store 版の Pro は有効になりません。'
 PLANS = ['月額', '年額', '買い切り']
 THANKS = {
     'loading': 'ライセンスキーを取得しています…',

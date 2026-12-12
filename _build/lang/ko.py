@@ -95,7 +95,7 @@ PAGES['pricing/'] = ('iTerminal 가격', 'iTerminal은 무료로 시작할 수 �
 
 PAGES['terms/'] = ('iTerminal 이용 약관', 'iTerminal 및 iTerminal Pro의 이용 약관과 라이선스 조건.', '''
 <h1>이용 약관</h1>
-<p class="muted">Mac, iPhone, iPad용 iTerminal · 최종 업데이트: 2026년 12월 2일</p>
+<p class="muted">Mac, iPhone, iPad용 iTerminal · 최종 업데이트: 2026년 12월 12일</p>
 
 <p>본 약관은 카자흐스탄의 개인 개발자 Dmitriy Ussov가 iTerminal이라는 이름으로 제공하는 iTerminal 및 iTerminal Pro(이하 "앱")에 적용됩니다(이하 "당사"). 앱을 다운로드, 설치 또는 사용하면 본 약관에 동의하는 것입니다. 동의하지 않으면 앱을 사용하지 마세요.</p>
 
@@ -103,7 +103,7 @@ PAGES['terms/'] = ('iTerminal 이용 약관', 'iTerminal 및 iTerminal Pro의 �
 <p>App Store 또는 Mac App Store에서 앱을 받은 경우 Apple의 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">라이선스 응용 프로그램 최종 사용자 사용권 계약</a>이 적용되며, 본 약관은 그와 상충하지 않는 범위에서 함께 적용됩니다. 구입, 갱신, 취소, 환불은 Apple이 처리합니다.</p>
 
 <h2>2. 웹사이트 버전과 라이선스</h2>
-<p>이 웹사이트에서 다운로드한 Mac 버전에 대해, 당사는 귀하가 소유하거나 관리하는 Mac에 앱을 설치하고 사용할 수 있는 개인적, 비독점적, 양도 불가능한 라이선스를 부여합니다. 무료 버전은 라이선스 키 없이 사용할 수 있습니다. Pro 라이선스 키는 이를 구입한 본인에게, 본인의 iCloud 계정으로 로그인한 모든 기기와 iCloud에 로그인하지 않은 본인 소유 Mac 최대 5대에서 Pro 기능을 활성화합니다. 라이선스 키를 재판매, 공개 공유, 대여 또는 재라이선스하거나, 라이선스 확인을 제거하거나 우회해서는 안 됩니다. 앱은 판매가 아니라 사용 허가되며, 명시적으로 부여되지 않은 모든 권리는 당사에 있습니다.</p>
+<p>이 웹사이트에서 다운로드한 Mac 버전에 대해, 당사는 귀하가 소유하거나 관리하는 Mac에 앱을 설치하고 사용할 수 있는 개인적, 비독점적, 양도 불가능한 라이선스를 부여합니다. 무료 버전은 라이선스 키 없이 사용할 수 있습니다. Pro 라이선스 키는 이를 구입한 본인에게, 이 웹사이트의 Mac 버전에서, 본인의 iCloud 계정으로 로그인한 본인의 Mac과 iCloud에 로그인하지 않은 본인 소유 Mac 최대 5대에서 Pro 기능을 활성화합니다. App Store 버전의 Pro는 활성화하지 않습니다. 라이선스 키를 재판매, 공개 공유, 대여 또는 재라이선스하거나, 라이선스 확인을 제거하거나 우회해서는 안 됩니다. 앱은 판매가 아니라 사용 허가되며, 명시적으로 부여되지 않은 모든 권리는 당사에 있습니다.</p>
 
 <h2>3. 이 웹사이트에서의 구입</h2>
 <p>주문 절차는 온라인 리셀러인 Paddle.com이 진행합니다. Paddle.com은 당사 웹사이트의 모든 주문에 대한 Merchant of Record(판매자)입니다. 모든 고객 문의와 반품은 Paddle이 처리합니다. 웹사이트에서의 구입에는 <a href="https://www.paddle.com/legal/checkout-buyer-terms">Paddle 구매자 약관</a>도 적용됩니다. 가격은 결제 시 해당 세금을 포함해 표시됩니다.</p>
@@ -187,7 +187,7 @@ PAGES['support/'] = ('iTerminal 지원', 'Mac, iPhone, iPad용 iTerminal 도움�
 DOWNLOAD = 'Mac용 다운로드'
 DOWNLOAD_NOTE = '버전 {v} · macOS 15 이상 · Apple Silicon 및 Intel'
 BUY = '구매'
-BUYNOTE = '이 버튼은 이 웹사이트의 Mac 버전용입니다. iPhone, iPad, Mac App Store 버전은 앱 안에서 구매하세요. 여기서 구입한 Pro는 같은 iCloud 계정으로 로그인한 기기라면 그 버전들에서도 작동합니다.'
+BUYNOTE = '이 버튼은 이 웹사이트의 Mac 버전용입니다. iPhone, iPad, Mac App Store 버전은 앱 안에서 구매하세요. 여기서 구입한 Pro는 이 웹사이트의 Mac 버전에서만 작동하며, App Store 버전의 Pro는 활성화하지 않습니다.'
 PLANS = ['월간', '연간', '평생']
 THANKS = {
     'loading': '라이선스 키를 가져오는 중…',
